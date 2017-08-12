@@ -25,14 +25,16 @@
  * [Protótipo de Alta Fidelidade]()
  * [Relatório de Execução dos Casos de Teste]()
 
+
 [Termo de Abertura do Projeto]:https://
-[Plano de Gerenciamento do Projeto]:https://
-[Plano de Gerenciamento de Escopo]:https://
-[Plano de Gerenciamento de Comunicação]:https://
-[Plano de Gerenciamento de Tempo]:https://
-[Plano de Gerenciamento de Risco]:https://
-[Plano de Gerenciamento de Custo]:https://
-[Plano de Gerenciamento de Qualidade]:https://
-[Plano de Gerenciamento de Recursos Humanos]:https://
 [Plano de Gerenciamento de Aquisições]:https://
+[Plano de Gerenciamento de Comunicação]:https://
 [Plano de Gerenciamento de Configuração de Software]:https://
+[Plano de Gerenciamento de Cronograma]:https://
+[Plano de Gerenciamento de Custo]:https://
+[Plano de Gerenciamento de Escopo]:https://
+[Plano de Gerenciamento do Projeto]:https://
+[Plano de Gerenciamento de Qualidade]:https://
+[Plano de Gerenciamento de Risco]:https://
+[Plano de Gerenciamento de Recursos Humanos]:https://
+[Plano de Gerenciamento de Tempo]:https://
