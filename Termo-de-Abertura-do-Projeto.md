@@ -5,6 +5,7 @@
 | 23/08/2017 | 1.0 | Justificativa do Projeto | Roger Lenke |
 | 23/08/2017 | 2.0 | Objetivos do Projeto | Allan Nobre |
 | 23/08/2017 | 3.0 | Premissas | Roger Lenke |
+| 23/08/2017 | 4.0 | Restrições | Roger Lenke |
 
 -----
 
@@ -13,6 +14,8 @@
 [2. Objetivos do Projeto](#2-objetivos-do-projeto)  
 
 [4. Premissas](#4-premissas)  
+
+[5. Restrições](#5-restrições)  
 
 -----  
 
@@ -45,3 +48,8 @@
 *  O Tribunal de Contas da União irá fornecer as informações necessárias sobre os Conselhos de Alimentação Escolar de todos os municípios do Brasil.  
 *  Não é de responsabilidade da aplicação verificar falsidade ideológica no cadastro dos conselheiros.
 
+### 5. Restrições  
+
+* Utilizar os dados presentes na Nuvem Cívica.
+* Utilizar os formulários, guias e modelos fornecidos pelo TCU e presentes na Cartilha para Conselheiros do PNAE.
+* Utilização do modelo de dados presente na versão web da aplicação.
