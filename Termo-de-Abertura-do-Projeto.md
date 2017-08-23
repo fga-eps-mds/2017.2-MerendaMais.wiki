@@ -12,6 +12,7 @@
 | 23/08/2017 | 8.0 | Riscos de alto nível | Hugo Alves |
 | 23/08/2017 | 9.0 | Requisitos para aprovação do projeto | Hugo Alves |
 | 23/08/2017 | 10.0 | Gerente do projeto | Hugo Alves |
+| 23/08/2017 | 11.0 | Lista das partes interessadas | Igor Gabriel |
 
 -----
 
@@ -30,6 +31,8 @@
 [8. Riscos de alto nível](#7-riscos-de-alto-nivel) 
 
 [9. Resumo do cronograma de marcos](#9-resumo-do-cronograma-de-marcos)
+
+[11. Lista das partes interessadas](#11-lista-das-partes-interessadas)
 
 [12. Requisitos para aprovação do projeto](#12-requisitos-para-aprovação-do-projeto)
 
@@ -98,6 +101,50 @@
 Na <b><i>Primeira Release</i></b> (16/09/2017), é demonstrada uma versão com algumas funcionalidades do sistema além da documentação sobre as atividade e artefatos relativas ao Processo Tradicional  do <i>RUP (Rational Unified Process)</i>.
 
 Já na <b><i>Segunda Release</i></b> (13/12/2017), é apresentado o restante das funcionalidades definidas no escopo do projeto, porém utilizando a metodologia Ágil com aspectos do <i>Scrum</i> e <i>XP (Extreme Programming)</i>. 
+
+### 11. Lista das partes interessadas
+
+#### 11.1. Cliente
+
+* **Ismar Barbosa Cruz** - 
+Secretário de Controle Externo da Educação, Cultura e Desporto (SecexEducação).
+
+* **Marcela de Oliveira Timóteo** - 
+Secretária de Controle Externo da Educação, da Cultura e do Desporto (SecexEducação/TCU).
+
+#### 11.2. Equipe de Gerência
+
+<p align = "justify">Alunos da graduação de Engenharia de <i>Software</i> da Universidade de Brasília, que cursam a disciplina de Gerência de Projetos e Portifólio (GPP), possuem a responsabilidade de planejar, monitorar e controlar o desenvolvimento do projeto.
+
+| Nome | Email 
+|:----:|:------:|
+|     Allan Jefrey Pereira Nobre    |   allanjefrey9@gmail.com  |
+|   Hugo Alves dos Santos Barbosa   |    hugo.asb96@gmail.com   |
+| Igor Gabriel Marciano Evangelista |  igorgabriel515@gmail.com |
+|        Roger da Silva Lenke       |    rogerlenke@gmail.com   |
+
+#### 11.3. Equipe de Desenvolvimento
+
+<p align = "justify">Alunos da graduação de Engenharia de <i>Software</i> da Universidade de Brasília, que cursam a disciplina de Métodos de Desenvolvimento de <i>Software</i> (MDS), possuem a responsabilidade de construir o produto e a documentação relacionada às metodologias que serão seguidas.
+
+|               Nome              |           Email           |
+|:---------------------------------:|:-------------------------:|
+|Gabriela Chaves de Moraes          | gabrielademoraes10@gmail.com  | 
+|Kamilla Costa Souza                |⁠⁠⁠⁠⁠ kamillacosta.unb@gmail.com    | 
+|Lucas Arthur Lermen                | lucas.arthur.lermen@gmail.com | 
+|Lucas Penido Antunes               | penido.lucas12@gmail.com      | 
+|Maria Luiza Ferreira Assumpção Almeida| mlfaa97@gmail.com          | 
+|Miguel Henrique de Oliveira Alves  | miguelhenriquealvesdeoliveira@gmail.com |
+| Nilo Mendonca de Brito Júnior      | nilojrmendonca@gmail.com      |
+
+#### 11.4 Coach
+
+Ex-aluna da disciplina de GPP, que tem a responsabilidade de acompanhar e auxiliar a  equipe de gerência, tirando dúvidas em relação aos processos e metodologias utilizadas na disciplina.
+
+|               Nome              |           Email           |
+|:---------------------------------:|:-------------------------:|
+| Sabryna Sousa | sabryna.sousa1323@gmail.com |
+
 
 ### 12. Requisitos para aprovação do projeto
 
