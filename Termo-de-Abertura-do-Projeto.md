@@ -8,6 +8,7 @@
 | 23/08/2017 | 4.0 | Restrições | Roger Lenke |
 | 23/08/2017 | 5.0 | Resumo do cronograma de marcos | Igor Gabriel |
 | 23/08/2017 | 6.0 | Requisitos de Alto Nível | Allan Nobre |
+| 23/08/2017 | 7.0 | Limites do Projeto | Allan Nobre |
 
 -----
 
@@ -19,7 +20,9 @@
 
 [4. Premissas](#4-premissas)  
 
-[5. Restrições](#5-restrições)  
+[5. Restrições](#5-restrições)
+
+[7. Limites do Projeto](#7-limites-do-projeto)  
 
 [9. Resumo do cronograma de marcos](#9-resumo-do-cronograma-de-marcos)
 
@@ -66,6 +69,10 @@
 * Utilizar os dados presentes na Nuvem Cívica.
 * Utilizar os formulários, guias e modelos fornecidos pelo TCU e presentes na Cartilha para Conselheiros do PNAE.
 * Utilização do modelo de dados presente na versão web da aplicação.
+
+### 7. Limites do Projeto
+
+<p align = "justify">O escopo deste projeto é delimitado pelo tempo e pela proposta das disciplinas que propõem seu desenvolvimento. Dessa forma, o tamanho real do software, caso fosse desenvolvido fora do ambiente acadêmico, seria significativamente maior, levando em conta, também, a inexperiência da equipe de desenvolvimento atribuída para a construção dessa aplicação.
 
 ### 9. Resumo do cronograma de marcos
 
