@@ -4,12 +4,15 @@
 |:----:|:------:|:---------:|:-----:|
 | 23/08/2017 | 1.0 | Justificativa do Projeto | Roger Lenke |
 | 23/08/2017 | 2.0 | Objetivos do Projeto | Allan Nobre |
+| 23/08/2017 | 3.0 | Premissas | Roger Lenke |
 
 -----
 
 [1. Justificativa do projeto](#1-justificativa-do-projeto)
 
 [2. Objetivos do Projeto](#2-objetivos-do-projeto)  
+
+[4. Premissas](#4-premissas)  
 
 -----  
 
@@ -27,9 +30,18 @@
 
 <p align = "justify">Tendo em mente estas dificuldades, percebe-se a necessidade da modernização do processo que é realizado pelos conselheiros, de maneira que eles possuam apoio na realização das visitas para que a  fiscalização se torne mais fácil, rápida e confiável.  </p>
 
-
 ### 2. Objetivos do projeto
 
 <p align = "justify">O objetivo do projeto é fornecer uma aplicação mobile, que auxilie o conselheiro nas tarefas pertinentes a assuntos sobre a fiscalização da merenda escolar de determinada escola da sua região de atuação, de modo que as atividades realizadas - desde o planejamento da visita até a consolidação dos dados - possam ser executadas de forma mais ágil e intuitiva do que como é efetuada atualmente - a mão, através de “caneta e papel” -.
 
 <p align = "justify">Busca-se, também, oferecer informações relevantes a respeito das legislações usualmente utilizadas em uma visita de fiscalização, bem como alguns modelos - “guias” - para a completude de determinadas tarefas.
+
+### 4. Premissas  
+
+*  Os conselheiros possuem um celular com hardware suficiente para a execução da aplicação.  
+*  O aplicativo será divulgado para todos os Conselhos de Alimentação Escolar do Brasil.  
+*  A Nuvem Cívica (ler glossário) estará disponível para uso contínuo.  
+*  A Nuvem Cívica possui informações sobre todas as escolas da rede pública do Brasil.  
+*  O Tribunal de Contas da União irá fornecer as informações necessárias sobre os Conselhos de Alimentação Escolar de todos os municípios do Brasil.  
+*  Não é de responsabilidade da aplicação verificar falsidade ideológica no cadastro dos conselheiros.
+
