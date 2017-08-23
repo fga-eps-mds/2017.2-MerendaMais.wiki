@@ -13,6 +13,8 @@
 | 23/08/2017 | 9.0 | Requisitos para aprovação do projeto | Hugo Alves |
 | 23/08/2017 | 10.0 | Gerente do projeto | Hugo Alves |
 | 23/08/2017 | 11.0 | Lista das partes interessadas | Igor Gabriel |
+| 23/08/2017 | 12.0 | Descrição do projeto em alto nível | Roger Lenke |
+
 
 -----
 
@@ -24,7 +26,9 @@
 
 [4. Premissas](#4-premissas)  
 
-[5. Restrições](#5-restrições)
+[5. Restrições](#5-restrições)  
+
+[6. Descrição do projeto em alto nível](#6-descrição-do-projeto-em-alto-nível)
 
 [7. Limites do Projeto](#7-limites-do-projeto)  
 
@@ -80,7 +84,16 @@
 
 * Utilizar os dados presentes na Nuvem Cívica.
 * Utilizar os formulários, guias e modelos fornecidos pelo TCU e presentes na Cartilha para Conselheiros do PNAE.
-* Utilização do modelo de dados presente na versão web da aplicação.
+* Utilização do modelo de dados presente na versão web da aplicação.  
+
+### 6. Descrição do projeto em alto nível  
+
+<p align = "justify">O projeto será realizado durante o período da disciplina de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de  Software. O contexto no qual este se encaixa é compartilhado entre outros projetos. O seu desenvolvimento será dividido em duas fases principais.  </p>
+
+<p align = "justify">Na primeira fase, será utilizando o RUP, o qual é um processo iterativo e incremental que divide determinado projeto em quatro fases principais: iniciação, elaboração, construção e transição, onde cada fase possui milestones que determinam se a fase foi finalizada. Além disso, o RUP dispõe de diversas disciplinas. Cada disciplina é executada em maior ou menor intensidade dependendo da fase na qual o projeto se realiza.  </p>
+
+<p align = "justify">Na segunda fase, será utilizado o Scrum, que é uma metodologia ágil, iterativa e incremental, na qual se baseia na entrega de valor periódica para o cliente.  </p>
+
 
 ### 7. Limites do Projeto
 
