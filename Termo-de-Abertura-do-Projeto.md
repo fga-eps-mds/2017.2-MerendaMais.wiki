@@ -9,6 +9,9 @@
 | 23/08/2017 | 5.0 | Resumo do cronograma de marcos | Igor Gabriel |
 | 23/08/2017 | 6.0 | Requisitos de Alto Nível | Allan Nobre |
 | 23/08/2017 | 7.0 | Limites do Projeto | Allan Nobre |
+| 23/08/2017 | 8.0 | Riscos de alto nível | Hugo Alves |
+| 23/08/2017 | 9.0 | Requisitos para aprovação do projeto | Hugo Alves |
+| 23/08/2017 | 10.0 | Gerente do projeto | Hugo Alves |
 
 -----
 
@@ -24,7 +27,13 @@
 
 [7. Limites do Projeto](#7-limites-do-projeto)  
 
+[8. Riscos de alto nível](#7-riscos-de-alto-nivel) 
+
 [9. Resumo do cronograma de marcos](#9-resumo-do-cronograma-de-marcos)
+
+[12. Requisitos para aprovação do projeto](#12-requisitos-para-aprovação-do-projeto)
+
+[13. Gerente do projeto](#13-gerente-do-projeto)
 
 -----  
 
@@ -74,6 +83,14 @@
 
 <p align = "justify">O escopo deste projeto é delimitado pelo tempo e pela proposta das disciplinas que propõem seu desenvolvimento. Dessa forma, o tamanho real do software, caso fosse desenvolvido fora do ambiente acadêmico, seria significativamente maior, levando em conta, também, a inexperiência da equipe de desenvolvimento atribuída para a construção dessa aplicação.
 
+### 8. Riscos de alto nível
+
+<p align = "justify">Um dos primeiros riscos, pelo projeto estar atrelado a duas disciplinas de um curso de graduação, é o de um ou mais integrantes do grupo desistir, por algum motivo. Também há a possibilidade da desmotivação da equipe com o projeto, seja pela dificuldade, falta de organização ou comprometimento, entre outros fatores. Além disso, existe a possibilidade que alguma parte do software não seja entregue no tempo previsto, devido essas entregas terem prazo final fixo. </p>
+
+<p align = "justify">Todos os membros estão suscetíveis a terem problemas técnicos com seus equipamentos, o que pode criar um gargalo no desenvolvimento do projeto, especialmente na parte da disciplina em que é utilizada uma abordagem Ágil. Outro fator de risco é o número de membros que compõem a equipe ser grande em relação a proposta da matéria, que pode ser agravado ainda mais após a mudança para o desenvolvimento Ágil.</p>
+
+<p align = "justify">A falta de conhecimento da tecnologia que será utilizada para o desenvolvimento da aplicação mobile entre os membros da equipe também pode ser um agravante, especialmente no início do projeto.</p>
+
 ### 9. Resumo do cronograma de marcos
 
 <p align = "justify">As datas referentes ao cronograma do Projeto coincidem com as previstas no plano de ensino das disciplinas de Métodos de Desenvolvimento de <i>Software</i> (MDS) e Gestão de Projeto e Portifólio (GPP). Deste modo o projeto possui dois marcos principais, sendo eles: <i>Release 1</i> e <i>Release 2</i>. Assim  seu início se dá em (08/08/2017).
@@ -81,3 +98,11 @@
 Na <b><i>Primeira Release</i></b> (16/09/2017), é demonstrada uma versão com algumas funcionalidades do sistema além da documentação sobre as atividade e artefatos relativas ao Processo Tradicional  do <i>RUP (Rational Unified Process)</i>.
 
 Já na <b><i>Segunda Release</i></b> (13/12/2017), é apresentado o restante das funcionalidades definidas no escopo do projeto, porém utilizando a metodologia Ágil com aspectos do <i>Scrum</i> e <i>XP (Extreme Programming)</i>. 
+
+### 12. Requisitos para aprovação do projeto
+
+<p align = "justify">O projeto deve implementar os requisitos de alto nível apresentados neste documento e ser aprovado pelo cliente, Ismar Barbosa Cruz - Secretário de Controle Externo da Educação, Cultura e Desporto (SecexEducação).
+
+### 13. Gerente do projeto
+<p align = "justify">O gerente do projeto é composto por um grupo de alunos do curso de Engenharia de Software da UnB, do campus Gama, que cursam a disciplina Gerência de Projetos e Portfólios de Software. Cabe a eles a responsabilidade de monitorar, planejar, controlar e executar o processo envolvido para a realização do projeto.
+
