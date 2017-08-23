@@ -14,7 +14,7 @@
 | 23/08/2017 | 10.0 | Gerente do projeto | Hugo Alves |
 | 23/08/2017 | 11.0 | Lista das partes interessadas | Igor Gabriel |
 | 23/08/2017 | 12.0 | Descrição do projeto em alto nível | Roger Lenke |
-
+| 23/08/2017 | 13.0 | Resumo do orçamento | Igor Gabriel |
 
 -----
 
@@ -35,6 +35,8 @@
 [8. Riscos de alto nível](#7-riscos-de-alto-nivel) 
 
 [9. Resumo do cronograma de marcos](#9-resumo-do-cronograma-de-marcos)
+
+[10. Resumo do orçamento](#10-resumo-do-orçamento)
 
 [11. Lista das partes interessadas](#11-lista-das-partes-interessadas)
 
@@ -114,6 +116,28 @@
 Na <b><i>Primeira Release</i></b> (16/09/2017), é demonstrada uma versão com algumas funcionalidades do sistema além da documentação sobre as atividade e artefatos relativas ao Processo Tradicional  do <i>RUP (Rational Unified Process)</i>.
 
 Já na <b><i>Segunda Release</i></b> (13/12/2017), é apresentado o restante das funcionalidades definidas no escopo do projeto, porém utilizando a metodologia Ágil com aspectos do <i>Scrum</i> e <i>XP (Extreme Programming)</i>. 
+
+### 10. Resumo do orçamento
+
+<p align = "justify">Para o cálculo do orçamento do projeto, foi levado em consideração a soma dos custos da aquisição dos equipamentos e recursos necessários, e dos recursos humanos, que se referem às pessoas envolvidas no desenvolvimento do projeto e o tempo gasto gasto no mesmo. O projeto se estenderá por um total de 16 semanas, sendo 6 semanas dedicadas à primeira <i>release</i>, executando o Processo Unificado (RUP), e nas 10 semanas restantes seguindo a metodologia ágil.
+
+<p align = "justify">Conforme o relatório de gestão de custos da Universidade de Brasília (UnB) de 2015, o custo, por hora, de um aluno graduando em Engenharia de <i>Software</i> é de R$15,30. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia de <i>Software</i> do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito).
+
+<p align = "justify">O custo dos equipamentos necessários para executar as ferramentas de desenvolvimento foi estimado em R$ 2.282,43 para cada <i>notebook</i> da equipe. Além do custo do plano de <i>internet</i> estimado de acordo com um plano de Banda Larga de 15 Mb de velocidade. 
+
+<p align = "justify">Estima-se que cada integrante da equipe de desenvolvimento quanto a equipe de gerência trabalhem 10 horas semanalmente, na primeira e segunda <i>release</i>. Enquanto estima-se que os <i>coaches</i> trabalhem 2 horas por semana. A tabela a seguir representa os custos totais estimados:
+
+| Recursos | Preço Unitário| Quantidade | Preço Total |
+|:----:|:------:|:---------:|:-----:|
+| Integrante da Equipe de Desenvolvimento no Processo Unificado | R$ 918,00 | 7 | R$ 6.426,00 |
+| Integrante da Equipe de Desenvolvimento no Método Ágil | R$ 1.530,00 | 7 | R$ 10.710,00 |
+| Integrante da Equipe de Gerência no Processo Unificado | R$ 918,00 | 4 | R$ 3.672,00 |
+| Integrante da Equipe de Gerência no Método Ágil | R$ 1.530,00 | 4 | R$ 6.120,00 |
+| Coach | R$ 489,60 | 1 | R$ 489,60 |
+| Notebook com ferramentas de desenvolvimento | R$ 2.282,43 | 11 | R$ 25.106,73 |
+| Plano de Internet Banda Larga | R$ 459,96 | 11 por 4 meses | R$ 5.059,56 |
+| **Custo total estimado** | - | - | **R$ 57.583,89** |
+| **Custo total estimado + Taxa de Risco(15%)** | - | - | **R$ 66.221,47** |
 
 ### 11. Lista das partes interessadas
 
