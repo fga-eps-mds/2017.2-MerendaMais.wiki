@@ -6,6 +6,7 @@
 | 23/08/2017 | 2.0 | Objetivos do Projeto | Allan Nobre |
 | 23/08/2017 | 3.0 | Premissas | Roger Lenke |
 | 23/08/2017 | 4.0 | Restrições | Roger Lenke |
+| 23/08/2017 | 5.0 | Resumo do cronograma de marcos | Igor Gabriel |
 
 -----
 
@@ -16,6 +17,8 @@
 [4. Premissas](#4-premissas)  
 
 [5. Restrições](#5-restrições)  
+
+[9. Resumo do cronograma de marcos](#9-resumo-do-cronograma-de-marcos)
 
 -----  
 
@@ -53,3 +56,11 @@
 * Utilizar os dados presentes na Nuvem Cívica.
 * Utilizar os formulários, guias e modelos fornecidos pelo TCU e presentes na Cartilha para Conselheiros do PNAE.
 * Utilização do modelo de dados presente na versão web da aplicação.
+
+### 9. Resumo do cronograma de marcos
+
+<p align = "justify">As datas referentes ao cronograma do Projeto coincidem com as previstas no plano de ensino das disciplinas de Métodos de Desenvolvimento de <i>Software</i> (MDS) e Gestão de Projeto e Portifólio (GPP). Deste modo o projeto possui dois marcos principais, sendo eles: <i>Release 1</i> e <i>Release 2</i>. Assim  seu início se dá em (08/08/2017).
+
+Na <b><i>Primeira Release</i></b> (16/09/2017), é demonstrada uma versão com algumas funcionalidades do sistema além da documentação sobre as atividade e artefatos relativas ao Processo Tradicional  do <i>RUP (Rational Unified Process)</i>.
+
+Já na <b><i>Segunda Release</i></b> (13/12/2017), é apresentado o restante das funcionalidades definidas no escopo do projeto, porém utilizando a metodologia Ágil com aspectos do <i>Scrum</i> e <i>XP (Extreme Programming)</i>. 
