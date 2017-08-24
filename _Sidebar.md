@@ -3,7 +3,7 @@
 ## **_Release_ 1**
 
 #### **Gerenciamento do Projeto**
- * [Termo de Abertura do Projeto][Termo de Abertura do Projeto]
+ * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto)
  * [Plano de Gerenciamento de Aquisições][Plano de Gerenciamento de Aquisições]
  * [Plano de Gerenciamento de Comunicação][Plano de Gerenciamento de Comunicação]
  * [Plano de Gerenciamento de Configuração de _Software_][Plano de Gerenciamento de Configuração de Software]
@@ -26,7 +26,7 @@
  * [Relatório de Execução dos Casos de Teste]()
 
 
-[Termo de Abertura do Projeto]:https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto
+[Termo de Abertura do Projeto]:
 [Plano de Gerenciamento de Aquisições]:https://
 [Plano de Gerenciamento de Comunicação]:https://
 [Plano de Gerenciamento de Configuração de Software]:https://
