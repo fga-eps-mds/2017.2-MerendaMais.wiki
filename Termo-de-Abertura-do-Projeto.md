@@ -189,3 +189,11 @@ Ex-aluna da disciplina de GPP, que tem a responsabilidade de acompanhar e auxili
 ### 13. Gerente do projeto
 <p align = "justify">O gerente do projeto é composto por um grupo de alunos do curso de Engenharia de Software da UnB, do campus Gama, que cursam a disciplina Gerência de Projetos e Portfólios de Software. Cabe a eles a responsabilidade de monitorar, planejar, controlar e executar o processo envolvido para a realização do projeto.
 
+### 14. Referências
+
+### 15. Desenvolvimento do Documento
+
+[Link para o projeto no drive](https://docs.google.com/document/d/1Ra_e5ymM1WuvVuxKJ6m_NRD5M-5z1UP4N-X9AvYMzwE/edit?usp=sharing)  
+
+
+
