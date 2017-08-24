@@ -129,15 +129,15 @@ Já na <b><i>Segunda Release</i></b> (13/12/2017), é apresentado o restante das
 
 | Recursos | Preço Unitário| Quantidade | Preço Total |
 |:----:|:------:|:---------:|:-----:|
-| Integrante da Equipe de Desenvolvimento no Processo Unificado | R$ 918,00 | 7 | R$ 6.426,00 |
-| Integrante da Equipe de Desenvolvimento no Método Ágil | R$ 1.530,00 | 7 | R$ 10.710,00 |
+| Integrante da Equipe de Desenvolvimento no Processo Unificado | R$ 918,00 | 6 | R$ 5.508,00 |
+| Integrante da Equipe de Desenvolvimento no Método Ágil | R$ 1.530,00 | 6 | R$ 9.180,00 |
 | Integrante da Equipe de Gerência no Processo Unificado | R$ 918,00 | 4 | R$ 3.672,00 |
 | Integrante da Equipe de Gerência no Método Ágil | R$ 1.530,00 | 4 | R$ 6.120,00 |
 | Coach | R$ 489,60 | 1 | R$ 489,60 |
-| Notebook com ferramentas de desenvolvimento | R$ 2.282,43 | 11 | R$ 25.106,73 |
-| Plano de Internet Banda Larga | R$ 459,96 | 11 por 4 meses | R$ 5.059,56 |
-| **Custo total estimado** | - | - | **R$ 57.583,89** |
-| **Custo total estimado + Taxa de Risco(15%)** | - | - | **R$ 66.221,47** |
+| Notebook com ferramentas de desenvolvimento | R$ 2.282,43 | 10 | R$ 22.824,30 |
+| Plano de Internet Banda Larga | R$ 459,96 | 10 por 4 meses | R$ 4.599,60 |
+| **Custo total estimado** | - | - | **R$ 52.393,50** |
+| **Custo total estimado + Taxa de Risco(15%)** | - | - | **R$ 60.252,53** |
 
 ### 11. Lista das partes interessadas
 
@@ -172,7 +172,6 @@ Secretária de Controle Externo da Educação, da Cultura e do Desporto (SecexEd
 |Lucas Penido Antunes               | penido.lucas12@gmail.com      | 
 |Maria Luiza Ferreira Assumpção Almeida| mlfaa97@gmail.com          | 
 |Miguel Henrique de Oliveira Alves  | miguelhenriquealvesdeoliveira@gmail.com |
-| Nilo Mendonca de Brito Júnior      | nilojrmendonca@gmail.com      |
 
 #### 11.4 Coach
 
