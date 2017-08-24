@@ -4,6 +4,7 @@
 
 #### **Gerenciamento do Projeto**
  * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto)
+ * [Estrutura Analítica do Projeto]()
  * [Plano de Gerenciamento de Aquisições]()
  * [Plano de Gerenciamento de Comunicação]()
  * [Plano de Gerenciamento de Configuração de _Software_]()
