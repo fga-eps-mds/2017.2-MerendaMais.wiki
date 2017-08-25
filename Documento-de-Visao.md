@@ -29,12 +29,12 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 * SO - Sistema Operacional
 
 ## 1.4 Referências
-IBM Knowledge Center - Documento de visão: A estrutura de tópicos do documento de visão. Disponível em: [https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html](IBM Knowledge Center - Documento de visão)
+[IBM Knowledge Center - Documento de visão](https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html)
 
-BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme;OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA,André. Projeto Escola X: Documento de visão. Disponível em: <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o>
+ [Projeto Escola X - Documento de visão](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o)
 
 
-Cartilha para conselheiros do Programa Nacional de Alimentação Escolar (PNAE). Disponível em: <https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm>
+[Cartolha para o Programa Nacional de Alimentação Escolar](https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm)
 
 ## 1.5 Visão geral
 <p align = "justify">Este documento visa descrever os detalhes sobre as características do software a ser implementado, especificando o que motivou a busca da solução em um software.
