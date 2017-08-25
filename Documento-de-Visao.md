@@ -34,7 +34,7 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
  [Projeto Escola X - Documento de visão](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o)
 
 
-[Cartolha para o Programa Nacional de Alimentação Escolar](https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm)
+[Cartilha para o Programa Nacional de Alimentação Escolar](https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm)
 
 ## 1.5 Visão geral
 <p align = "justify">Este documento visa descrever os detalhes sobre as características do software a ser implementado, especificando o que motivou a busca da solução em um software.
