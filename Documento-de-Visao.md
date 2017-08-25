@@ -94,8 +94,8 @@ O documento é dividido da seguinte maneira: inicialmente, foi explorado uma vis
 
 | **Benefício para o usuário** | **Recursos de Suporte** |
  |---|---|
-| Maior agilidade na realização da fiscalização   | Realização dos checklists digitais |
-| Maior segurança na tomada de decisão    | Versão online da cartilha do PNAE e da legislação presentes na aplicação |
+| Maior agilidade na realização do agendamento das fiscalizações | Realização dos checklists digitais |
+| Maior segurança para realização de tomadas de decisão | Versão online da cartilha do PNAE e da legislação presentes na aplicação |
 
 ## 4.3 Suposições e Dependências
 
