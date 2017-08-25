@@ -11,6 +11,7 @@
 |24/08/2017 | 0.7| Faixas de Qualidade (seção 7) | Gabriela Chaves |
 |24/08/2017 | 0.8| Descrição da parte interessada ao usuário (seção 3) e Precedência e prioridade (seção 8) | Kamilla Costa Souza |
 
+
 ## Sumário
 
 # 1.Introdução
