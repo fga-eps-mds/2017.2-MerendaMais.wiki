@@ -6,6 +6,7 @@
 |24/08/2017 | 0.2 | Estruturação do Documento | Maria Luiza, Lucas Penido |
 |24/08/2017 | 0.3 | Introdução (seção 1) | Maria Luiza |
 |24/08/2017 | 0.4 | Visão geral do produto (seção 4) | Lucas Lermen |
+|24/08/2017 | 0.5 | Recursos do produto (seção 5) e Outros requisitos do produto (seção 9) | Lucas Penido |
 
 ## Sumário
 
@@ -113,20 +114,29 @@ O documento é dividido da seguinte maneira: inicialmente, foi explorado uma vis
 # 5. Recursos do produto
 
 ## 5.1 Manter Usuário
+<p align = "justify">O sistema irá manter os cadastros dos conselheiros e presidentes do CAE. Os presidentes têm o poder de manter ou não o cadastro de um conselheiro caso ele não seja do conselho.  
 
 ## 5.2 Agendar Visitas/Reuniões
+<p align = "justify">O sistema tornará possível o agendamento de visitas e/ou reuniões às escolas com a finalidade de fiscalizar a realização do PNAE. As visitas e/ou reuniões serão marcadas a partir de um conselheiro, este podendo convocar outros conselheiros, presidentes, vigilantes sanitários e afins, e também agendar um local e horário.  
 
 ## 5.3 Manter Lista de Verificação
+<p align = "justify">A cada visita o aplicativo fornecerá uma Lista de Verificação par
+a que seja feito a fiscalização das condições higiênico-sanitárias da escola. Ao final será gerado um relatório padrão.
 
 ## 5.4 Contatar as Autoridades
+<p align = "justify">A aplicação tornará possível que o conselheiro envie um email destinado às autoridades (FNDE, CGU, Ouvidoria do TCU, MPU) . Este email tem como intuito denunciar escolas que não estão cumprindo com a obrigação requerida pelo PNAE.  
 
 ## 5.5 Consultar Visitas/Reuniões
+<p align = "justify">Os conselheiros serão capazes de examinar informações referentes às visitas realizadas, como, quem compareceu e os relatórios gerados para determinadas escolas.  
 
 ## 5.6 Consultar Cartilha e Legislação
+<p align = "justify">Os conselheiros terão acesso à uma versão compacta digital da Cartilha para Conselheiros do PNAE e à Legislação, onde poderão fazer pesquisas específicas.  
 
 ## 5.7 Manter Dados
+<p align = "justify">O sistema fará uso da base de dados da Nuvem Cívica para a atualização de dados das escolas. Assim como o sistema a utilizará para manter dados dos Conselheiros e outros dados gerados pelo aplicativo.  
 
 ## 5.8 Sincronização indireta com o site
+<p align = "justify">Todos os dados gerados pelo aplicativo deverão ser acessados também pelo site, e vice-versa.  
 
 # 6. Restrições
 <p align = "justify">Algumas restrições são evidenciadas no desenvolvimento do projeto, como o tempo de desenvolvimento curto para o escopo do projeto e a necessidade de internet, já que algumas funcionalidades ficam restritas quando o usuário está offline. Quanto à interface do aplicativo, deve ser de fácil acesso e uso, para que diferentes faixas etárias consigam utilizar. A aplicação exige manutenção normal, que deve ser feita em horários de pouco uso do aplicativo.
@@ -136,7 +146,7 @@ O documento é dividido da seguinte maneira: inicialmente, foi explorado uma vis
 # 9. Outros requisitos do produto
 
 ## 9.1 Requisitos do sistema
+<p align = "justify">Para que seja possível a utilização do aplicativo, o usuário terá que dispor de um dispositivo que tenha como SO o IOS ou o Android. A versão mínima para IOS é a [A DETERMINAR] e do Android é a [A DETERMINAR]. A memória que deve estar disponível para cada SO respectivamente é [A DETERMINAR] e [A DETERMINAR].  
 
 ## 9.2 Requisitos de desempenho
-
-## 9.3 Requisitos Ambientais
+<p align = "justify">O sistema tem que suportar a conexão de todos os conselheiros ao mesmo tempo.  
