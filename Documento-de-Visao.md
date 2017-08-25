@@ -17,11 +17,11 @@
 # 1.Introdução
 
 ## 1.1 Propósito
-<p align = "justify">Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do [NOME]. Serão explicitados os aspectos principais desse processo, mostrando seus pontos vitais e as técnicas de execução, a fim de obter uma melhor compreensão de forma simplificada e diminuir os riscos.
+<p align = "justify">Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do software. Serão explicitados os aspectos principais desse processo, mostrando seus pontos vitais e as técnicas de execução, a fim de obter uma melhor compreensão do projeto como um todo e ajudar a diminuir os riscos.
 
 ## 1.2 Escopo
 <p align = "justify">Este projeto tem como finalidade auxiliar os Conselheiros de Alimentação Escolar a analisar, avaliar e fiscalizar as escolas municipais, estaduais e federais, no que se refere à merenda escolar. O projeto busca ainda permitir o agendamento de visitas e reuniões com o Conselho de Alimentação Escolar, visando sempre uma melhor compreensão das informações geradas pelo Programa Nacional de Alimentação Escolar. 
-O Tribunal de Contas da União busca um software como alternativa ao atual sistema de relatórios, visitas e fiscalização, os quais são feitos manualmente. O software deve garantir de forma eficiente a usabilidade e confiabilidade.
+O Tribunal de Contas da União busca um software como alternativa ao atual sistema de relatórios, visitas e fiscalização, os quais são feitos manualmente. O software deve ser intuitivo e deve garantir que os dados sejam confiáveis.
 
 ## 1.3 Definições, acrônimos e abreviações
 Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
@@ -44,7 +44,7 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 [Cartilha para os Conselheiros do Programa Nacional de Alimentação Escolar](https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm)
 
 ## 1.5 Visão geral
-<p align = "justify">Este documento visa descrever os detalhes sobre as características do software a ser implementado, especificando o que motivou a busca da solução em um software.
+<p align = "justify">Este documento visa descrever os detalhes sobre as características do software a ser implementado e suas técnicas para a execução do mesmo.
 O documento é dividido da seguinte maneira: inicialmente, foi explorado uma visão geral de todo o documento, exposição do problema que este projeto busca resolver e a descrição da parte interessada. Logo após, foram expostos os recursos necessários, restrições e a descrição do desempenho do produto. Por fim, foram denominados os requisitos necessários para a realização do projeto. 
 
  
