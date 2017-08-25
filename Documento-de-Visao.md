@@ -108,6 +108,7 @@ O documento é dividido da seguinte maneira: inicialmente, foi explorado uma vis
 ## 5.8 Sincronização indireta com o site
 
 # 6. Restrições
+Algumas restrições são evidenciadas no desenvolvimento do projeto, como o tempo de desenvolvimento curto para o escopo do projeto e a necessidade de internet, já que algumas funcionalidades ficam restritas quando o usuário está offline. Quanto à interface do aplicativo, deve ser de fácil acesso e uso, para que diferentes faixas etárias consigam utilizar. A aplicação exige manutenção normal, que deve ser feita em horários de pouco uso do aplicativo.
 
 # 7. Faixas de qualidade
 
