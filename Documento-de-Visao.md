@@ -17,7 +17,7 @@
 O Tribunal de Contas da União busca um software como alternativa ao atual sistema de relatórios, visitas e fiscalização, os quais são feitos manualmente. O software deve garantir de forma eficiente a usabilidade e confiabilidade.
 
 ## 1.3 Definições, acrônimos e abreviações
-<p align = "justify">Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
+Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
 * TCU - Tribunal de contas da União
 * MPU - Ministério Público da União
 * PNAE - Programa Nacional  de Alimentação Escolar
@@ -29,7 +29,7 @@ O Tribunal de Contas da União busca um software como alternativa ao atual siste
 * SO - Sistema Operacional
 
 ## 1.4 Referências
-<p align = "justify">IBM Knowledge Center - Documento de visão: A estrutura de tópicos do documento de visão. Disponível em: <https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html>
+IBM Knowledge Center - Documento de visão: A estrutura de tópicos do documento de visão. Disponível em: <https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html>
 
 BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme;OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA,André. Projeto Escola X: Documento de visão. Disponível em: <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o>
 
