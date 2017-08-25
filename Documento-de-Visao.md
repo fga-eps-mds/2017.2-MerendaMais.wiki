@@ -29,7 +29,7 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 * SO - Sistema Operacional
 
 ## 1.4 Referências
-IBM Knowledge Center - Documento de visão: A estrutura de tópicos do documento de visão. Disponível em: <https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html>
+IBM Knowledge Center - Documento de visão: A estrutura de tópicos do documento de visão. Disponível em: <[https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html](IBM Knowledge Center - Documento de visão)>
 
 BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme;OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA,André. Projeto Escola X: Documento de visão. Disponível em: <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o>
 
