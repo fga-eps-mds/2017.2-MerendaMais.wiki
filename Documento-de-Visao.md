@@ -9,6 +9,7 @@
 |24/08/2017 | 0.5 | Recursos do produto (seção 5) e Outros requisitos do produto (seção 9) | Lucas Penido |
 |24/08/2017 | 0.6| Posicionamento (seção 2) | Miguel Henrique |
 |24/08/2017 | 0.7| Faixas de Qualidade (seção 7) | Gabriela Chaves |
+|24/08/2017 | 0.7| Descrição da parte interessada ao usuário (seção 3) e Precedência e prioridade (seção 8) | Kamilla Costa Souza |
 
 ## Sumário
 
