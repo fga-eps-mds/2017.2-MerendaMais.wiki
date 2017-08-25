@@ -218,3 +218,6 @@ a que seja feito a fiscalização das condições higiênico-sanitárias da esco
 
 ## 9.2 Requisitos de desempenho
 <p align = "justify">O sistema tem que suportar a conexão de todos os conselheiros ao mesmo tempo.  
+
+# 10. Desenvolvimento do documento
+[Link para o documento no drive](https://docs.google.com/document/d/18qkUJBlXzqqEq-KntK04ZY9GvRmW7cGy473jFbYEwuE/edit?usp=sharing)
