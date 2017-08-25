@@ -83,11 +83,30 @@ O documento é dividido da seguinte maneira: inicialmente, foi explorado uma vis
 
 ## 4.1 Perspectiva do Produto
 
+<p align = "justify"> O sistema irá oferecer uma forma alternativa tanto para o agendamento de visitas às escolas, como para o envio de relatórios acerca das merendas distribuídas nas escolas. Isto será possibilitado pela inscrição do conselheiro no aplicativo. O controle destas inscrições vai ficar a cargo do Presidente do CAE de cada região. Além disso, caso sinta necessidade, o conselheiro poderá fazer uma denuncia sobre alguma escola à algum órgão competente. Dessa forma, os conselheiros terão maior facilidade e agilidade no seu trabalho.
+
 ## 4.2 Resumo das capacidades
+
+| **Benefício para o Cliente** | **Recursos de Suporte** |
+ |---|---|
+| Melhor administração dos relatórios sobre merendas escolares | Realização dos relatórios feitos e enviados diretamente pela aplicação |
+| Maior velocidade para resolver problemas em escolas com problema na merenda | Realização de denúncias aos órgão competentes |
+
+| **Benefício para o usuário** | **Recursos de Suporte** |
+ |---|---|
+| Maior agilidade na realização da fiscalização | Realização dos checklists digitais |
+| Maior segurança na tomada de decisão | Versão online da cartilha do PNAE e da legislação presentes na aplicação |
 
 ## 4.3 Suposições e Dependências
 
+* <p align = "justify">Os conselheiros possuem um celular com hardware suficiente para a execução da aplicação.
+* <p align = "justify">O aplicativo será divulgado para todos os CAE do Brasil.
+* <p align = "justify">O TCU irá fornecer as informações necessárias sobre os CAE de todos os municípios do Brasil.
+* <p align = "justify">Não é de responsabilidade da aplicação verificar falsidade ideológica no cadastro dos conselheiros.
+
 ## 4.4 Licenciamento e Instalação
+
+<p align = "justify">Acredita-se que não haverá nenhum problema de licença do software. Porém, haverá um custo para tornar o aplicativo disponível nas lojas dos fornecedores de sistema operacional para celulares, ou seja, tem-se os preços das contas de desenvolvedor da PlayStore e da AppStore, que custam U$25,00 e U$99,00 respectivamente.
 
 # 5. Recursos do produto
 
