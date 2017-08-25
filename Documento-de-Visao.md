@@ -78,32 +78,72 @@ O CAE possui algumas responsabilidades, entre elas :
 # 3. Descrições da parte interessada e do usuário  
 
 ## 3.1 Resumo da parte interessada
-
+| **Nome** | **Descrição** | **Responsabilidade**|
+ |---|---|---|
+|Equipe de Desenvolvimento|Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de Software.|Desenvolver e implementar o software descrito neste documento.|Equipe de Gestão de Projeto.|
+Estudantes da Universidade de Brasília da disciplina de métodos de Gestão de Portfólios e Projetos de Software|Desenvolvimento da aplicação,identificando possíveis problemas e apontando caminhos e soluções.|Clientes.|TCU.|Disponibilização da cartilha e especificações do trabalho voluntário dos conselheiros.|
 ## 3.2 Resumo do usuário
-
+| **Nome** | **Descrição** | 
+ |---|---|
+|Conselheiros do PNAE.|cidadãos comuns que prestam serviços voluntários ao governo a fim de controlar recursos que são destinados a alimentação em escolas públicas.|
 ## 3.3 Ambiente de usuário
-
+<p align = "justify"> O software será utilizado através de dispositivos móveis que possuem o sistema operacional Android ou IOS.
 ## 3.4 Perfis das partes interessadas
 
 ### 3.4.1 Equipe de Gestão de Projeto
+| Representantes        | Allan Jefrey Pereira Nobre,    Hugo Alves dos Santos Barbosa,    Igor  Gabriel Marciano Evangelista,     Roger da Silva Lenke                                                                                                                                                      |
+|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição             | Gerentes de Projeto                                                                                                                                                                                                                                                  |
+| Tipo                  | Estudantes da Universidade de,Brasília da disciplina de Gestão de Portfólios e Projetos de Software.                                                                                                                                                                 |
+| Responsabilidades     | Estabelecer metas e prazos, assim comoorganizar a equipe conduzindo-a aos objetivos propostos.                                                                                                                                                                       |
+| Critérios de Sucesso  | Manter a equipe comprometida com o projeto, contribuir com o crescimento profissional da equipe de desenvolvimento, estabelecer um processo de desenvolvimento de software bem definido e entregar o produto dentro do prazo, custo e nível de qualidade planejados. |
+| Envolvimento          | Alto.                                                                                                                                                                                                                                                                |
+| Comentários/Problemas | O desafio em gerenciar um projeto com clientes reais a fim de se obter sucesso na aplicação.                                                                                                                                                                         |
 
 ### 3.4.2 Equipe de Desenvolvimento
+| Representantes        | Gabriela Chaves de Moraes, Kamilla Costa Souza, Lucas Arthur Lermen, Lucas Penido Antunes, Maria Luiza Ferreira Assumpção Almeida, Miguel Henrique de Oliveira Alves                                                                                                                                  |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição             | Desenvolvedores                                                                                                                                                                                                                                                                                  |
+| Tipo                  | Estudantes da Universidade de Brasília da Disciplina de Métodos de Desenvolvimento de Software.                                                                                                                                                                                                  |
+| Responsabilidades     | Desenvolvimento, Implementação e Testagem da Aplicação.                                                                                                                                                                                                                                          |
+| Critérios de Sucesso  | Entrega do software com as funções requisitadas implementadas dentro do prazo estipulado.                                                                                                                                                                                                        |
+| Envolvimento          | Alto.                                                                                                                                                                                                                                                                                            |
+| Comentários/Problemas | O desafio em lidar com as peculiaridades de uma aplicação feita em uma multiplataforma (Android e IOS) em um projeto de porte maior do que qualquer outro feito pelos integrantes da equipe de desenvolvimento, além do fator programar em equipe que será uma novidade para os desenvolvedores. 
 
-### 3.4.3 Corpo docente
-
-### 3.4.4 Tribunal de Contas da União
-
+### 3.4.3 Tribunal de Contas da União
+| Representantes        | Ismar Barbosa Cruz, Marcela de Oliveira Timóteo                                                                                                                                                                                                                                                                                                                                                         |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição             | Secretários de Controle Externo da Educação, Cultura e Desporto que trabalham em órgão auxiliar do congresso nacional com o objetivo de minimizar problemas no sistema de controle de recursos públicos destinados a alimentar crianças e adolescentes em escolas e universidades públicas, atuando de maneira preventiva para que fraudes e 0,a ineficiência do serviço prestado não venha acontecer. |
+| Tipo                  | Secretários de Controle Externo da Educação, Cultura e Desporto.                                                                                                                                                                                                                                                                                                                                       |
+| Responsabilidades     | Designar os principais requisitos e quais informações relevantes para o conselheiro que deve conter no aplicativo.                                                                                                                                                                                                                                                                                     |
+| Critérios de Sucesso  | O aplicativo deve facilitar o trabalho voluntário do conselheiro de forma que não se tenha dificuldades no uso do aplicativo e que isso não interfira na segurança da aplicação.                                                                                                                                                                                                                       |
+| Envolvimento          | Alto.                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Comentários/Problemas | Solicitação de funcionalidades do aplicativo que ainda não fazem parte do conhecimento técnico dos desenvolvedores.                                                                                                                                                                                                                                                                                    |
 ## 3.5 Perfis dos usuários
 
-### 3.5.1 Visitantes
+### 3.5.1 Conselheiros
+| Representantes        | Conselheiros do Programa Nacional de Alimentação Escolar.                                                                                                    |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição             | Trabalhador voluntário que recolhe dados e faz o controle dos recursos públicos destinados à alimentação escolar.                                            |
+| Tipo                  | Usuário Avançado.                                                                                                                                            |
+| Responsabilidades     | Ter conhecimento de todas as funcionalidades do aplicativo para que seu trabalho possa ser feito da forma mais prática e rápida possível.                    |
+| Critérios de Sucesso  | Explorar todas as funcionalidades da aplicação e ter um aparelho em boas condições de uso que segue todos os requisitos para que a aplicação funcione bem.   |
+| Envolvimento          | Baixo.                                                                                                                                                       |
+| Comentários/Problemas | Problemas de adaptação que o conselheiro pode vir a ter em relação ao aplicativo, uma vez que não é exigido nenhuma experiência técnica para o uso do mesmo. |
 
 ## 3.6 Principais necessidades da parte interessada ou do Usuário
+| Necessidade                                                                                      | Prioridade | Preocupações                                                                   | Solução Proposta                                                                                                        | Solução Atual                                                                         |
+|--------------------------------------------------------------------------------------------------|------------|--------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| Realização de fiscalização eficiente.                                                            | Alta       | Conselheiro perder tempo durante a fiscalização elaborando relatórios.         | Desenvolver uma aplicação com funcionalidade de gerar relatórios, automatizando e agilizando o serviço dos conselheiros | Preparar os conselheiros que serão os usuários propriamente dito para essa aplicação. |
+| Necessidade do TCU de realizar medições a nível nacional em cima das operações dos conselheiros. | Média.     | O usuário não ter segurança em armazenar todos os dados coletados na aplicação | Construir a estrutura de dados da aplicação de maneira que ela se adeque a nuvem cívica                                 | Realização de um censo nacional.                                                      |
 
 ## 3.7 Alternativas e Concorrência
 
 ### 3.7.1 Métodos tradicionais do serviço voluntário dos conselheiros
+<p align = "justify"> Por fatores como inexperiência com o uso de novas tecnologias ou até mesmo adequação a uma rotina de serviço tradicional utilizando apenas papel e caneta, alguns conselheiros podem se opor e ter preferência por não fazer uso, descartando o uso do aplicativo.
 
 ### 3.7.2 PNAE
+<p align = "justify">O programa nacional de alimentação escolar possui um aplicativo mobile que visa facilitar e abranger todas as necessidades e carências em relação a falta de informatização dos dados coletados pelos conselheiros, uma vez que terão a sua disposição todas as funcionalidades necessárias para que seu serviço voluntário seja realizado de forma segura, prática e rápida.
 
 # 4. Visão geral do produto
 
@@ -167,6 +207,8 @@ a que seja feito a fiscalização das condições higiênico-sanitárias da esco
 # 7. Faixas de qualidade
 <p align = "justify">A aplicação será de fácil manipulação e terá uma interface intuitiva com objetivo de facilitar e simplificar o trabalho dos conselheiros. Funcionará em todos os dispositivos que suportam os sistemas operacionais IOS ou Android. O sistema terá algumas funções que poderão operar em modo offline, caso o usuário não esteja conectado a internet, buscará evitar a perda de dados em caso de falta de bateria ou acesso a internet limitado e procurará ser o mais estável e confiável possível.
 
+# 8. Procedência e Prioridade
+<p align = "justify"> O aplicativo tem como prioridade o desenvolvimento de ferramentas que tornem o trabalho voluntário do conselheiro mais fácil, ágil, eficiente e confiável com a elaboração de roteiros, modelos,checklists, geração automática de relatórios, versão online da cartilha para que o conselheiro possam acessar a qualquer momento se for necessário, automação para agendamento de visitas, compartilhamento de agenda com outros conselheiros.
 
 # 9. Outros requisitos do produto
 
