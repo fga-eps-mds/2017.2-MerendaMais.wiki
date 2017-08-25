@@ -7,6 +7,7 @@
 |24/08/2017 | 0.3 | Introdução (seção 1) | Maria Luiza |
 |24/08/2017 | 0.4 | Visão geral do produto (seção 4) | Lucas Lermen |
 |24/08/2017 | 0.5 | Recursos do produto (seção 5) e Outros requisitos do produto (seção 9) | Lucas Penido |
+|24/08/2017 | 0.6| Posicionamento (seção 2) | Miguel Henrique |
 
 ## Sumário
 
@@ -44,13 +45,34 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 O documento é dividido da seguinte maneira: inicialmente, foi explorado uma visão geral de todo o documento, exposição do problema que este projeto busca resolver e a descrição da parte interessada. Logo após, foram expostos os recursos necessários, restrições e a descrição do desempenho do produto. Por fim, foram denominados os requisitos necessários para a realização do projeto. 
 
  
-# 2. Posição
+# 2. Posicionamento
 
 ## 2.1 Oportunidade de Negócios
+<p align = "justify">No atual cenário político brasileiro, é evidente a necessidade de fiscalização efetiva sobre o uso dos recursos públicos. Assim o mesmo ocorre em relação ao PNAE, programa que tem como objetivo prover alimentação nas escolas e educação alimentar para todos os estudantes da rede pública. 
+<p align = "justify">Nesse programa, os municípios e as escolas estaduais recebem recursos do governo federal, com a função de realizar os procedimentos necessários para adquirir alimentos de qualidade que serão utilizados na alimentação escolar dos alunos. Tal prática é fiscalizada pelo CAE (Conselho de Alimentação Escolar), órgão colegiado com caráter fiscalizador e deliberativo. É formado por cidadãos voluntários, os chamados conselheiros.
+O CAE possui algumas responsabilidades, entre elas : 
+
+* Monitorar e fiscalizar a aplicação dos recursos públicos e o cumprimento do que está estabelecido em seus documentos;
+* Analisar a prestação de contas e elaborar o Parecer Conclusivo;
+* Comunicar ao FNDE, ao TCU e a outros órgãos de controle as irregularidades observadas;
+<p align = "justify">O desenvolvimento de uma aplicação que capacite e auxilie o conselheiro do programa a ser efetivo no exercício de sua função é do interesse do governo e possui um amplo cenário para se desenvolver e tomar porte. Além de possibilitar que o conselheiro receba informações importantes e direcionamento quanto ao seu proceder, também permite que relatórios e audições sejam gerados e armazenados para futura análise e uso do Governo. Assim a aplicação apoia a atividade dos conselheiros e proporciona uma fiscalização mais segura e eficaz, visto que, atualmente, tal exercício é feito de forma manual por meio de visitas e anotações dos registros obtidos em papel.
+
 
 ## 2.2 Instrução do problema
+| O problema seria        | a dificuldade dos conselheiros em conseguir fiscalizar efetivamente a utilização dos recursos destinados à alimentação escolar e sua organização |
+|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| que afeta               | estudantes do ensino público brasileiro                                                                                                          |
+| cujo impacto é          | uma alimentação desequilibrada e uma educação prejudicada                                                                                        |
+| e uma boa solução seria | um aplicativo que permita aos conselheiros organizar suas atividades diárias e simplificar a fiscalização das escolas                            |
 
 ## 2.3 Instrução de posição do produto
+| Para          | Conselheiros do PNAE                                                                                                                     |
+|---------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| que           | precisam de auxílio no trabalho de fiscalização da eficiência e regularidade na utilização dos recursos destinados à alimentação escolar |
+| o             | [NOME] é um aplicativo mobile                                                                                                            |
+| que           | auxilia na organização, informação e atuação do conselheiro                                                                              |
+| diferente de  | visitas onde as verificações, relatórios e conclusões são feitas a mão em papel                                                          |
+| nosso produto | oferece uma forma dinâmica e padronizada para o trabalho do conselheiro, facilitando a fiscalização e armazenando os dados encontrados   |
 
 # 3. Descrições da parte interessada e do usuário  
 
