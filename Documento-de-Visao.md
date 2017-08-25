@@ -4,7 +4,7 @@
 |---|---|---|---|
 |24/08/2017 | 0.1 | Criação do Documento de Visão. | Maria Luiza, Lucas Penido |
 |24/08/2017 | 0.2 | Estruturação do Documento | Maria Luiza, Lucas Penido |
-|24/08/2017 | 0.3 | Introdução (seção 1) | Maria Luiza |
+|24/08/2017 | 0.3 | Introdução (seção 1) e Restrições (seção 6) | Maria Luiza |
 |24/08/2017 | 0.4 | Visão geral do produto (seção 4) | Lucas Lermen |
 |24/08/2017 | 0.5 | Recursos do produto (seção 5) e Outros requisitos do produto (seção 9) | Lucas Penido |
 |24/08/2017 | 0.6| Posicionamento (seção 2) | Miguel Henrique |
