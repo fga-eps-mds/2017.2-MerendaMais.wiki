@@ -2,7 +2,7 @@
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 |---|---|---|---|
-|24/08/2017 | 0.1 | Criação do Documento de Visão. | Maria Luiza, Lucas Penido |
+|24/08/2017 | 0.1 | Iniciação do Documento | Maria Luiza, Lucas Penido |
 |24/08/2017 | 0.2 | Estruturação do Documento | Maria Luiza, Lucas Penido |
 |24/08/2017 | 0.3 | Introdução (seção 1) e Restrições (seção 6) | Maria Luiza |
 |24/08/2017 | 0.4 | Visão geral do produto (seção 4) | Lucas Lermen |
@@ -79,16 +79,18 @@ O CAE possui algumas responsabilidades, entre elas :
 # 3. Descrições da parte interessada e do usuário  
 
 ## 3.1 Resumo da parte interessada
-| **Nome** | **Descrição** | **Responsabilidade**|
- |---|---|---|
-|Equipe de Desenvolvimento|Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de Software.|Desenvolver e implementar o software descrito neste documento.|Equipe de Gestão de Projeto.|
-Estudantes da Universidade de Brasília da disciplina de métodos de Gestão de Portfólios e Projetos de Software|Desenvolvimento da aplicação,identificando possíveis problemas e apontando caminhos e soluções.|Clientes.|TCU.|Disponibilização da cartilha e especificações do trabalho voluntário dos conselheiros.|
+| Nome                        | Descrição                                                                                                      | Responsabilidade                                                                                |
+|-----------------------------|----------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
+| Equipe de Desenvolvimento   | Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de Software.                | Desenvolver e implementar o software descrito neste documento.                                  |
+| Equipe de Gestão de Projeto | Estudantes da Universidade de Brasília da disciplina de métodos de Gestão de Portfólios e Projetos de Software | Desenvolvimento da aplicação,identificando possíveis problemas e apontando caminhos e soluções. |
+| Clientes                    | TCU                                                                                                            | Disponibilização da cartilha e especificações do trabalho voluntário dos conselheiros.          |
 ## 3.2 Resumo do usuário
 | **Nome** | **Descrição** | 
  |---|---|
 |Conselheiros do PNAE.|cidadãos comuns que prestam serviços voluntários ao governo a fim de controlar recursos que são destinados a alimentação em escolas públicas.|
 ## 3.3 Ambiente de usuário
-<p align = "justify"> O software será utilizado através de dispositivos móveis que possuem o sistema operacional Android ou IOS.
+<p align = "justify"> A aplicação mobile será utilizada através de dispositivos móveis que possuem o sistema operacional Android ou IOS.  
+
 ## 3.4 Perfis das partes interessadas
 
 ### 3.4.1 Equipe de Gestão de Projeto
