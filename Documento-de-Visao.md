@@ -4,6 +4,8 @@
 |---|---|---|---|
 |24/08/2017 | 0.1 | Criação do Documento de Visão. | Maria Luiza, Lucas Penido |
 |24/08/2017 | 0.2 | Estruturação do Documento | Maria Luiza, Lucas Penido |
+|24/08/2017 | 0.3 | Introdução (seção 1) | Maria Luiza |
+|24/08/2017 | 0.4 | Visão geral do produto (seção 4) | Lucas Lermen |
 
 ## Sumário
 
