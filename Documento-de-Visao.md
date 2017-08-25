@@ -10,14 +10,14 @@
 # 1.Introdução
 
 ## 1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do [NOME]. Serão explicitados os aspectos principais desse processo, mostrando seus pontos vitais e as técnicas de execução, a fim de obter uma melhor compreensão de forma simplificada e diminuir os riscos.
+<p align = "justify">Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do [NOME]. Serão explicitados os aspectos principais desse processo, mostrando seus pontos vitais e as técnicas de execução, a fim de obter uma melhor compreensão de forma simplificada e diminuir os riscos.
 
 ## 1.2 Escopo
-Este projeto tem como finalidade auxiliar os Conselheiros de Alimentação Escolar a analisar, avaliar e fiscalizar as escolas municipais, estaduais e federais, no que se refere à merenda escolar. O projeto busca ainda permitir o agendamento de visitas e reuniões com o Conselho de Alimentação Escolar, visando sempre uma melhor compreensão das informações geradas pelo Programa Nacional de Alimentação Escolar. 
+<p align = "justify">Este projeto tem como finalidade auxiliar os Conselheiros de Alimentação Escolar a analisar, avaliar e fiscalizar as escolas municipais, estaduais e federais, no que se refere à merenda escolar. O projeto busca ainda permitir o agendamento de visitas e reuniões com o Conselho de Alimentação Escolar, visando sempre uma melhor compreensão das informações geradas pelo Programa Nacional de Alimentação Escolar. 
 O Tribunal de Contas da União busca um software como alternativa ao atual sistema de relatórios, visitas e fiscalização, os quais são feitos manualmente. O software deve garantir de forma eficiente a usabilidade e confiabilidade.
 
 ## 1.3 Definições, acrônimos e abreviações
-Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
+<p align = "justify">Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
 * TCU - Tribunal de contas da União
 * MPU - Ministério Público da União
 * PNAE - Programa Nacional  de Alimentação Escolar
@@ -29,7 +29,7 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 * SO - Sistema Operacional
 
 ## 1.4 Referências
-IBM Knowledge Center - Documento de visão: A estrutura de tópicos do documento de visão. Disponível em: <https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html>
+<p align = "justify">IBM Knowledge Center - Documento de visão: A estrutura de tópicos do documento de visão. Disponível em: <https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html>
 
 BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme;OLIVEIRA, Vinícius; BARCELOS, Filipe; SOUSA,André. Projeto Escola X: Documento de visão. Disponível em: <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o>
 
@@ -37,7 +37,7 @@ BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme;OLIVEIRA, Vinícius; BARCELOS
 Cartilha para conselheiros do Programa Nacional de Alimentação Escolar (PNAE). Disponível em: <https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm>
 
 ## 1.5 Visão geral
-Este documento visa descrever os detalhes sobre as características do software a ser implementado, especificando o que motivou a busca da solução em um software.
+<p align = "justify">Este documento visa descrever os detalhes sobre as características do software a ser implementado, especificando o que motivou a busca da solução em um software.
 O documento é dividido da seguinte maneira: inicialmente, foi explorado uma visão geral de todo o documento, exposição do problema que este projeto busca resolver e a descrição da parte interessada. Logo após, foram expostos os recursos necessários, restrições e a descrição do desempenho do produto. Por fim, foram denominados os requisitos necessários para a realização do projeto. 
 
  
@@ -108,7 +108,7 @@ O documento é dividido da seguinte maneira: inicialmente, foi explorado uma vis
 ## 5.8 Sincronização indireta com o site
 
 # 6. Restrições
-Algumas restrições são evidenciadas no desenvolvimento do projeto, como o tempo de desenvolvimento curto para o escopo do projeto e a necessidade de internet, já que algumas funcionalidades ficam restritas quando o usuário está offline. Quanto à interface do aplicativo, deve ser de fácil acesso e uso, para que diferentes faixas etárias consigam utilizar. A aplicação exige manutenção normal, que deve ser feita em horários de pouco uso do aplicativo.
+<p align = "justify">Algumas restrições são evidenciadas no desenvolvimento do projeto, como o tempo de desenvolvimento curto para o escopo do projeto e a necessidade de internet, já que algumas funcionalidades ficam restritas quando o usuário está offline. Quanto à interface do aplicativo, deve ser de fácil acesso e uso, para que diferentes faixas etárias consigam utilizar. A aplicação exige manutenção normal, que deve ser feita em horários de pouco uso do aplicativo.
 
 # 7. Faixas de qualidade
 
