@@ -8,6 +8,7 @@
 |24/08/2017 | 0.4 | Visão geral do produto (seção 4) | Lucas Lermen |
 |24/08/2017 | 0.5 | Recursos do produto (seção 5) e Outros requisitos do produto (seção 9) | Lucas Penido |
 |24/08/2017 | 0.6| Posicionamento (seção 2) | Miguel Henrique |
+|24/08/2017 | 0.7| Faixas de Qualidade (seção 7) | Gabriela Chaves |
 
 ## Sumário
 
@@ -164,6 +165,8 @@ a que seja feito a fiscalização das condições higiênico-sanitárias da esco
 <p align = "justify">Algumas restrições são evidenciadas no desenvolvimento do projeto, como o tempo de desenvolvimento curto para o escopo do projeto e a necessidade de internet, já que algumas funcionalidades ficam restritas quando o usuário está offline. Quanto à interface do aplicativo, deve ser de fácil acesso e uso, para que diferentes faixas etárias consigam utilizar. A aplicação exige manutenção normal, que deve ser feita em horários de pouco uso do aplicativo.
 
 # 7. Faixas de qualidade
+<p align = "justify">A aplicação será de fácil manipulação e terá uma interface intuitiva com objetivo de facilitar e simplificar o trabalho dos conselheiros. Funcionará em todos os dispositivos que suportam os sistemas operacionais IOS ou Android. O sistema terá algumas funções que poderão operar em modo offline, caso o usuário não esteja conectado a internet, buscará evitar a perda de dados em caso de falta de bateria ou acesso a internet limitado e procurará ser o mais estável e confiável possível.
+
 
 # 9. Outros requisitos do produto
 
