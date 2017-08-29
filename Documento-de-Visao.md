@@ -176,7 +176,9 @@ O CAE possui algumas responsabilidades, entre elas :
 
 ## 4.4 Licenciamento e Instalação
 
-<p align = "justify">Acredita-se que não haverá nenhum problema de licença do software. Porém, haverá um custo para tornar o aplicativo disponível nas lojas dos fornecedores de sistema operacional para celulares, ou seja, tem-se os preços das contas de desenvolvedor da PlayStore e da AppStore, que custam U$25,00 e U$99,00 respectivamente.
+<p align = "justify">A licença de software  a ser à priori utilizada é a GP, licença que é designada para aumentar a troca e compartilhamentos de trabalhos de software. Essa licença garante que se tenha liberdade de distribuir cópias do software e receber o código fonte do programa para modificá-lo ou usá-lo em algum outro software. Ela também prevê que o código, ao ser atualizado, deve ser marcado como tal para que essas novas versões do software não sejam atribuídas de maneira errada aos desenvolvedores de versões anteriores. Além disso, o uso de patentes para impor restrições às liberdades de qualquer outro usuário com relação ao programa, modificado ou não, viola a licença.
+<p align = "justify">Haverá um custo para tornar o aplicativo disponível nas lojas dos fornecedores de sistema operacional para celulares, ou seja, tem-se os preços das contas de desenvolvedor da PlayStore e da AppStore, que custam U$25,00 e U$99,00 respectivamente.
+
 
 # 5. Recursos do produto
 
