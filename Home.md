@@ -20,7 +20,7 @@
 |Maria Luiza Ferreira Assumpção Almeida| mlfaa97@gmail.com          | [@mlfaa](https://github.com/mlfaa)|
 |Miguel Henrique de Oliveira Alves  | miguelhenriquealvesdeoliveira@gmail.com | [@Miguel-Alves](https://github.com/Miguel-Alves)|
 
-## Coaches
+## Coach
 
 |     Membro     |        E-mail       |     GitHub    |
 |:--------------:|:-------------------:|:-------------:|
