@@ -15,7 +15,6 @@
  * [Plano de Gerenciamento de Qualidade]()
  * [Plano de Gerenciamento de Risco]()
  * [Plano de Gerenciamento de Recursos Humanos]()
- * [Plano de Gerenciamento de Tempo]()
 
 #### **Desenvolvimento de _Software_**
  * [Documento de Arquitetura]()
