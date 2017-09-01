@@ -44,15 +44,17 @@
 
 ### 3. Plano de gerenciamento de mudanças
 
-### 4. Manutenção da integridade
+### 4. Manutenção da integridade das linhas de base de medição do desempenho
+
+<p align = "justify">As medidas são estabelecidas a fim de garantir que as linhas de base do projeto estejam consistentes e alinhadas ao objetivo, sendo bem administradas durante a execução do projeto. Consequentemente, o escopo deve ser sempre validado com o cliente, de modo que qualquer mudança necessitará de sua aprovação, para garantir assim que o projeto esteja de acordo com as expectativas. O custo será administrado através de medições em planilhas contendo o custo de cada atividade realizada e o cálculo do valor agregado daquela atividade. O tempo será medido através de planilhas de horas em que cada integrante da equipe, tanto da equipe de gerenciamento quanto de desenvolvimento, é responsável por registrar o tempo de início e tempo de término ao se realizar uma atividade relacionada ao projeto.
 
 ### 5. Linhas de base
 
-#### 5.1. Linha de base do Escopo
+ * #### 5.1. Linha de base do Escopo
 
-#### 5.2. Linha de base do Cronograma
+ * #### 5.2. Linha de base do Cronograma
 
-#### 5.3. Linha de base dos Custos
+ * #### 5.3. Linha de base dos Custos
 
 ### 6. Planos de Gerenciamento
 
