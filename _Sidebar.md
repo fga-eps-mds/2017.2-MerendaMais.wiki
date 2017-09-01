@@ -8,7 +8,7 @@
  * [Plano de Gerenciamento de Aquisições]()
  * [Plano de Gerenciamento de Comunicação]()
  * [Plano de Gerenciamento de Configuração de _Software_]()
- * [Plano de Gerenciamento de Cronograma]()
+ * [Plano de Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Cronograma#5-cronograma-do-projeto)
  * [Plano de Gerenciamento de Custo]()
  * [Plano de Gerenciamento de Escopo]()
  * [Plano de Gerenciamento do Projeto]()
