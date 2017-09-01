@@ -11,8 +11,7 @@
 | 29/08/2017 | 7.0 | Ciclo de vida do projeto | Roger Lenke |
 | 29/08/2017 | 8.0 | Linha de base do escopo | Hugo Alves |
 | 29/08/2017 | 9.0 | Linha de base do cronograma | Hugo Alves |
-| 29/08/2017 | 10.0 | Plano de gerenciamento de configurações | Hugo Alves |
-| 31/08/2017 | 11.0 | Refatoração do Documento | Allan Nobre |
+| 31/08/2017 | 10.0 | Refatoração do Documento | Allan Nobre |
 
 -----
 
@@ -57,6 +56,19 @@
  * #### 5.3. Linha de base dos Custos
 
 ### 6. Planos de Gerenciamento
+Os planos dentro deste documento foram feitos separadamente nos artefatos abaixo:
+ * [Plano de Gerenciamento de Aquisições]
+ * [Plano de Gerenciamento de Comunicação]
+ * [Plano de Gerenciamento de Configuração de _Software_]
+ * [Plano de Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Cronograma)
+ * [Plano de Gerenciamento de Custo]
+ * [Plano de Gerenciamento de Escopo]
+ * [Plano de Gerenciamento de Iterações]
+ * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-do-Projeto)
+ * [Plano de Gerenciamento de Qualidade]
+ * [Plano de Gerenciamento de Recursos Humanos]
+ * [Plano de Gerenciamento de Risco]
+ * [Plano de Gerenciamento de Requisitos]
 
 ### 7. Referências Bibliográficas
 
