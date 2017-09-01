@@ -19,6 +19,28 @@
 
 [2. Ciclo de vida do projeto](#2-ciclo-de-vida-do-projeto)  
 
+[3. Plano de gerenciamento de mudanças](#3-plano-de-gerenciamento-de-mudanças)  
+
+[4. Manutenção da integridade das linhas de base de medição do desempenho](#4-manutenção-da-integridade-das-linhas-de-base-de-medição-do-desempenho)  
+
+[5. Linhas de base](#5-linhas-de-base)  
+
+* [5.1. Linha de base do Escopo](#21-linha-de-base-do-escopo)
+
+* [5.2. Linha de base do Cronograma](#21-linha-de-base-do-cronograma)
+
+* [5.3. Linha de base dos Custos](#21-linha-de-base-dos-custos)
+
+[6. Planos de Gerenciamento](#6-planos-de-gerenciamento)
+
+[7. Referências Bibliográficas](#5-referências-bibliográficas)
+
+-----  
+
+### 1. Introdução
+
+### 2. Ciclo de vida do projeto  
+
 Um ciclo de vida é definido pelo conjunto de fases que existem no decorrer de um projeto, desde o início até a sua finalização e possivel entrega. O objetivo de definir um ciclo de vida é criar uma estrutura para o gerenciamento do projeto, independente de qual área de negócios este deseje atingir.
 	Segundo o PMBok, qualquer projeto pode ser estruturado no seguinte ciclo de vida genérico:
 * Início do projeto,
@@ -46,30 +68,6 @@ Já o Scrum é uma metodologia ágil (adaptativa), que tem como objetivo proporc
 | Organização e preparação | RUP (Elaboração) |
 | Execução do trabalho do projeto | RUP (Início da fase de Construção); <br> & <br> Scrum; |
 | Encerramento do projeto | Scrum; |
-
-
-[3. Plano de gerenciamento de mudanças](#3-plano-de-gerenciamento-de-mudanças)  
-
-
-[4. Manutenção da integridade das linhas de base de medição do desempenho](#4-manutenção-da-integridade-das-linhas-de-base-de-medição-do-desempenho)  
-
-[5. Linhas de base](#5-linhas-de-base)  
-
-* [5.1. Linha de base do Escopo](#21-linha-de-base-do-escopo)
-
-* [5.2. Linha de base do Cronograma](#21-linha-de-base-do-cronograma)
-
-* [5.3. Linha de base dos Custos](#21-linha-de-base-dos-custos)
-
-[6. Planos de Gerenciamento](#6-planos-de-gerenciamento)
-
-[7. Referências Bibliográficas](#5-referências-bibliográficas)
-
------  
-
-### 1. Introdução
-
-### 2. Ciclo de vida do projeto
 
 ### 3. Plano de gerenciamento de mudanças
 
