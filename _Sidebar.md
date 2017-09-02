@@ -1,5 +1,7 @@
 <h1 align="center">Grupo 3</h1>
 
+* [Home](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki)
+
 ## **_Release_ 1**
 
 #### **Gerenciamento do Projeto**
