@@ -3,10 +3,11 @@
 ## Histórico de Revisões
 | Data | Versão | Descrição | Autores |
 |:----:|:------:|:---------:|:-------:|
-| 03/09/2017 | 0.1 | Planejamento dos Riscos  | Toda a Equipe |
+| 03/09/2017 | 1.0 | Planejamento dos Riscos  | Toda a Equipe |
 
 
 ----------
+
 ## Sumário
 [1. Introdução](#1-introdução)  
 [2. Gerência dos Riscos](#2-gerência-dos-riscos)  
@@ -15,7 +16,7 @@
 [5. Análise qualitativa dos Riscos](#5-análise-qualitativa-dos-riscos)  
 [6. Análise quantitativa dos Riscos](#6-análise-quantitativa-dos-riscos)  
 [7. Planejamento de Resposta dos Riscos](#7-planejamento-de-resposta-dos-riscos)  
-[8. Controle dos Riscos](#8-controle-dos-riscos)
+[8. Controle dos Riscos](#8-controle-dos-riscos)  
 [9. Referências](#9-referências)  
 
 ----------
