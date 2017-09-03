@@ -4,6 +4,7 @@
 | Data | Versão | Descrição | Autores |
 |:----:|:------:|:---------:|:-------:|
 | 03/09/2017 | 1.0 | Planejamento dos Riscos  | Toda a Equipe |
+| 03/09/2017 | 2.0 | Atualização das tabelas de Quantificação do Impacto e Probabilidade | Toda a Equipe |
 
 
 ----------
@@ -152,27 +153,27 @@ Os riscos então devem ser classificados usando a seguinte escala:
 
 A tabela abaixo deve ser usada como referência:
 
-| Impacto | Intervalo |
-|:-------------:|:---------:|
-| **Muito Baixo** | menor que 20% |
-| **Baixo** | de 21% a 40% |
-| **Médio** | de 41% a 60% |
-| **Alto** | de 61% a 80% |
-| **Muito Alto** | Acima de 80% |
+| Impacto | Intervalo | Descrição | Representação |
+|:-------------:|:---------:|:---------:|:---------:|
+| **Muito Baixo** | menor que 20% |Impacto inexpressivo no desenvolvimento do projeto|1|
+| **Baixo** | de 21% a 40% |Pouco impacto no desenvolvimento do projeto|2|
+| **Médio** | de 41% a 60% |Há impacto considerável porém de fácil recuperação |3|
+| **Alto** | de 61% a 80% |Há grande impacto no desenvolvimento do projeto|4|
+| **Muito Alto** | Acima de 80% |O impacto inviabiliza o projeto|5|
 
-### 6.2. Quatificação da Probabilidade
+### 6.2. Quantificação da Probabilidade
 
 Para quantificar os riscos em relação a sua probabilidade de ocorrência a seguinte tabela deve ser usada:
 
-| Probabilidade | Intervalo |
-|:-------------:|:---------:|
-| **Muito Baixa** | menor que 10% |
-| **Baixa** | de 11% a 30% |
-| **Média** | de 31% a 50% |
-| **Alta** | de 51% a 60% |
-| **Muito Alta** | de 61% a 70% |
+| Probabilidade | Intervalo | Representação | 
+|:-------------:|:---------:|:---------:|
+| **Muito Baixa** | menor que 10% |1|
+| **Baixa** | de 11% a 30% |2|
+| **Média** | de 31% a 50% |3|
+| **Alta** | de 51% a 60% |4|
+| **Muito Alta** | de 61% a 70% |5|
 
-### 6.3. Quatificação da Prioridade
+### 6.3. Quantificação da Prioridade
 
 <p align = "justify">Para definir a prioridade do risco deve-se relacionar a Probabilidade com o Impacto do risco como na tabela a seguir:
 
