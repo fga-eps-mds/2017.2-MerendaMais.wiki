@@ -19,10 +19,10 @@
  * [Plano de Gerenciamento de Recursos Humanos]()
 
 #### **Desenvolvimento de _Software_**
- * [Documento de Arquitetura]()
  * [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Documento-de-Visao)
- * [Especificação Suplementar]()
- * [Especificações de Casos de Teste]()
+ * [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Documento-de-Arquitetura)
  * [Especificações de Casos de Uso]()
+ * [Especificações de Casos de Teste]()
+ * [Especificação Suplementar]()
  * [Protótipo de Alta Fidelidade]()
  * [Relatório de Execução dos Casos de Teste]()
