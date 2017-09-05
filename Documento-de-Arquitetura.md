@@ -16,11 +16,35 @@
 
 # 4. Visão de Casos de Uso
 
-## 4.1. Diagrama de Casos de Uso
+### 4.1 Diagrama de Casos de Uso
 
-## 4.2. Atores
+### 4.2 Atores
 
-## 4.3. Descrição de Casos de Uso
+* **Conselheiro** - Ele é o usuário do sistema e dispõe do recurso de pesquisar escola, acessar visita e relatórios feitos, agendar evento (visita ou reunião),  convidar conselheiros para visitas ou reuniões e agente sanitário somente para visitas, realizar login, cadastrar conselheiro, realizar denúncias, consultar informações (cartilha, legislação e informações sobre reuniões) e iniciar a fiscalização.
+* **Presidente** - É um tipo de conselheiro que herda todas as funcionalidades de um conselheiro comum e dispõe do recurso de gerenciar o registro.
+
+## 4.2 Descrições de Casos de Uso
+
+| **Caso de uso** | **Descrição** |
+| --- | --- |
+| **UC01 - Cadastrar conselheiro** | Realiza cadastro do conselheiro. |
+| **UC02 - Realizar login** | Efetua o login do conselheiro. |
+| **UC03 - Realizar denúncia** | Realiza denúncia de irregularidades. |
+| **UC04 - Anexar arquivo** | Anexa um arquivo a denúncia. |
+| **UC05 - Consultar informação** | Consultar informações sobre a cartilha, legislação e reuniões. |
+| **UC06 - Consultar cartilha** | Fazer busca de informações contidas na cartilha. |
+| **UC07 - Consultar legislação** | Fazer busca de informações contidas na legislação relacionadas à merenda e ao PNAE. |
+| **UC08 -  Consultar reunião** | Visualizar informações em uma reunião marcada ou realizada. |
+| **UC09 - Agendar evento** | Agenda um evento. |
+| **UC10 - Agendar visita** | Agenda uma visita à escola desejada.  |
+| **UC11 - Agendar reunião** | Agenda reunião com o CAE do conselheiro. |
+| **UC12 - Convidar conselheiro** | Convida conselheiros para a reunião ou para a visita. |
+| **UC13 - Convidar agente** | Convida um agente da vigilância sanitário para a visita em uma escola.  |
+| **UC14 - Pesquisar escola** | Fazer busca de informações de uma escola. |
+| **UC15 - Acessar visita** | Visualizar as informações das visitas feitas na escola determinada. |
+| **UC16 - Acessar relatório** | Visualizar as informações dos relatórios feitos relacionados à escola determinada.  |
+| **UC17 - Atualizar Informações de contato** | Atualizar informações do conselheiro. |
+
 
 # 5. Visão Lógica
 
