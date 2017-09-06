@@ -52,8 +52,10 @@
 ## 1.4. Referências
 
 Este documento faz referência aos seguintes links e/ou documentos:
-<p align = "justify">1.[Documento de arquitetura de software.](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm)
-<p align = "justify">2.[Cartilha para conselheiros do Programa Nacional de Alimentação Escolar (PNAE)](https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm )
+
+[Documento de arquitetura de software.](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm)
+
+[Cartilha para conselheiros do Programa Nacional de Alimentação Escolar (PNAE)](https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm)
 
 ## 1.5. Visão Geral
 <p align = "justify">Este documento descreve os detalhes das características arquiteturais do software [nome] a ser desenvolvido, especificando os problemas relacionados a arquitetura da solução em software.
