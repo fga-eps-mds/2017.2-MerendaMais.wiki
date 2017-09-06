@@ -10,6 +10,7 @@
 |05/09/2017 | 0.5 | Representação da Arquitetura (seção 2) |Kamilla Costa|
 |05/09/2017 | 0.6 | Qualidade (seção 9) |Gabriela Chaves|
 |05/09/2017 | 0.7 | Metas e Restrições de Arquitetura (seção 3) |Lucas Penido|
+|06/09/2017 | 0.8 | Visão Lógica (seção 5) |Miguel Alves|
 
 
 # 1. Introdução
@@ -130,8 +131,19 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 # 5. Visão Lógica
 
 ## 5.1. Visão Geral
+<p align = "justify">A aplicação é desenvolvida segundo a arquitetura MVC. Tal arquitetura prevê a estruturação do projeto em Model, View e Controller: 
+[[Imagens/mvc.png]]
+
+<p align = "justify">Porém, devido aos requisitos da aplicação algumas pequenas alterações serão feitas na estrutura citada, a fim de suprir a demanda requerida. Para este projeto criaremos um front-end utilizando a biblioteca React Native do JavaScript, e um back-end utilizando a tecnologia Python/Django. Também utilizaremos a Nuvem Cívica como banco de dados para a aplicação, onde serão armazenados os dados gerados e de onde grande parte das informações serão recebidas. 
+<p align = "justify">Dessa forma, a Model continua com sua estrutura intacta, definindo como os dados devem ser modelados. A Controller ficará responsável pela comunicação e mediação. Ela receberá as requisições do usuário, provindas do front-end em React Native e transmitirá para a Model, ao passo que enviará para a View todos os dados requisitados que forem necessários. Também está responsável por enviar e receber os dados da Nuvem Cívica. 
+<p align = "justify">Dessa forma, a Model e a Controller serão desenvolvidas em Django. Já a View será desenvolvida em React Native, para que possa ser visualizada em dispositivos móveis, mais específico, Android e IOS. 
+<p align = "justify">Com esta estrutura, se faz necessário uma API para que os dados sejam passados de forma correta entre Django, React e o banco de dados. Tal API será desenvolvida e trataremos quase todos os dados em forma de JSON.
+<p align = "justify">Vale lembrar que a arquitetura MVC, dentro da estrutura de pastas do Django é mapeada para MVT, onde a Model é equivalente a Model, a View é equivalente ao Template e a Controller é equivalente a View, contudo, para evitar confusões, estaremos tratando o MVT do Django com as nomenclaturas mapeadas para o MVC convencional.
+[[Imagens/relacao.png]]
+
 
 ## 5.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+[[Imagens/pacotes.png]]
 	
 # 6. Visão de Implementação
 
