@@ -1,3 +1,11 @@
+### Histórico de Versão
+
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+|---|---|---|---|
+|05/09/2017 | 0.1 | Iniciação do Documento | Lucas Penido |
+|05/09/2017 | 0.2 | Estruturação do Documento | Lucas Penido |
+|05/09/2017 | 0.3 | Visão de casos de uso (seção 4) | Maria Luiza |
+|05/09/2017 | 0.4 | Tamanho e desempenho (seção 8) | Lucas Lermen |
 # 1. Introdução
 
 ## 1.1. Finalidade
@@ -62,6 +70,8 @@
 # 7. Visão de Dados 
 
 # 8. Tamanho e Desempenho 
+
+<p align = "justify">A aplicação possui tendência a ser razoavelmente grande, por conta da quantidade de funções presentes no aplicativo, bem como da cartilha e da legislação que estarão anexadas no mesmo. O desempenho do aplicativo tende a ser bastante satisfatório. Isso se deve a dois fatores principais. O primeiro é o fato de que o aplicativo será utilizado apenas pelos conselheiros do Programa Nacional de Alimentação Escolar (PNAE), o que não causa um congestionamento no app, devido a não existir uma quantidade muito elevada de usuários. O segundo fator é que o React Native tem desempenho similar às aplicações feitas de forma nativa para os sistemas Android e iOS.
 
 # 9. Qualidade
 	 	 	 	
