@@ -6,6 +6,8 @@
 |05/09/2017 | 0.2 | Estruturação do Documento | Lucas Penido |
 |05/09/2017 | 0.3 | Visão de casos de uso (seção 4) | Maria Luiza |
 |05/09/2017 | 0.4 | Tamanho e desempenho (seção 8) | Lucas Lermen |
+|05/09/2017 | 0.5 | Introdução (seção 1) |Kamilla Costa|
+|05/09/2017 | 0.5 | Representação da Arquitetura (seção 2) |Kamilla Costa|
 # 1. Introdução
 
 ## 1.1. Finalidade
