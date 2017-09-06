@@ -131,7 +131,8 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 # 5. Visão Lógica
 
 ## 5.1. Visão Geral
-<p align = "justify">A aplicação é desenvolvida segundo a arquitetura MVC. Tal arquitetura prevê a estruturação do projeto em Model, View e Controller. 
+<p align = "justify">A aplicação é desenvolvida segundo a arquitetura MVC. Tal arquitetura prevê a estruturação do projeto em Model, View e Controller:
+
 [[Imagens/mvc.png]]
 
 <p align = "justify">Porém, devido aos requisitos da aplicação algumas pequenas alterações serão feitas na estrutura citada, a fim de suprir a demanda requerida. Para este projeto criaremos um front-end utilizando a biblioteca React Native do JavaScript, e um back-end utilizando a tecnologia Python/Django. Também utilizaremos a Nuvem Cívica como banco de dados para a aplicação, onde serão armazenados os dados gerados e de onde grande parte das informações serão recebidas. 
