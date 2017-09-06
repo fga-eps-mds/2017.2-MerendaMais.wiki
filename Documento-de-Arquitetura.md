@@ -139,6 +139,7 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 <p align = "justify">Dessa forma, a Model e a Controller serão desenvolvidas em Django. Já a View será desenvolvida em React Native, para que possa ser visualizada em dispositivos móveis, mais específico, Android e IOS. 
 <p align = "justify">Com esta estrutura, se faz necessário uma API para que os dados sejam passados de forma correta entre Django, React e o banco de dados. Tal API será desenvolvida e trataremos quase todos os dados em forma de JSON.
 <p align = "justify">Vale lembrar que a arquitetura MVC, dentro da estrutura de pastas do Django é mapeada para MVT, onde a Model é equivalente a Model, a View é equivalente ao Template e a Controller é equivalente a View, contudo, para evitar confusões, estaremos tratando o MVT do Django com as nomenclaturas mapeadas para o MVC convencional.
+
 [[Imagens/relacao.png]]
 
 
