@@ -12,12 +12,13 @@
 
 # 2. Representação da Arquitetura
 
+
 # 3. Metas e Restrições de Arquitetura
 
 # 4. Visão de Casos de Uso
 
 ### 4.1 Diagrama de Casos de Uso
-
+![Diagrama de Casos de Uso](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/photo4999070740175235014-1.jpg)
 ### 4.2 Atores
 
 * **Conselheiro** - Ele é o usuário do sistema e dispõe do recurso de pesquisar escola, acessar visita e relatórios feitos, agendar evento (visita ou reunião),  convidar conselheiros para visitas ou reuniões e agente sanitário somente para visitas, realizar login, cadastrar conselheiro, realizar denúncias, consultar informações (cartilha, legislação e informações sobre reuniões) e iniciar a fiscalização.
