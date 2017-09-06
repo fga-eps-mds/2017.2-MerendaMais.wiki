@@ -9,6 +9,8 @@
 |05/09/2017 | 0.5 | Introdução (seção 1) |Kamilla Costa|
 |05/09/2017 | 0.5 | Representação da Arquitetura (seção 2) |Kamilla Costa|
 |05/09/2017 | 0.6 | Qualidade (seção 9) |Gabriela Chaves|
+|05/09/2017 | 0.7 | Metas e Restrições de Arquitetura (seção 3) |Lucas Penido|
+
 
 # 1. Introdução
 
@@ -85,6 +87,13 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 
 
 # 3. Metas e Restrições de Arquitetura
+
+* Desenvolver o front-end da aplicação em JavaScript com o Framework React Native [versão 0.48].  
+* Desenvolver o back-end da aplicação em Python [versão 3.6] com o Framework Django [versão 2.1].  
+* Suporte dos sistemas operacionais: IOS e Android.  
+* Disponibilidade de funções e informações 7 dias por semana / 24 horas por dia. O usuário deve conseguir realizar a sua tarefa mesmo que não haja uma conexão com a internet.  
+* O sistema deve suportar o acesso de todos os 80 mil conselheiros voluntários do PNAE.  
+
 
 # 4. Visão de Casos de Uso
 
