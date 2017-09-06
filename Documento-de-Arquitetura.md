@@ -8,10 +8,13 @@
 |05/09/2017 | 0.4 | Tamanho e desempenho (seção 8) | Lucas Lermen |
 |05/09/2017 | 0.5 | Introdução (seção 1) |Kamilla Costa|
 |05/09/2017 | 0.5 | Representação da Arquitetura (seção 2) |Kamilla Costa|
+|05/09/2017 | 0.6 | Qualidade (seção 9) |Gabriela Chaves|
+
 # 1. Introdução
 
 ## 1.1. Finalidade
 <p align = "justify">Este documento tem como objetivo apresentar a arquitetura escolhida para o desenvolvimento do software. Logo são utilizadas diversas abordagens técnicas da arquitetura em diferentes aspectos do sistema, de forma que fiquem esclarecidas as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo.
+
 ## 1.2. Escopo
 <p align = "justify">O documento percorre toda a arquitetura do aplicativo [nome] , desenvolvido em uma multiplataforma para Android e IOS, esclarecendo suas características,objetivos e restrições arquiteturais.
 
@@ -135,4 +138,6 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 <p align = "justify">A aplicação possui tendência a ser razoavelmente grande, por conta da quantidade de funções presentes no aplicativo, bem como da cartilha e da legislação que estarão anexadas no mesmo. O desempenho do aplicativo tende a ser bastante satisfatório. Isso se deve a dois fatores principais. O primeiro é o fato de que o aplicativo será utilizado apenas pelos conselheiros do PNAE, o que não causa um congestionamento no app, devido a não existir uma quantidade muito elevada de usuários. O segundo fator é que o React Native tem desempenho similar às aplicações feitas de forma nativa para os sistemas Android e iOS.
 
 # 9. Qualidade
+<p align = "justify">A arquitetura utilizada possibilita a definição de algumas metas de qualidade, como facilidade na adição de novas funcionalidades, na manutenção e reaproveitamento de código, na divisão de tarefas entre os integrantes da equipe devido a possibilidade de desenvolvimento, testes e manutenção em paralelo, por ser uma arquitetura bastante utilizada aumenta a confiabilidade no software e, em caso de problemas, o suporte é maior e de fácil acesso.
+
 	 	 	 	
