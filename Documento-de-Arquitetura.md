@@ -9,16 +9,75 @@
 # 1. Introdução
 
 ## 1.1. Finalidade
-
+<p align = "justify">Este documento tem como objetivo apresentar a arquitetura escolhida para o desenvolvimento do software. Logo são utilizadas diversas abordagens técnicas da arquitetura em diferentes aspectos do sistema, de forma que fiquem esclarecidas as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo.
 ## 1.2. Escopo
+<p align = "justify">O documento percorre toda a arquitetura do aplicativo [nome] , desenvolvido em uma multiplataforma para Android e IOS, esclarecendo suas características,objetivos e restrições arquiteturais.
 
 ## 1.3. Definições,Acrônimos e Abreviações
+<p align = "justify">Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
+* IOS - Sistema operacional móvel da Apple Inc.
+
+* SO - Sistema Operacional  
+
+* TCU - Tribunal de contas da União
+
+* MPU - Ministério Público da União
+
+* PNAE - Programa Nacional  de Alimentação Escolar
+
+* FNDE - Fundo Nacional de Desenvolvimento da Educação
+
+* CAE - Conselho de Alimentação Escolar
+
+* MDS - disciplina de Métodos de Desenvolvimento de Software
+
+* GPP - disciplina de Gestão de Portfólio e Projetos de Software
+
+* GPL -  General Public License (Licença Pública Geral)
+
+* API - Application Programming Interface
+
+* Back-end - Fase final do processo
+
+* MVC - Model-View-Controller
 
 ## 1.4. Referências
+<p align = "justify">Este documento faz referência aos seguintes links e/ou documentos:
+<p align = "justify">ARTEFATO. Documento de arquitetura de software. Disponível em: <
+http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm  >. Acesso em: 31 ago. 2017.
+<p align = "justify">Cartilha para conselheiros do Programa Nacional de Alimentação Escolar (PNAE). Disponível em: < https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm >. Acesso em 01  set. 2017.
 
 ## 1.5. Visão Geral
+<p align = "justify">Este documento descreve os detalhes das características arquiteturais do software [nome] a ser desenvolvido, especificando os problemas relacionados a arquitetura da solução em software.
+<p align = "justify">   Estrutura do documento:
+
+-Introdução.
+
+-Representação da Arquitetura.
+
+-Metas e Restrições de Arquitetura.
+
+-Visão de Casos de Uso.
+
+-Visão Lógica.
+
+-Visão de Implementação.
+
+-Visão de Dados.
+
+-Tamanho e Desempenho.
+
+-Qualidade.
 
 # 2. Representação da Arquitetura
+<p align = "justify"> A arquitetura do projeto que propomos seguirá o padrão Model, View e Controller.
+Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que será o back-end do projeto feito em Python Django e a view em React Native respectivamente.
+
+* Model: É por onde se tem acesso ao banco de dados e arquivos, ou seja é a parte onde se encontra a lógica de negócios.
+
+* View: Responsável pela interface do usuário.
+
+* Controller: Responsável pelo fluxo da aplicação, recebendo requisições que foram solicitadas pelo usuário e assim enviar à Model e  as respostas e são direcionadas a View.
 
 
 # 3. Metas e Restrições de Arquitetura
@@ -71,7 +130,7 @@
 
 # 8. Tamanho e Desempenho 
 
-<p align = "justify">A aplicação possui tendência a ser razoavelmente grande, por conta da quantidade de funções presentes no aplicativo, bem como da cartilha e da legislação que estarão anexadas no mesmo. O desempenho do aplicativo tende a ser bastante satisfatório. Isso se deve a dois fatores principais. O primeiro é o fato de que o aplicativo será utilizado apenas pelos conselheiros do Programa Nacional de Alimentação Escolar (PNAE), o que não causa um congestionamento no app, devido a não existir uma quantidade muito elevada de usuários. O segundo fator é que o React Native tem desempenho similar às aplicações feitas de forma nativa para os sistemas Android e iOS.
+<p align = "justify">A aplicação possui tendência a ser razoavelmente grande, por conta da quantidade de funções presentes no aplicativo, bem como da cartilha e da legislação que estarão anexadas no mesmo. O desempenho do aplicativo tende a ser bastante satisfatório. Isso se deve a dois fatores principais. O primeiro é o fato de que o aplicativo será utilizado apenas pelos conselheiros do PNAE, o que não causa um congestionamento no app, devido a não existir uma quantidade muito elevada de usuários. O segundo fator é que o React Native tem desempenho similar às aplicações feitas de forma nativa para os sistemas Android e iOS.
 
 # 9. Qualidade
 	 	 	 	
