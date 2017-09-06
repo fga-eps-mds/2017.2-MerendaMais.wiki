@@ -48,8 +48,7 @@
 
 ## 1.4. Referências
 <p align = "justify">Este documento faz referência aos seguintes links e/ou documentos:
-<p align = "justify">ARTEFATO. Documento de arquitetura de software. Disponível em: <
-http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm  >. Acesso em: 31 ago. 2017.
+<p align = "justify">ARTEFATO. Documento de arquitetura de software. Disponível em: < http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm >. Acesso em: 31 ago. 2017.
 <p align = "justify">Cartilha para conselheiros do Programa Nacional de Alimentação Escolar (PNAE). Disponível em: < https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm >. Acesso em 01  set. 2017.
 
 ## 1.5. Visão Geral
