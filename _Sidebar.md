@@ -16,6 +16,7 @@
  * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-do-Projeto)
  * [Plano de Gerenciamento de Qualidade]()
  * [Plano de Gerenciamento de Risco](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Risco)
+   * [Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Relat%C3%B3rio-de-Gerenciamento-dos-Riscos)
  * [Plano de Gerenciamento de Recursos Humanos]()
 
 #### **Desenvolvimento de _Software_**
