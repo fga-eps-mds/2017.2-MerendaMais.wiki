@@ -40,13 +40,17 @@
 
 <p align = "justify">O resultado da análise é a criação da matriz, também chamada de Matriz SWOT, que ajuda a identificar os principais fatores internos a serem trabalhados e os pontos externos que demandam atenção. Segue abaixo a Matriz SWOT do [NOME DO APLICATIVO].
 
-[IMAGEM]
+<p align="center"> <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/SWOT_GPP.jpg"> </p>
+
+[Clique aqui para ampliar a visualização](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/SWOT_GPP.jpg)
 
 ## 3. Categorização dos Riscos - EAR
 
 <p align = "justify">A estrutura analítica dos riscos (EAR) é um artefato que permite à equipe a considerar diversas fontes possíveis para os riscos durante a atividade de identificar riscos. Segue a baixo a estrutura da EAR: 
 
-[IMAGEM]
+<p align="center"> <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/EAR%20v1.0.jpg"> </p>
+
+[Clique aqui para ampliar a visualização](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/EAR%20v1.0.jpg)
 
 ### 3.1. Descrição dos itens da EAR
 #### 3.1.1.Fontes técnicas
