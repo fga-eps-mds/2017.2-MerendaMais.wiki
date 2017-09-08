@@ -6,11 +6,35 @@
 | 02/09/2017 | 2.0 | SWOT | Toda Equipe |
 | 02/09/2017 | 3.0 | Categorização dos Riscos - EAR | Toda Equipe |
 
-## 1.Introdução
+-----
+
+[1. Introdução](#1-introdução)
+
+[2. Strengths-Weaknesses-Opportunities-Threats(SWOT)](#2-strengths-weaknesses-opportunities-threatsswot)
+
+[3. Categorização dos Riscos - EAR](#3-categorização-dos-riscos---ear)  
+
+&nbsp;&nbsp;[3.1. Descrição dos itens da EAR](#31-descrição-dos-itens-da-ear)  
+
+&nbsp;&nbsp;[3.2. Registro dos riscos identificados](#32-registro-dos-riscos-identificados)
+
+[4. Análise quantitativa dos riscos](#4-análise-quantitativa-dos-riscos)  
+
+&nbsp;&nbsp;[4.1. Probabilidade](#41-probabilidade)
+
+&nbsp;&nbsp;[4.2. Impacto](#42-impacto)
+
+&nbsp;&nbsp;[4.3. Prioridade](#43-prioridade)  
+
+[5. Interpretação](#5-interpretação)  
+
+-----
+
+## 1. Introdução
 
 <p align = "justify">Este documento tem por objetivo identificar os riscos do projeto, categorizá-los, realizar uma análise quantitativa dos mesmos e estabelecer estratégias de resposta aos riscos identificados, descrevendo o processo de gerenciamento dos riscos no projeto.
 
-## 2.Strengths-Weaknesses-Opportunities-Threats(SWOT)
+## 2. Strengths-Weaknesses-Opportunities-Threats(SWOT)
 
 <p align = "justify">Ao conhecer as forças, oportunidades, fraquezas e ameaças que influem no projeto é possível planejar-se e projetar soluções mais eficientes. Dessa forma, utiliza-se a análise SWOT, conhecida também como FOFA (Forças-Oportunidades-Fraquezas-Ameaças), no planejamento estratégico das empresas ou de novos projetos, pois consiste na realização de um diagnóstico completo sobre o negócio e o ambiente que o cerca, permitindo, assim, um embasamento para formular estratégias de gestão e marketing com mais segurança.
 
@@ -18,13 +42,13 @@
 
 [IMAGEM]
 
-## 3.Categorização dos Riscos - EAR
+## 3. Categorização dos Riscos - EAR
 
 <p align = "justify">A estrutura analítica dos riscos (EAR) é um artefato que permite à equipe a considerar diversas fontes possíveis para os riscos durante a atividade de identificar riscos. Segue a baixo a estrutura da EAR: 
 
 [IMAGEM]
 
-### 3.1.Descrição dos itens da EAR
+### 3.1. Descrição dos itens da EAR
 #### 3.1.1.Fontes técnicas
 
 - Requisitos: São os riscos relacionados aos requisitos do projeto, como mudanças de escopo ou não conformidade destes.
@@ -51,7 +75,7 @@
 - Comunicação: Riscos decorrentes à falhas de comunicação entre a equipe.
 - Planejamento: Riscos relacionados à erros no planejamento, como o não planejamento de atividades importantes, ou o não planejamento de treinamentos.
 
-### 3.2.Registro dos riscos identificados
+### 3.2. Registro dos riscos identificados
 
 | **Identificador** | **Se** | **por conta** | **o impacto será** | **Categoria EAR** |
 | --- | --- | --- | --- | --- |
@@ -73,11 +97,11 @@
 | R16 | A qualidade do software não corresponder às expectativa do cliente | Má implementação | Descontentamento do cliente | 1.5 Qualidade |
 | R17 | O software não conseguir suportar o acesso de todos os conselheiros | Má implementação e falta de recursos de hardware | Descontentamento do cliente | 1.3 Desempenho e Confiabilidade |
 
-## 4.Análise quantitativa dos riscos
+## 4. Análise quantitativa dos riscos
 
 <p align = "justify">Para a análise dos riscos foram definidos os níveis de probabilidade, impacto e prioridade utilizados no projeto.
 
-### 4.1.Probabilidade
+### 4.1. Probabilidade
 
 | **Probabilidade** | **Intervalo** | **Representação** |
 | --- | --- | --- |
@@ -87,7 +111,7 @@
 | Alta | De 61% a 80% | 4 |
 | Muito Alta | Acima de 80% | 5 |
 
-### 4.2.Impacto
+### 4.2. Impacto
 
 | **Probabilidade** | **Intervalo** | **Representação** |
 | --- | --- | --- |
@@ -97,7 +121,7 @@
 | Alta | Há grande impacto no desenvolvimento do projeto  | 4 |
 | Muito Alta | O impacto inviabiliza o projeto | 5 |
 
-### 4.3.Prioridade
+### 4.3. Prioridade
 <table>
     <tbody>
         <tr>
@@ -306,7 +330,7 @@
 | Alto | 15 ~ 19 |
 | Muito Alto | 20 ~ 25 |
 
-## 5.Interpretação
+## 5. Interpretação
 
 <table>
     <tbody>
@@ -1971,3 +1995,5 @@
         </tr>
     </tbody>
 </table>
+
+[Início](#1-introdução)
