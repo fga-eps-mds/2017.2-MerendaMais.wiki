@@ -40,11 +40,11 @@
 
 | Ferramenta | Nome | Utilidade |
 | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Telegram.png" height="120" width="120">  | _Telegram_ | utilizado para comunicações rápidas entre os membros da equipe |
-| <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Hangouts.png" height="120" width="120">  | _Hangouts_ | empregado para reuniões não presenciais. |
+| <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Telegram.png" height="100" width="120">  | _Telegram_ | utilizado para comunicações rápidas entre os membros da equipe |
+| <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Hangouts.png" height="100" width="120">  | _Hangouts_ | empregado para reuniões não presenciais. |
 | <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/drive.png" height="100" width="120">  | _Google Drive_ | usado no compartilhamento e armazenamento de arquivos. |
-| <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/gmail.png" height="120" width="120">  | _Gmail_ | permite a comunicação formal entre os envolvidos no desenvolvimento do projeto e o cliente. |
-| <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/github.png" height="120" width="120">  | _GitHub_ | usado para produção dos artefatos e versionamento do código. |
+| <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/gmail.png" height="100" width="120">  | _Gmail_ | permite a comunicação formal entre os envolvidos no desenvolvimento do projeto e o cliente. |
+| <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/github.png" height="100" width="120">  | _GitHub_ | usado para produção dos artefatos e versionamento do código. |
 
 ## 4. Estratégias de Comunicação
 
