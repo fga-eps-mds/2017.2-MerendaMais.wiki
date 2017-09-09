@@ -19,7 +19,9 @@
 
 [5. Plano de gerenciamento de mudanças de escopo](#5-plano-de-gerenciamento-de-mudanças-de-escopo)  
 
-[6. Referências Bibliográficas](#5-referências-bibliográficas)
+[6. Referências Bibliográficas](#6-referências-bibliográficas)
+
+[7. Desenvolvimento do Documento](#7-desenvolvimento-do-documento)
 
 -----  
 
