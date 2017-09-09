@@ -24,5 +24,5 @@
  * [:page_facing_up: Especificações de Casos de Uso]()
  * [:page_facing_up: Especificações de Casos de Teste]()
  * [:page_facing_up: Especificação Suplementar]()
- * [:page_facing_up: Protótipo de Alta Fidelidade]()
  * [:page_facing_up: Relatório de Execução dos Casos de Teste]()
+ * [:iphone: Protótipo de Alta Fidelidade]()
