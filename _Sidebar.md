@@ -1,6 +1,6 @@
 <h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">Grupo 3</a></h1>
 
-## **_Release_ 1**
+## **:arrows_counterclockwise: _Release_ 1**
 
 #### **:chart_with_upwards_trend: Gerenciamento do Projeto**
  * [:page_facing_up: Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto)
