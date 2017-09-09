@@ -1,10 +1,11 @@
-<h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">Grupo 3</a></h1>
+<h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">:curry: Grupo 3</a></h1>
 
 ## **:arrows_counterclockwise: _Release_ 1**
 
 #### **:chart_with_upwards_trend: Gerenciamento do Projeto**
  * [:page_facing_up: Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto)
- * [:page_facing_up: Plano de Gerenciamento de Aquisições]()
+ * [:page_facing_up: Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
+   * [:electric_plug: Aquisições]()
  * [:page_facing_up: Plano de Gerenciamento de Comunicação]()
  * [:page_facing_up: Plano de Gerenciamento de Configuração de _Software_]()
  * [:page_facing_up: Plano de Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Cronograma)
