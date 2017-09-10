@@ -76,4 +76,6 @@ Neste projeto, este gerenciamento se dará com a utilização de técnicas anal�
 
 <p align = "justify">PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
 
+### 4. Desenvolvimento do Documento
 
+[Link para o documento no drive](https://docs.google.com/document/d/1WJXbvP2mQlZrZyeXPiD5F5soKm_tlj8pzoecy67FUWA/edit?usp=sharing)
