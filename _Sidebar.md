@@ -7,7 +7,7 @@
  * [:page_facing_up: Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
    * [:electric_plug: Aquisições]()
  * [:page_facing_up: Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
- * [:page_facing_up: Plano de Gerenciamento de Configuração de _Software_]()
+ * [:page_facing_up: Plano de Gerenciamento de Configuração de _Software_](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software)
  * [:page_facing_up: Plano de Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Cronograma)
    * [:calendar: Cronograma Atual](https://drive.google.com/file/d/0By7BMdj23ftcMkRadzhQX0FHUjA/view?usp=sharing)
  * [:page_facing_up: Plano de Gerenciamento de Custo]()
