@@ -5,7 +5,7 @@
 #### **:chart_with_upwards_trend: Gerenciamento do Projeto**
  * [:page_facing_up: Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto)
  * [:page_facing_up: Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
-   * [:electric_plug: Aquisições]()
+   * [:electric_plug: Aquisições](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Aquisi%C3%A7%C3%B5es)
  * [:page_facing_up: Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
  * [:page_facing_up: Plano de Gerenciamento de Configuração de _Software_](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software)
  * [:page_facing_up: Plano de Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Cronograma)
