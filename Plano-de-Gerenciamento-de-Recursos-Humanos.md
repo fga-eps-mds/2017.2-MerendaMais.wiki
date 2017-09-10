@@ -95,7 +95,7 @@
 
 ### 4. Treinamentos
 <p align = "justify">Os treinamentos são realizados com o intuito de nivelar o conhecimento dos membros de ambas as equipes. Com isso, espera-se que todos do grupo adquiram essa perícia mais técnica para a realização coesa do projeto.  
-<p align = "justify">Os detalhes do planejamento para a execução dos treinamentos pode ser encontrado no <a href="link do plano">Plano de Treinamentos</a>.
+<p align = "justify">Os detalhes do planejamento para a execução dos treinamentos pode ser encontrado no <a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Treinamentos">Plano de Treinamentos</a>.
 
 ### 5. Controle e Acompanhamento da equipe
 <p align = "justify">O acompanhamento da equipe será realizado por meio do preenchimento da planilha de horas. Além disso, há o monitoramento e controle das atividades alocadas para cada recurso semanalmente, a fim de distribuir o trabalho para o desenvolvimento contínuo do projeto.
