@@ -19,6 +19,8 @@
    * [:clipboard: Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Relat%C3%B3rio-dos-Riscos)
  * [:page_facing_up: Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
    * [:clipboard: Plano de treinamentos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Treinamentos)
+ * [:page_facing_up: Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+   * [:clipboard: Partes Interessadas do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Partes-Interessadas-do-Projeto)
 
 #### **:computer: Desenvolvimento de _Software_**
  * [:page_facing_up: Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Documento-de-Visao)
