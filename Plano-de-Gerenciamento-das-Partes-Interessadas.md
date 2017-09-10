@@ -19,7 +19,7 @@
 
 ### 1. Introdução
 
-<p align = "justify">O gerenciamento das partes interessadas tem como objetivo identificar todas as pessoas que podem impactar ou serem impactados pelo projeto, analisando suas expectativas e desenvolvendo maneiras eficientes para seu gerenciamento. Este documento tem como objetivo descrever quais serão as estratégias e técnicas utilizadas para identificar as partes interessadas, gerenciá-las e controlar seu engajamento. O resultado do uso destes técnicas pode ser encontrado no documento de [Partes Interessadas do Projeto]().
+<p align = "justify">O gerenciamento das partes interessadas tem como objetivo identificar todas as pessoas que podem impactar ou serem impactados pelo projeto, analisando suas expectativas e desenvolvendo maneiras eficientes para seu gerenciamento. Este documento tem como objetivo descrever quais serão as estratégias e técnicas utilizadas para identificar as partes interessadas, gerenciá-las e controlar seu engajamento. O resultado do uso destes técnicas pode ser encontrado no documento de  <a href ="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Partes-Interessadas-do-Projeto#3-gerenciamento-das-partes-interessadas">Partes Interessadas do Projeto</a>.
 
 ### 2. Processo de Gerenciamento das Partes Interessadas
 
@@ -66,11 +66,11 @@ Neste projeto, este gerenciamento se dará com a utilização de técnicas anal�
 
 <p align = "justify">Esta atividade define como serão os processos de comunicação com as partes interessadas, de maneira a atender suas expectativas, abordar possíveis problemas e questões que podem surgir no decorrer do projeto, e realizar a integração dessas partes com a equipe que desenvolverá o projeto.
 
-<p align = "justify">Neste projeto, o gerenciamento do engajamento se dá com os métodos de comunicação definidos no [Plano de Gerenciamento de Comunicação]().
+<p align = "justify">Neste projeto, o gerenciamento do engajamento se dá com os métodos de comunicação definidos no <a href = "https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o">Plano de Gerenciamento de Comunicação</a>.
 
 #### 2.4 Controlar o engajamento das partes interessadas 
 
-<p align = "justify">Neste projeto, o controle do engajamento se dá a partir de reuniões de avaliação que são usadas para trocar informações sobre o comprometimento dos interessados no projeto. Os resultados do controle serão exibidos com a atualização periódica de [Partes Interessadas do Projeto]().
+<p align = "justify">Neste projeto, o controle do engajamento se dá a partir de reuniões de avaliação que são usadas para trocar informações sobre o comprometimento dos interessados no projeto. Os resultados do controle serão exibidos com a atualização periódica de <a href ="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Partes-Interessadas-do-Projeto#3-gerenciamento-das-partes-interessadas">Partes Interessadas do Projeto</a>.
 
 ### 3. Referências
 
