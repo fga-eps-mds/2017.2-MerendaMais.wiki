@@ -17,7 +17,7 @@
  * [:page_facing_up: Plano de Gerenciamento de Qualidade]()
  * [:page_facing_up: Plano de Gerenciamento de Risco](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Risco)
    * [:clipboard: Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Relat%C3%B3rio-dos-Riscos)
- * [:page_facing_up: Plano de Gerenciamento de Recursos Humanos]()
+ * [:page_facing_up: Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
 #### **:computer: Desenvolvimento de _Software_**
  * [:page_facing_up: Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Documento-de-Visao)
