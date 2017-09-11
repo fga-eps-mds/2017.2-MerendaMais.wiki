@@ -29,4 +29,4 @@
  * [:page_facing_up: Especificações de Casos de Teste]()
  * [:page_facing_up: Especificação Suplementar]()
  * [:page_facing_up: Relatório de Execução dos Casos de Teste]()
- * [:iphone: Protótipo de Alta Fidelidade]()
+ * [:iphone: Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Prot%C3%B3tipo-de-alta-fidelidade)
