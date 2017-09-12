@@ -2,19 +2,20 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 23/08/2017 | 1.0 | Justificativa do Projeto | Roger Lenke |
-| 23/08/2017 | 2.0 | Objetivos do Projeto | Allan Nobre |
-| 23/08/2017 | 3.0 | Premissas | Roger Lenke |
-| 23/08/2017 | 4.0 | Restrições | Roger Lenke |
-| 23/08/2017 | 5.0 | Resumo do cronograma de marcos | Igor Gabriel |
-| 23/08/2017 | 6.0 | Requisitos de Alto Nível | Allan Nobre |
-| 23/08/2017 | 7.0 | Limites do Projeto | Allan Nobre |
-| 23/08/2017 | 8.0 | Riscos de alto nível | Hugo Alves |
-| 23/08/2017 | 9.0 | Requisitos para aprovação do projeto | Hugo Alves |
-| 23/08/2017 | 10.0 | Gerente do projeto | Hugo Alves |
-| 23/08/2017 | 11.0 | Lista das partes interessadas | Igor Gabriel |
-| 23/08/2017 | 12.0 | Descrição do projeto em alto nível | Roger Lenke |
-| 23/08/2017 | 13.0 | Resumo do orçamento | Igor Gabriel |
+| 23/08/2017 | 0.1 | Justificativa do Projeto | Roger Lenke |
+| 23/08/2017 | 0.2 | Objetivos do Projeto | Allan Nobre |
+| 23/08/2017 | 0.3 | Premissas | Roger Lenke |
+| 23/08/2017 | 0.4 | Restrições | Roger Lenke |
+| 23/08/2017 | 0.5 | Resumo do cronograma de marcos | Igor Gabriel |
+| 23/08/2017 | 0.6 | Requisitos de Alto Nível | Allan Nobre |
+| 23/08/2017 | 0.7 | Limites do Projeto | Allan Nobre |
+| 23/08/2017 | 0.8 | Riscos de alto nível | Hugo Alves |
+| 23/08/2017 | 0.9 | Requisitos para aprovação do projeto | Hugo Alves |
+| 23/08/2017 | 1.0 | Gerente do projeto | Hugo Alves |
+| 23/08/2017 | 1.1 | Lista das partes interessadas | Igor Gabriel |
+| 23/08/2017 | 1.2 | Descrição do projeto em alto nível | Roger Lenke |
+| 23/08/2017 | 1.3 | Resumo do orçamento | Igor Gabriel |
+| 12/09/2017 | 1.4 | Atualização do orçamento | Igor Gabriel |
 
 -----
 
@@ -125,7 +126,7 @@ Já na <b><i>Segunda Release</i></b> (13/12/2017), é apresentado o restante das
 
 <p align = "justify">Para o cálculo do orçamento do projeto, foi levado em consideração a soma dos custos da aquisição dos equipamentos e recursos necessários, e dos recursos humanos, que se referem às pessoas envolvidas no desenvolvimento do projeto e o tempo gasto gasto no mesmo. O projeto se estenderá por um total de 16 semanas, sendo 6 semanas dedicadas à primeira <i>release</i>, executando o Processo Unificado (RUP), e nas 10 semanas restantes seguindo a metodologia ágil.
 
-<p align = "justify">Conforme o relatório de gestão de custos da Universidade de Brasília (UnB) de 2015, o custo, por hora, de um aluno graduando em Engenharia de <i>Software</i> é de R$15,30. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia de <i>Software</i> do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito).
+<p align = "justify">Conforme o <a href="#14-refer%C3%AAncias">Relatório de gestão de custos da Universidade de Brasília (UnB) de 2016</a>, o custo anual de um estudante de Engenharia de <i>Software</i> do Campus UnB Gama é de R$ 26.040,00, levando em consideração que cada crédito corresponda a 15 horas/aula e que um estudante regular cursa em média 48 créditos por ano estima-se que o custo por hora de um aluno de Engenharia de <i>Software</i> da UnB seja de aproximadamente R$ 36,20. Esse valor foi obtido a partir do custo por ano de um aluno de um aluno regular dividido pela quantidade média de créditos por ano multiplicado pela quantidade de horas por crédito: Valor Hora = Valor anula / (quantidade média de créditos x quantidade de horas por crédito).
 
 <p align = "justify">O custo dos equipamentos necessários para executar as ferramentas de desenvolvimento foi estimado em R$ 2.282,43 para cada <i>notebook</i> da equipe. Além do custo do plano de <i>internet</i> estimado de acordo com um plano de Banda Larga de 15 Mb de velocidade. 
 
@@ -133,15 +134,15 @@ Já na <b><i>Segunda Release</i></b> (13/12/2017), é apresentado o restante das
 
 | Recursos | Preço Unitário| Quantidade | Preço Total |
 |:----:|:------:|:---------:|:-----:|
-| Integrante da Equipe de Desenvolvimento no Processo Unificado | R$ 918,00 | 6 | R$ 5.508,00 |
-| Integrante da Equipe de Desenvolvimento no Método Ágil | R$ 1.530,00 | 6 | R$ 9.180,00 |
-| Integrante da Equipe de Gerência no Processo Unificado | R$ 918,00 | 4 | R$ 3.672,00 |
-| Integrante da Equipe de Gerência no Método Ágil | R$ 1.530,00 | 4 | R$ 6.120,00 |
-| Coach | R$ 489,60 | 1 | R$ 489,60 |
+| Integrante da Equipe de Desenvolvimento no Processo Unificado | R$ 2.172,00 | 6 | R$ 13.032,00 |
+| Integrante da Equipe de Desenvolvimento no Método Ágil | R$ 3.620,00 | 6 | R$ 21.720,00 |
+| Integrante da Equipe de Gerência no Processo Unificado | R$ 2.172,00 | 4 | R$ 8.688,00 |
+| Integrante da Equipe de Gerência no Método Ágil | R$ 3.620,00 | 4 | R$ 14.480,00 |
+| Coach | R$ 1.159,40 | 1 | R$ 1.159,40 |
 | Notebook com ferramentas de desenvolvimento | R$ 2.282,43 | 10 | R$ 22.824,30 |
 | Plano de Internet Banda Larga | R$ 459,96 | 10 por 4 meses | R$ 4.599,60 |
-| **Custo total estimado** | - | - | **R$ 52.393,50** |
-| **Custo total estimado + Taxa de Risco(15%)** | - | - | **R$ 60.252,53** |
+| **Custo total estimado** | - | - | **R$ 86.502,30** |
+| **Custo total estimado + Taxa de Risco(15%)** | - | - | **R$ 99.577,65** |
 
 ### 11. Lista das partes interessadas
 
@@ -196,6 +197,9 @@ Ex-aluna da disciplina de GPP, que tem a responsabilidade de acompanhar e auxili
 ### 14. Referências
 
 >PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
+><p align = "justify"> Relatório de Gestão 2016, Universidade de Brasília. Disponível em <a href="http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675"> http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675</a>. Acesso em 08 de setembro de 2017.</p>
+
 
 ### 15. Desenvolvimento do Documento
 
