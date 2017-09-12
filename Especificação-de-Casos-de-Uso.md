@@ -3,6 +3,7 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 |---|---|---|---|
 |24/08/2017 | 0.1 | Iniciação do Documento | Gabriela Moraes, Lucas Lermen |
+|12/09/2017 | 0.2 | UC01- Cadastrar Conselheiro  | Maria Luiza |
 
 
 
@@ -63,7 +64,7 @@ Este fluxo se inicia quando o conselheiro deseja se cadastrar no sistema.
 
 ### 4.2 Fluxo de exceção
 
-** [FE01] Validação do nome **
+**[FE01] Validação do nome**
 
 No passo 5 do fluxo principal, quando o conselheiro preencher o campo de nome de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
