@@ -8,9 +8,13 @@
 
 ## Sumário
 [UC01 - Cadastrar conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc01---cadastrar-conselheiro)
+
 [UC02 - Fazer login](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc02---fazer-login)
+
 [UC17 - Atualizar informações de contatp](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc17---atualizar-informa%C3%A7%C3%B5es-de-contato)
+
 [UC18 - Gerenciar registro](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc18---gerenciar-registro)
+
 [UC14 - Pesquisar escola](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc14---pesquisar-escola)
 
 # UC01 - Cadastrar conselheiro
