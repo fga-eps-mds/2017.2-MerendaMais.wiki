@@ -5,6 +5,7 @@
 |12/09/2017 | 0.1 | Iniciação do Documento | Gabriela Moraes, Lucas Lermen |
 |12/09/2017 | 0.2 | UC01- Cadastrar Conselheiro  | Maria Luiza |
 |12/09/2017 | 0.3 | UC17- Atualizar informações de contato  | Lucas Lermen |
+|12/09/2017 | 0.4 | UC18- Gerenciar Registro | Kamilla Costa |
 
 
 
@@ -184,20 +185,32 @@ Conselheiro e presidente.
 # UC18 - Gerenciar registro
 
 ## 1 - Descrição 
+<p align ="justify">O gerenciar registro está relacionado a permissão que apenas o presidente poderá dar a cada novo registro de um conselheiro.
 
 ## 2 - Atores
-
+Presidente
 ## 3 - Condições
 
 ### 3.1 Pré - condições
+1.Acesso a internet.
+
+2.Ter um cadastro como presidente.
+
+3.Validar cadastro de novos conselheiros cadastrados.
+
 ### 3.2 Pós - condições
+<p align ="justify">O gerenciamento de registro será concluído assim que todos os novos cadastros forem validados.
 
 ## 4 - Fluxo de eventos
 
 ### 4.1 Fluxo principal
-### 4.2 Fluxo de exceção
+1.Realizar Login como Presidente.
 
-## 5 - Regras de negócio
+2.Listar todos os novos cadastros dos conselheiros de forma ordenada dos mais antigos para os mais recentes.
+
+3.Validar cada um dos novos cadastros.
+
+4.Validação concluída.
 
 # UC14 - Pesquisar escola
 
