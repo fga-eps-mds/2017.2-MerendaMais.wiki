@@ -20,20 +20,97 @@
 # UC01 - Cadastrar conselheiro
 
 ## 1 - Descrição 
+Esta funcionalidade define a operação de cadastrar o conselheiro no sistema.
 
 ## 2 - Atores
+Conselheiro e Presidente.
 
 ## 3 - Condições
 
 ### 3.1 Pré - condições
+O usuário deve ter acesso à internet.
+
 ### 3.2 Pós - condições
+Cadastro com sucesso de um novo conselheiro.
 
 ## 4 - Fluxo de eventos
 
 ### 4.1 Fluxo principal
+Este fluxo se inicia quando o conselheiro deseja se cadastrar no sistema.
+
+1- O conselheiro seleciona a opção “Cadastro” .
+
+2- O sistema direciona para o relatório de dados.
+
+3- No relatório de cadastro o conselheiro deve preencher os campos:
+
+| **Nome do campo** | **Descrição** |
+| --- | --- |
+| Nome | - |
+| CPF | 00000000000 |
+| Telefone | (XX)999999999 |
+| E-mail | exemplo@dominio |
+| Cargo | Opção: Presidente ou Conselheiro Comum |
+| Segmento | Opção: Titular ou Suplente |
+| Tipo do CAE | Opção: Estadual ou Municipal |
+| CAE | Opção do CAE |
+
+4- O conselheiro preenche os dados e aperta “Concluir”.
+
+5-  O sistema valida os campos preenchidos. **[FE01][FE02][FE03][FE04][FE05][FE06][FE07][FE08][FE09]**.
+
+6- O cadastro é finalizado.
+
 ### 4.2 Fluxo de exceção
 
+** [FE01] Validação do nome **
+
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo de nome de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+
+**[FE02] Validação do CPF**
+
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo de CPF de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+
+**[FE03] Validação do Telefone**
+
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo de Telefone e maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+
+**[FE04] Validação do E-mail**
+
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo de Email de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+
+**[FE05] Validação do Cargo**
+
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo de cargo de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+
+**[FE06] Validação do Segmento**
+
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo de segmento de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+
+**[FE07] Validação do tipo do Conselho de Alimentação Escolar**
+
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo do tipo do Conselho de Alimentação Escolar de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+
+**[FE08] Validação do Conselho de Alimentação Escolar (CAE)**
+
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo de Conselho de Alimentação Escolar (CAE) de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+
+**[FE09] Validação da existência do usuário no sistema**
+
+No passo 5 do fluxo principal, quando o conselheiro preencher todos os campos de dados de um conselheiro que já está cadastrado, o sistema exibirá uma mensagem comunicando a existência do usuário.
+
 ## 5 - Regras de negócio
+
+| **Nome do campo** | **Formato** | **Obrigatoriedade** | **Descrição** |
+| --- | --- | --- | --- |
+| Nome | Nome deve ter de 3 a 50 caracteres, sem número e caracteres especiais.  | Sim | - |
+| CPF | Número com 11 algarismos, sem símbolos e letras. | Sim | 00000000000 |
+| Telefone | Dois números para o DDD e 8 ou 9 números. | Sim | (XX)999999999 |
+| E-mail | E-mail deve ter de 5 a 50 caracteres, podendo ser letras, números e caracteres especiais. | Sim | exemplo@dominio |
+| Cargo | Escolher a opção entre Presidente e Conselheiro Comum. | Sim | Opção: Presidente ou Conselheiro Comum |
+| Segmento | Escolher a opção entre Titular e Suplente. | Sim | Opção: Titular ou Suplente |
+| Tipo do CAE | Escolher a opção entre Estadual e Municipal. | Sim | Opção: Estadual ou Municipal |
+| CAE | CAE deve ter de 5 a 50 caracteres, sem números e caracteres especiais. | Sim | Opção do CAE |
 
 # UC02 - Fazer login
 
