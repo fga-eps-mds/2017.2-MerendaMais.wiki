@@ -67,39 +67,39 @@ Este fluxo se inicia quando o conselheiro deseja se cadastrar no sistema.
 
 **[FE01] Validação do nome**
 
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo de nome de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo de nome de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
 **[FE02] Validação do CPF**
 
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo de CPF de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo de CPF de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
 **[FE03] Validação do Telefone**
 
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo de Telefone e maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo de Telefone e maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
 **[FE04] Validação do E-mail**
 
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo de Email de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo de Email de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
 **[FE05] Validação do Cargo**
 
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo de cargo de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo de cargo de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
 **[FE06] Validação do Segmento**
 
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo de segmento de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo de segmento de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
 **[FE07] Validação do tipo do Conselho de Alimentação Escolar**
 
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo do tipo do Conselho de Alimentação Escolar de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo do tipo do Conselho de Alimentação Escolar de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
 **[FE08] Validação do Conselho de Alimentação Escolar (CAE)**
 
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo de Conselho de Alimentação Escolar (CAE) de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo de Conselho de Alimentação Escolar (CAE) de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
 **[FE09] Validação da existência do usuário no sistema**
 
-No passo 5 do fluxo principal, quando o conselheiro preencher todos os campos de dados de um conselheiro que já está cadastrado, o sistema exibirá uma mensagem comunicando a existência do usuário.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher todos os campos de dados de um conselheiro que já está cadastrado, o sistema exibirá uma mensagem comunicando a existência do usuário.
 
 ## 5 - Regras de negócio
 
@@ -168,10 +168,10 @@ Conselheiro e presidente.
 ### 4.2 Fluxo de exceção
 
 **[FE01] Validação do email**
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo de email de maneira inválida, o sistema exibirá a mensagem “Preencha o E-mail de maneira correta(exemplo@dominio) ” e retomará o passo 3. Se o usuário não preencher o campo e-mail, aparecerá a mensagem: “Não são permitidos campos em branco” e retorna ao passo 3. Se o e-mail  já existir no banco de dados o sistema apresenta a mensagem “O E-mail informado já foi cadastrado. Informe outro” e retorna ao passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo de email de maneira inválida, o sistema exibirá a mensagem “Preencha o E-mail de maneira correta(exemplo@dominio) ” e retomará o passo 3. Se o usuário não preencher o campo e-mail, aparecerá a mensagem: “Não são permitidos campos em branco” e retorna ao passo 3. Se o e-mail  já existir no banco de dados o sistema apresenta a mensagem “O E-mail informado já foi cadastrado. Informe outro” e retorna ao passo 3.
 
 **[FE02] Validação do telefone**
-No passo 5 do fluxo principal, quando o conselheiro preencher o campo de telefone de maneira inválida ou não preencher, o sistema exibirá a mensagem “Preencha o Telefone de maneira correta(XX xxxxxxxx ou XX xxxxxxxxx )” e retomará o passo 3. Se o usuário não preencher o campo telefone, aparecerá a mensagem: “Não são permitidos campos em branco” e retorna ao passo 3. Se o e-mail  já existir no banco de dados o sistema apresenta a mensagem “O Telefone informado já foi cadastrado. Informe outro” e retorna ao passo 3.
+<p align = "justify">No passo 5 do fluxo principal, quando o conselheiro preencher o campo de telefone de maneira inválida ou não preencher, o sistema exibirá a mensagem “Preencha o Telefone de maneira correta(XX xxxxxxxx ou XX xxxxxxxxx )” e retomará o passo 3. Se o usuário não preencher o campo telefone, aparecerá a mensagem: “Não são permitidos campos em branco” e retorna ao passo 3. Se o e-mail  já existir no banco de dados o sistema apresenta a mensagem “O Telefone informado já foi cadastrado. Informe outro” e retorna ao passo 3.
 
 
 ## 5 - Regras de negócio
