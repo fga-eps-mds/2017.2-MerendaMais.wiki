@@ -2,8 +2,9 @@
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 |---|---|---|---|
-|24/08/2017 | 0.1 | Iniciação do Documento | Gabriela Moraes, Lucas Lermen |
+|12/09/2017 | 0.1 | Iniciação do Documento | Gabriela Moraes, Lucas Lermen |
 |12/09/2017 | 0.2 | UC01- Cadastrar Conselheiro  | Maria Luiza |
+|12/09/2017 | 0.3 | UC17- Atualizar informações de contato  | Lucas Lermen |
 
 
 
@@ -136,20 +137,49 @@ No passo 5 do fluxo principal, quando o conselheiro preencher todos os campos de
 
 ## 1 - Descrição 
 
+<p align ="justify">Esta funcionalidade define a operação de atualizar informações utilizadas para contatar um conselheiro, e-mail e telefone. 
+
 ## 2 - Atores
 
+Conselheiro e presidente.
 ## 3 - Condições
 
 ### 3.1 Pré - condições
+
+1. O usuário deve ter acesso à internet;
+2. O usuário deve possuir cadastro na aplicação.
+
 ### 3.2 Pós - condições
+
+1. Os dados do usuário são alterados.
 
 ## 4 - Fluxo de eventos
 
 ### 4.1 Fluxo principal
+
+1. O conselheiro seleciona a opção “Atualizar informações” ;
+2. O sistema direciona para o relatório de dados;
+3. No relatório de cadastro o conselheiro deve preencher, dentre os campos de telefone e email, os dos dados a serem alterados; 
+4. O conselheiro preenche os dados e aperta “Concluir”;
+5. A seguinte mensagem é apresentada: “Alteração realizada com sucesso”
+6. O sistema valida os campos preenchidos; **[FE01][FE02]**
+7. A atualização de dados é finalizada.
+
 ### 4.2 Fluxo de exceção
+
+**[FE01] Validação do email**
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo de email de maneira inválida, o sistema exibirá a mensagem “Preencha o E-mail de maneira correta(exemplo@dominio) ” e retomará o passo 3. Se o usuário não preencher o campo e-mail, aparecerá a mensagem: “Não são permitidos campos em branco” e retorna ao passo 3. Se o e-mail  já existir no banco de dados o sistema apresenta a mensagem “O E-mail informado já foi cadastrado. Informe outro” e retorna ao passo 3.
+
+**[FE02] Validação do telefone**
+No passo 5 do fluxo principal, quando o conselheiro preencher o campo de telefone de maneira inválida ou não preencher, o sistema exibirá a mensagem “Preencha o Telefone de maneira correta(XX xxxxxxxx ou XX xxxxxxxxx )” e retomará o passo 3. Se o usuário não preencher o campo telefone, aparecerá a mensagem: “Não são permitidos campos em branco” e retorna ao passo 3. Se o e-mail  já existir no banco de dados o sistema apresenta a mensagem “O Telefone informado já foi cadastrado. Informe outro” e retorna ao passo 3.
+
 
 ## 5 - Regras de negócio
 
+| **Nome do campo** | **Formato** | **Obrigatoriedade** |
+| --- | --- | --- |
+| E-mail | exemplo@dominio | Sim |
+| Telefone | (DDD) xxxxxxxxx ou (DDD) xxxxxxxx | Sim |
 
 # UC18 - Gerenciar registro
 
