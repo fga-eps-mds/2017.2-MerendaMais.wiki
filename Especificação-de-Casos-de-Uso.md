@@ -6,6 +6,7 @@
 |12/09/2017 | 0.2 | UC01- Cadastrar Conselheiro  | Maria Luiza |
 |12/09/2017 | 0.3 | UC17- Atualizar informações de contato  | Lucas Lermen |
 |12/09/2017 | 0.4 | UC18- Gerenciar Registro | Kamilla Costa |
+|12/09/2017 | 0.5 | UC02- Realizar Login| Gabriela Moraes |
 
 
 
@@ -118,20 +119,47 @@ Este fluxo se inicia quando o conselheiro deseja se cadastrar no sistema.
 # UC02 - Fazer login
 
 ## 1 - Descrição 
+<p align = "justify">Esta funcionalidade é responsável por logar o usuário para que ele possa acessar as funcionalidades restritas. Para isso, é necessário que o usuário insira o CPF cadastrado previamente.
 
 ## 2 - Atores
+<p align = "justify">Conselheiro e presidente.
 
 ## 3 - Condições
 
 ### 3.1 Pré - condições
+1. O usuário deve ter acesso à internet
+2. O usuário deve possuir cadastro na aplicação.
+
 ### 3.2 Pós - condições
+1. O usuário será direcionado para a tela principal do aplicativo.
 
 ## 4 - Fluxo de eventos
 
 ### 4.1 Fluxo principal
+Este fluxo se inicia quando o usuário deseja fazer o login na aplicação:
+
+1.O usuário seleciona a opção “Login”;
+
+2.O sistema redireciona o usuário para tela de login;
+
+3.É solicitado o preenchimento dos campos com os dados já cadastrados;
+
+4.O usuário clica no botão “Login”;
+
+5.O sistema valida os dados; [FE01]
+
+6.O sistema redireciona para a tela principal da aplicação;
+
+7.O caso de uso se encerra.
+
 ### 4.2 Fluxo de exceção
+**[FE01] Validação do CPF**
+<p align = "justify">No passo 5 do fluxo principal, quando o usuário preencher o campo do CPF de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
 
 ## 5 - Regras de negócio
+| **Nome do campo** | **Formato** | **Obrigatoriedade** |
+| --- | --- | --- | 
+| CPF | Número com 11 dígitos  | Sim |
 
 
 # UC17 - Atualizar informações de contato
