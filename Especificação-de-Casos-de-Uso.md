@@ -176,8 +176,8 @@ Conselheiro e presidente.
 ### 3.1 Pré - condições
 
 1. O usuário deve ter acesso à internet;
-2. O usuário deve possuir cadastro na aplicação.
-
+2. O usuário deve possuir cadastro na aplicação;
+3. O usuário deve estar logado na aplicação.
 ### 3.2 Pós - condições
 
 1. Os dados do usuário são alterados.
@@ -186,12 +186,12 @@ Conselheiro e presidente.
 
 ### 4.1 Fluxo principal
 
-1. O conselheiro seleciona a opção “Atualizar informações” ;
+1. O conselheiro seleciona a opção “Editar informações” ;
 2. O sistema direciona para o relatório de dados;
 3. No relatório de cadastro o conselheiro deve preencher, dentre os campos de telefone e email, os dos dados a serem alterados; 
 4. O conselheiro preenche os dados e aperta “Concluir”;
-5. A seguinte mensagem é apresentada: “Alteração realizada com sucesso”
-6. O sistema valida os campos preenchidos; **[FE01][FE02]**
+5. O sistema valida os campos preenchidos; **[FE01][FE02]**
+6. A seguinte mensagem é apresentada: “Alteração realizada com sucesso”
 7. A atualização de dados é finalizada.
 
 ### 4.2 Fluxo de exceção
