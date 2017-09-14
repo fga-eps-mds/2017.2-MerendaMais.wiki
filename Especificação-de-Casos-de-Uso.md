@@ -7,7 +7,7 @@
 |12/09/2017 | 0.3 | UC17- Atualizar informações de contato  | Lucas Lermen |
 |12/09/2017 | 0.4 | UC18- Gerenciar Registro | Kamilla Costa |
 |12/09/2017 | 0.5 | UC02- Realizar Login| Gabriela Moraes |
-
+|13/09/2017 | 0.6 | UC14- Pesquisar Escola| Miguel Alves |
 
 
 ## Sumário
@@ -243,19 +243,48 @@ Presidente
 # UC14 - Pesquisar escola
 
 ## 1 - Descrição 
+<p align ="justify">Esta funcionalidade é responsável por pesquisar uma escola no sistema. Tal pesquisa é feita através do nome da escola.
 
 ## 2 - Atores
+<p align ="justify">Conselheiro e Presidente.
 
 ## 3 - Condições
 
 ### 3.1 Pré - condições
+1. O usuário deve ter realizado Login. 
+2. A escola deve estar cadastrada no sistema.
+
 ### 3.2 Pós - condições
+1. Uma lista com o resultado da pesquisa é exibida ao usuário.
 
 ## 4 - Fluxo de eventos
 
 ### 4.1 Fluxo principal
+<p align ="justify">Esse fluxo se inicia quando o usuário seleciona a pesquisa no menu principal.
+1. O usuário seleciona a opção “Pesquisar”.
+
+
+2. O sistema revela ao Usuário a barra de pesquisa.
+3. O Usuário deve preencher o campo com os dados desejados.
+4. O Usuário clica no botão “Pesquisar”.
+5. O sistema busca em seus registros a informação desejada.
+6. O sistema retorna ao Usuário o resultado da busca.
+
 ### 4.2 Fluxo alternativo
+<p align ="justify">Esse fluxo acontece quando a funcionalidade é acessada dentro da execução de outra funcionalidade, no caso “Agendar Visita”.
+
+
+1. O Usuário seleciona  “Agendar Visita”.
+2. No passo x do UC10 o sistema revela ao Usuário a barra de pesquisa.
+3. O Usuário deve preencher o campo com os dados desejados. 
+4. O Usuário clica no botão “Pesquisar”.
+5. O sistema busca em seus registros a informação desejada.
+6. O sistema retorna ao Usuário o resultado da busca.
+7. O sistema retorna ao caso de uso anterior.
+
 ### 4.2 Fluxo de exceção
 
 ## 5 - Regras de negócio
-
+| Nome do Campo | Formato                                              | Obrigatoriedade |
+|---------------|------------------------------------------------------|-----------------|
+| Pesquisa      | Frase com letras e números, sem caracteres especiais | Sim             |
