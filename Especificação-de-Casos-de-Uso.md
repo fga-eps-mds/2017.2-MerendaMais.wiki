@@ -8,7 +8,7 @@
 |12/09/2017 | 0.4 | UC18- Gerenciar Registro | Kamilla Costa |
 |12/09/2017 | 0.5 | UC02- Realizar Login| Gabriela Moraes |
 |13/09/2017 | 0.6 | UC14- Pesquisar Escola| Miguel Alves |
-
+|14/09/2017 | 0.7 | UC17- Atualizar informações de contato(Atualização)  | Lucas Lermen |
 
 ## Sumário
 [UC01 - Cadastrar conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc01---cadastrar-conselheiro)
