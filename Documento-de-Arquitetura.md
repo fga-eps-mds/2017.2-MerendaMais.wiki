@@ -89,6 +89,8 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 
 * Controller: Responsável pelo fluxo da aplicação, recebendo requisições que foram solicitadas pelo usuário e assim enviar à Model e  as respostas e são direcionadas a View.
 
+![]https://raw.githubarq.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/arq.jpg
+
 
 # 3. Metas e Restrições de Arquitetura
 
