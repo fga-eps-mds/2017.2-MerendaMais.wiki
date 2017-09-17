@@ -9,6 +9,7 @@
 |12/09/2017 | 0.5 | UC02- Realizar Login| Gabriela Moraes |
 |13/09/2017 | 0.6 | UC14- Pesquisar Escola| Miguel Alves |
 |14/09/2017 | 0.7 | UC17- Atualizar informações de contato(Atualização)  | Lucas Lermen |
+|17/09/2017 | 0.8 | UC18- Gerenciar Registro(Atualização) | Kamilla Costa |
 
 ## Sumário
 [UC01 - Cadastrar conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc01---cadastrar-conselheiro)
@@ -224,7 +225,9 @@ Presidente
 
 2.Ter um cadastro como presidente.
 
-3.Validar cadastro de novos conselheiros cadastrados.
+3.Estar logado como presidente.
+
+4.Validar cadastro de novos conselheiros cadastrados.
 
 ### 3.2 Pós - condições
 <p align ="justify">O gerenciamento de registro será concluído assim que todos os novos cadastros forem validados.
@@ -232,13 +235,11 @@ Presidente
 ## 4 - Fluxo de eventos
 
 ### 4.1 Fluxo principal
-1.Realizar Login como Presidente.
+1.O sistema lista todos os novos cadastros dos conselheiros.
 
-2.Listar todos os novos cadastros dos conselheiros de forma ordenada dos mais antigos para os mais recentes.
+2.O presidente valida cada um dos novos conselheiros cadastrados.
 
-3.Validar cada um dos novos cadastros.
-
-4.Validação concluída.
+3.Validação concluída.
 
 # UC14 - Pesquisar escola
 
