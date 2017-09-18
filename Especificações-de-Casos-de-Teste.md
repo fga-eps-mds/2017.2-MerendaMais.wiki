@@ -8,7 +8,7 @@
 ## Sumário
 
 
-# UC01 - Cadastrar conselheiro
+# TC - UC01 - Cadastrar conselheiro
 
 ## TC 01 -  Cadastrar conselheiro com sucesso
 
@@ -243,7 +243,7 @@
 
 ## TC 20 - Dados Necessários
 
-# UC02 - Realizar Login
+# TC - UC02 - Realizar Login
 
 ## TC 01 - Login realizado com sucesso
 
@@ -267,7 +267,7 @@
 
 ## TC 02 - Dados Necessários
 
-# UC17 - Atualizar Informações de Contato
+# TC - UC17 - Atualizar Informações de Contato
 
 ## TC 01 - Atualizar informações com sucesso
 
@@ -346,7 +346,7 @@
 
 ## TC 07 - Dados Necessários
 
-# UC18 - Gerenciar Registro
+# TC - UC18 - Gerenciar Registro
 
 ## TC 01 - Aceitar cadastro do conselheiro
 
@@ -370,7 +370,7 @@
 
 ## TC 02 - Dados Necessários
 
-# UC 14 - Pesquisar Escola
+# TC - UC 14 - Pesquisar Escola
 
 ## TC 01 - Pesquisar Escola com Sucesso
 
