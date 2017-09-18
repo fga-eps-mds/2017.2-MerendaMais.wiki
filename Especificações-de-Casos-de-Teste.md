@@ -4,6 +4,7 @@
 |---|---|---|---|
 |17/09/2017 | 0.1 | Iniciação do Documento | Maria Luiza |
 |17/09/2017 | 0.2 | TC-UC01-Cadastrar conselheiro | Maria Luiza |
+|18/09/2017 | 0.3 | TC-UC17-Atualizar informações de contato | Lucas Lermen |
 
 
 ## Sumário
@@ -337,84 +338,109 @@ E-mail.
 
 ## TC 02 - Dados Necessários
 
+
 # UC17 - Atualizar Informações de Contato
 
 ## TC 01 - Atualizar informações com sucesso
 
 ## TC 01- Descrição
+<p align = "justify">Esse caso de teste verificará se as informações para contato(E-mail e telefone) do usuário(Conselheiro) foram alteradas com sucesso.
 
 ## TC 01- Pré - condições
-
+<p align = "justify">O usuário deve ter acesso à Internet, estar logado no aplicativo e preencher os campos de forma válida.
 
 ## TC 01- Pós - condições
+<p align = "justify">Os dados de contato do usuário devem ser alterados conforme o preenchimento e deve ser exibida a mensagem “Alteração realizada com sucesso”.
 
 ## TC 01 - Dados Necessários
+E-mail e telefone.
 
 ## TC 02 - Campo ‘E-mail’ inválido
 
 ## TC 02- Descrição
+<p align = "justify">Este caso de teste tem como objetivo impedir a alteração de dados quando o campo ‘E-mail’ seja inválido.
 
 ## TC 02- Pré - condições
-
+<p align = "justify">O campo ‘E-mail’ foi preenchido de maneira inválida pelo usuário e botão de alterar dados foi pressionado.
 
 ## TC 02- Pós - condições
+<p align = "justify">Deve ser exibida a mensagem “Preencha o E-mail de maneira correta(exemplo@dominio)” e o sistema deve retornar ao preenchimento dos campos.
 
 ## TC 02 - Dados Necessários
+E-mail.
+
 
 ## TC 03 - Campo ‘Telefone’ inválido
 
 ## TC 03- Descrição
+<p align = "justify">Este caso de teste tem como objetivo impedir a alteração de dados quando o campo ‘Telefone’ seja inválido.
 
 ## TC 03- Pré - condições
-
+<p align = "justify">O campo ‘Telefone’ foi preenchido de maneira inválida e o botão de alterar dados foi pressionado.
 
 ## TC 03- Pós - condições
+<p align = "justify">Deve ser exibida a mensagem “Preencha o Telefone de maneira correta(XX xxxxxxxx ou XX xxxxxxxxx ) ” e o sistema deve retornar ao preenchimento dos campos.
 
 ## TC 03 - Dados Necessários
+Telefone.
 
 ## TC04 - Campo ‘E-mail’ nulo
 
 ## TC 04- Descrição
+<p align = "justify">Este caso de teste tem como objetivo impedir a alteração de dados quando o campo ‘E-mail’ seja nulo.
 
 ## TC 04- Pré - condições
-
+<p align = "justify">O campo ‘E-mail’ não foi preenchido e o botão de alterar dados foi pressionado.
 
 ## TC 04- Pós - condições
+<p align = "justify">Deve ser exibida a mensagem “Não são permitidos campos em branco” e o sistema deve retornar ao preenchimento dos campos.
 
 ## TC 04 - Dados Necessários
+Email.
 
 ## TC05 - Campo ‘Telefone’ nulo
 
 ## TC 05- Descrição
+<p align = "justify">Este caso de teste tem como objetivo impedir a alteração de dados quando o campo ‘Telefone’ seja nulo.
 
 ## TC 05- Pré - condições
-
+<p align = "justify">O campo ‘Telefone’ não foi preenchido e o botão de alterar dados foi pressionado.
 
 ## TC 05- Pós - condições
+<p align = "justify">Deve ser exibida a mensagem “Não são permitidos campos em branco” e o sistema deve retornar ao preenchimento dos campos.
 
 ## TC 05 - Dados Necessários
+Telefone.
 
 ## TC 06 - E-mail já consta no banco de dados
 
-## TC 06- Descrição
+## TC 06 - Descrição
+Este caso de teste tem como objetivo impedir a alteração de dados caso seja informado um e-mail já cadastrado no banco de dados.
 
-## TC 06- Pré - condições
+## TC 06 - Pré - Condições
+O usuário informou um e-mail já cadastrado e botão de alterar dados foi acionado.
 
-
-## TC 06- Pós - condições
+## TC 06 - Pós - Condições
+Deve ser exibida a mensagem “O E-mail informado já foi cadastrado. Informe outro” e o sistema deve retornar ao preenchimento dos campos.
 
 ## TC 06 - Dados Necessários
+E-mail.
+
 
 ## TC 07 - Telefone já consta no banco de dados
 
-## TC 07- Descrição
+## TC 07 - Descrição
+Este caso de teste tem como objetivo impedir a alteração de dados caso seja informado um telefone já cadastrado no banco de dados.
 
-## TC 07- Pré - condições
+## TC 07 - Pré - Condições
+O usuário informou um telefone já cadastrado e botão de alterar dados foi acionado.
 
-
-## TC 07- Pós - condições
+## TC 07 - Pós - Condições
+Deve ser exibida a mensagem “O Telefone informado já foi cadastrado. Informe outro” e o sistema deve retornar ao preenchimento dos campos.
 
 ## TC 07 - Dados Necessários
+Telefone.
+
 
 # UC18 - Gerenciar Registro
 
