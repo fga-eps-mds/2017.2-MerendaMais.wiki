@@ -5,7 +5,7 @@
 |17/09/2017 | 0.1 | Iniciação do Documento | Maria Luiza |
 |17/09/2017 | 0.2 | TC-UC01-Cadastrar conselheiro | Maria Luiza |
 |18/09/2017 | 0.3 | TC-UC17-Atualizar informações de contato | Lucas Lermen |
-|18/09/2017 | 0.4 | TC-UC18-Gerenciar Registro ! Kamilla Costa|
+|18/09/2017 | 0.4 | TC-UC18-Gerenciar Registro | Kamilla Costa|
 
 
 ## Sumário
