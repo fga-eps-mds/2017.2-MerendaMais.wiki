@@ -11,6 +11,7 @@
 |05/09/2017 | 0.6 | Qualidade (seção 9) |Gabriela Chaves|
 |05/09/2017 | 0.7 | Metas e Restrições de Arquitetura (seção 3) |Lucas Penido|
 |06/09/2017 | 0.8 | Visão Lógica (seção 5) |Miguel Alves|
+|18/09/2017 | 0.9 | Representação da Arquitetura (seção 2)(Atualização) |Kamilla Costa|
 
 
 # 1. Introdução
@@ -89,7 +90,7 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 
 * Controller: Responsável pelo fluxo da aplicação, recebendo requisições que foram solicitadas pelo usuário e assim enviar à Model e  as respostas e são direcionadas a View.
 
-![]https://raw.githubarq.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/arq.jpg
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Arq.jpg)
 
 
 # 3. Metas e Restrições de Arquitetura
