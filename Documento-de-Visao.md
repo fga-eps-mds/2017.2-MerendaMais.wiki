@@ -10,6 +10,7 @@
 |24/08/2017 | 0.6| Posicionamento (seção 2) | Miguel Henrique |
 |24/08/2017 | 0.7| Faixas de Qualidade (seção 7) | Gabriela Chaves |
 |24/08/2017 | 0.8| Descrição da parte interessada ao usuário (seção 3) e Precedência e prioridade (seção 8) | Kamilla Costa Souza |
+|18/09/2017 | 0.9| Precedência e Prioridade (seção 8)(Atualização) | Kamilla Costa |
 
 
 ## Sumário
@@ -259,7 +260,8 @@ a que seja feito a fiscalização das condições higiênico-sanitárias da esco
 <p align = "justify">A aplicação será de fácil manipulação e terá uma interface intuitiva com objetivo de facilitar e simplificar o trabalho dos conselheiros. Funcionará em todos os dispositivos que suportam os sistemas operacionais IOS ou Android. O sistema terá algumas funções que poderão operar em modo offline, caso o usuário não esteja conectado a internet, buscará evitar a perda de dados em caso de falta de bateria ou acesso a internet limitado e procurará ser o mais estável e confiável possível.
 
 # 8. Procedência e Prioridade
-<p align = "justify"> O aplicativo tem como prioridade o desenvolvimento de ferramentas que tornem o trabalho voluntário do conselheiro mais fácil, ágil, eficiente e confiável com a elaboração de roteiros, modelos,checklists, geração automática de relatórios, versão online da cartilha para que o conselheiro possam acessar a qualquer momento se for necessário, automação para agendamento de visitas, compartilhamento de agenda com outros conselheiros.
+<p align = "justify">As funcionalidades mais importantes presentes na aplicação são as de Agendamento de visitas, geração dos relatórios decorrentes das visitas realizadas, possibilidade de se realizar uma denuncia de forma prática e rápida e a disponibilização de pesquisas de informações de escolas e da cartilha que é o material de apoio do conselheiro.
+
 
 # 9. Outros requisitos do produto
 
