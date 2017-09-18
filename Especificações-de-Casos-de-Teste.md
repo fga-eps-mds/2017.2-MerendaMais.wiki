@@ -5,6 +5,7 @@
 |17/09/2017 | 0.1 | Iniciação do Documento | Maria Luiza |
 |17/09/2017 | 0.2 | TC-UC01-Cadastrar conselheiro | Maria Luiza |
 |18/09/2017 | 0.3 | TC-UC17-Atualizar informações de contato | Lucas Lermen |
+|18/09/2017 | 0.4 | TC-UC18-Gerenciar Registro ! Kamilla Costa|
 
 
 ## Sumário
@@ -447,24 +448,69 @@ Telefone.
 ## TC 01 - Aceitar cadastro do conselheiro
 
 ## TC 01- Descrição
+<p align = "justify">Esse caso de teste verificará se foi validado o cadastro dos      conselheiros quando o presidente aceita o registro.
 
 ## TC 01- Pré - condições
+<p align = "justify">É necessário que o usuário esteja cadastro e logado como presidente, esteja na aba de validação de cadastros do aplicativo, possua acesso a internet e os dados de cadastro do conselheiro estejam condizentes com um dos conselheiros pertencentes ao CAE do respectivo presidente, para que esse possa aceitar esse registro, apertando o botão “Aceitar”.
 
 
 ## TC 01- Pós - condições
+<p align = "justify">Após a aceitação do cadastro do conselheiro aparecerá uma mensagem de confirmação para o presidente “Conselheiro validado com sucesso.” e o conselheiro ficará mantido na aplicação.
+
 
 ## TC 01 - Dados Necessários
+Os dados que serão analisados pelo presidente são:
+
+-Nome
+
+-CPF
+
+-Telefone
+
+-Email
+
+-Cargo
+
+-Segmento que representa
+
+-Tipo de CAE
+
+-CAE
+
 
 ## TC 02 - Negar cadastro do conselheiro
 
 ## TC 02- Descrição
+<p align = "justify">Esse caso de teste verificará se foi negado o cadastro dos      conselheiros quando o presidente não aceita o registro.
+
 
 ## TC 02- Pré - condições
+<p align = "justify">É necessário que o usuário esteja cadastro e logado como presidente, esteja na aba de validação de cadastros do aplicativo, possua acesso a internet e os dados de cadastro do conselheiro não estejam condizentes com um dos conselheiros pertencentes ao CAE do respectivo presidente, para que esse possa negar esse registro, apertando o botão “Negar”.
+
 
 
 ## TC 02- Pós - condições
+<p align = "justify">Após a negação do cadastro do conselheiro aparecerá uma mensagem  para o presidente “Cadastro negado com sucesso.”, e o registro deve ser retirado da aplicação.
 
 ## TC 02 - Dados Necessários
+Os dados que serão analisados pelo presidente são:
+
+-Nome
+
+-CPF
+
+-Telefone
+
+-Email
+
+-Cargo
+
+-Segmento que representa
+
+-Tipo de CAE
+
+-CAE
+
 
 # UC 14 - Pesquisar Escola
 
