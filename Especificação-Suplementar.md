@@ -6,8 +6,74 @@
 |17/09/2017 | 0.2 | Restrições de Design (7) e Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line (8) | Lucas Penido |
 |17/09/2017 | 0.3 | Funcionalidade(2) e Usabilidade(3) | Maria Luiza |
 |17/09/2017 | 0.4 | Observações legais, de Direitos Autorais(11) | Lucas Lermen |
+|18/09/2017 | 0.5 | Introdução(1) e Confiabilidade(4) | Kamilla Costa |
 
 # 1. Introdução
+### 1.1 Finalidade
+<p align = "justify">O objetivo deste artefato é identificar requisitos que não são tratados diretamente nas especificações de caso de uso, como requisitos não funcionais,requisitos legais e reguladores,atributos de qualidade entre outros do projeto Merenda Mais.
+
+### 1.2 Escopo
+<p align = "justify">As especificações descritas neste artefato estão associadas ao projeto Merenda Mais, desenvolvida por alunos do campus Gama (FGA) da UnB das disciplinas de MDS e GPP. O projeto consiste em uma aplicação mobile multiplataforma (Android e IOS) que tem como objetivo facilitar o trabalho voluntário de conselheiros do PAE.
+
+### 1.3 Definições, Acrônimos e Abreviações
+IOS - Sistema operacional móvel da Apple Inc.
+
+SO - Sistema Operacional
+
+TCU - Tribunal de contas da União
+
+MPU - Ministério Público da União
+
+PNAE - Programa Nacional  de Alimentação Escolar
+
+FNDE - Fundo Nacional de Desenvolvimento da Educação
+
+CAE - Conselho de Alimentação Escolar
+
+MDS - disciplina de Métodos de Desenvolvimento de Software
+
+GPP - disciplina de Gestão de Portfólio e Projetos de Software
+
+GPL -  General Public License (Licença Pública Geral)
+
+API - Application Programming Interface
+
+FGA - Campus Gama da Universidade de Brasília
+
+UnB- Universidade de Brasília.
+
+### 1.4 Referências
+Este documento faz referência aos seguintes links e/ou documentos:
+
+[Documento de Visão.](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Documento-de-Visao)
+
+[Documento de Arquitetura.](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Documento-de-Arquitetura)
+
+[Template Especificação Suplementar.](http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm)
+
+### 1.5 Visão Geral
+O documento está organizado da seguinte maneira: 
+
+-Funcionalidade
+
+-Usabilidade
+
+-Confiabilidade
+
+-Desempenho
+
+-Suportabilidade
+
+-Restrições de Design
+
+-Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+
+-Interface
+
+-Requisitos de Licenciamento
+
+-Observações Legais, de Direitos Autorais
+
 
 # 2. Funcionalidade
 
@@ -75,6 +141,15 @@
 
 
 # 4. Confiabilidade
+### 4.1 Garantia de Disponibilidade
+<p align = "justify">Algumas funcionalidades da aplicação estarão disponíveis para que o usuário possa fazer uso sem necessidade de conexão com a internet como por exemplo iniciar fiscalização,agendar visita,listar agendamentos,consultar cartilha ou legislação,convidar conselheiro entre outra funções básicas da rotina de serviço, porém outras funções onde há necessidade de conexão com API e a nuvem cívica, será necessário em que o usuário tenha conexão com a internet. 
+
+### 4.2 Garantia de Armazenamento de Dados 
+<p align = "justify">A aplicação deve manter todos os dados informados pelos conselheiros para que não se perca nenhuma informação que foi obtida em uma das visitas e seja necessário realizar outra visita novamente.
+
+### 4.3  Garantia de Segurança de Dados Informados
+<p align = "justify">O sistema não possui uma forma de bloquear informações para alguns usuários uma vez que todas as informações armazenadas são disponibilizadas para qualquer usuário que tiver seu cadastro na aplicação, o critério de segurança utilizado na aplicação é o fato de que o cadastro do usuário só se manterá na aplicação caso o presidente aprove o mesmo, limitando assim que apenas os conselheiros que tiverem o cadastro validado pelo presidente tenham acesso a todas as informações armazenadas.
+
 
 # 5. Desempenho
 
