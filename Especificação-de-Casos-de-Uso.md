@@ -262,9 +262,8 @@ Presidente
 
 ### 4.1 Fluxo principal
 <p align ="justify">Esse fluxo se inicia quando o usuário seleciona a pesquisa no menu principal.
+
 1. O usuário seleciona a opção “Pesquisar”.
-
-
 2. O sistema revela ao Usuário a barra de pesquisa.
 3. O Usuário deve preencher o campo com os dados desejados.
 4. O Usuário clica no botão “Pesquisar”.
@@ -288,4 +287,4 @@ Presidente
 ## 5 - Regras de negócio
 | Nome do Campo | Formato                                              | Obrigatoriedade |
 |---------------|------------------------------------------------------|-----------------|
-| Pesquisa      | Frase com letras e números, sem caracteres especiais | Sim             |
+| Pesquisa      | Frase com letras e números, sem caracteres especiais | Não             |
