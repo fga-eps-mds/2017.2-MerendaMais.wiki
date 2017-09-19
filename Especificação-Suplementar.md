@@ -8,6 +8,7 @@
 |17/09/2017 | 0.4 | Observações legais, de Direitos Autorais(11) | Lucas Lermen |
 |18/09/2017 | 0.5 | Introdução(1) e Confiabilidade(4) | Kamilla Costa |
 |18/09/2017 | 0.6 | Suportabilidade(6) e Requisitos de Licenciamento(10) | Gabriela Moraes |
+|18/09/2017 | 0.7 | Interfaces (8)| Miguel Alves |
 
 # 1. Introdução
 ### 1.1 Finalidade
@@ -151,9 +152,6 @@ O documento está organizado da seguinte maneira:
 ### 4.3  Garantia de Segurança de Dados Informados
 <p align = "justify">O sistema não possui uma forma de bloquear informações para alguns usuários uma vez que todas as informações armazenadas são disponibilizadas para qualquer usuário que tiver seu cadastro na aplicação, o critério de segurança utilizado na aplicação é o fato de que o cadastro do usuário só se manterá na aplicação caso o presidente aprove o mesmo, limitando assim que apenas os conselheiros que tiverem o cadastro validado pelo presidente tenham acesso a todas as informações armazenadas.
 
-
-# 5. Desempenho
-
 # 6. Suportabilidade
 ### 6.1 - Suportabilidade para Android
 <p align = "justify">A aplicação deverá ser suportada em dispositivos com Android a partir da versão [A DESIGNAR].
@@ -176,7 +174,34 @@ As linguagens de software são, JavaScript e Python. A biblioteca que iremos uti
 Ao longo da aplicação haverá um botão, que, ao ser pressionado, dará dicas ao usuário de ações que ele pode realizar na tela atual. Assim como também um espaço para que o usuário possa enviar dúvidas.
 
 
-# 9. Interfaces
+# 8. Interfaces
+### 8.1 Interfaces de Usuário
+* Tela de Login	
+* Tela de Registro
+* Tela Atualizar Informações
+* Tela de Configurações
+* Menu Principal
+* Tela de Relatório
+* Tela de Cartilha
+* Tela de Denúncia
+* Tela de Fiscalização
+* Tela de Visitas
+* Tela Agendar Visita
+* Tela de Relatório Final
+* Tela Agendar Reunião
+* Tela de Editar Informações
+* Tela de Pesquisar Escola
+* Tela de Notificações
+* Tela de Reuniões
+* Tela de Gerenciar Registro
+ 
+
+### 8.2 Interfaces de Hardware
+* Smartphones 
+
+
+### 8.3 Interfaces de Software
+* Sistemas Android e IOS
 
 # 10. Requisitos de Licenciamento
 <p align = "justify">Este é um software livre que utiliza a licença GPL que garante a liberdade de distribuir cópias do software e receber o código fonte do programa para modificá-lo ou usá-lo em algum outro software.
