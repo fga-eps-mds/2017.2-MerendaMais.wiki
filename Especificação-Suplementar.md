@@ -7,6 +7,7 @@
 |17/09/2017 | 0.3 | Funcionalidade(2) e Usabilidade(3) | Maria Luiza |
 |17/09/2017 | 0.4 | Observações legais, de Direitos Autorais(11) | Lucas Lermen |
 |18/09/2017 | 0.5 | Introdução(1) e Confiabilidade(4) | Kamilla Costa |
+|18/09/2017 | 0.6 | Suportabilidade(6) e Requisitos de Licenciamento(10) | Gabriela Moraes |
 
 # 1. Introdução
 ### 1.1 Finalidade
@@ -154,6 +155,16 @@ O documento está organizado da seguinte maneira:
 # 5. Desempenho
 
 # 6. Suportabilidade
+### 6.1 - Suportabilidade para Android
+<p align = "justify">A aplicação deverá ser suportada em dispositivos com Android a partir da versão [A DESIGNAR].
+ 
+### 6.2 - Suportabilidade para IOS
+<p align = "justify">A aplicação deverá ser suportada em dispositivos com IOS a partir da versão [A DESIGNAR].
+
+### 6.3 - Suportabilidade para uso Offline
+<p align = "justify">Algumas funcionalidades da aplicação poderão operar em modo offline, sendo elas Realizar Fiscalização e Consultar Informações de Legislação e da Cartilha, evitando transtornos e impedimentos para os usuários caso a conexão com a internet esteja comprometida.
+
+
 
 # 7. Restrições de Design  
 
@@ -168,6 +179,10 @@ Ao longo da aplicação haverá um botão, que, ao ser pressionado, dará dicas 
 # 9. Interfaces
 
 # 10. Requisitos de Licenciamento
+<p align = "justify">Este é um software livre que utiliza a licença GPL que garante a liberdade de distribuir cópias do software e receber o código fonte do programa para modificá-lo ou usá-lo em algum outro software.
+
+Para maiores detalhes ou dúvidas, acesse https://www.gnu.org/licenses/gpl.html 
+
 
 # 11. Observações Legais, de Direitos Autorais
 
