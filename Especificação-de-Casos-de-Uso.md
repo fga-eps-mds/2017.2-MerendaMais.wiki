@@ -282,8 +282,6 @@ Presidente
 6. O sistema retorna ao Usuário o resultado da busca.
 7. O sistema retorna ao caso de uso anterior.
 
-### 4.2 Fluxo de exceção
-
 ## 5 - Regras de negócio
 | Nome do Campo | Formato                                              | Obrigatoriedade |
 |---------------|------------------------------------------------------|-----------------|
