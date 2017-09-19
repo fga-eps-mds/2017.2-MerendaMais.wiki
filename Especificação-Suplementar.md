@@ -3,11 +3,11 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 |---|---|---|---|
 |17/09/2017 | 0.1 | Iniciação do Documento | Lucas Penido |
-|17/09/2017 | 0.2 | Restrições de Design (7) e Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line (8) | Lucas Penido |
+|17/09/2017 | 0.2 | Restrições de Design (6) e Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line (7) | Lucas Penido |
 |17/09/2017 | 0.3 | Funcionalidade(2) e Usabilidade(3) | Maria Luiza |
-|17/09/2017 | 0.4 | Observações legais, de Direitos Autorais(11) | Lucas Lermen |
+|17/09/2017 | 0.4 | Observações legais, de Direitos Autorais(10) | Lucas Lermen |
 |18/09/2017 | 0.5 | Introdução(1) e Confiabilidade(4) | Kamilla Costa |
-|18/09/2017 | 0.6 | Suportabilidade(6) e Requisitos de Licenciamento(10) | Gabriela Moraes |
+|18/09/2017 | 0.6 | Suportabilidade(5) e Requisitos de Licenciamento(9) | Gabriela Moraes |
 |18/09/2017 | 0.7 | Interfaces (8)| Miguel Alves |
 
 # 1. Introdução
@@ -152,24 +152,23 @@ O documento está organizado da seguinte maneira:
 ### 4.3  Garantia de Segurança de Dados Informados
 <p align = "justify">O sistema não possui uma forma de bloquear informações para alguns usuários uma vez que todas as informações armazenadas são disponibilizadas para qualquer usuário que tiver seu cadastro na aplicação, o critério de segurança utilizado na aplicação é o fato de que o cadastro do usuário só se manterá na aplicação caso o presidente aprove o mesmo, limitando assim que apenas os conselheiros que tiverem o cadastro validado pelo presidente tenham acesso a todas as informações armazenadas.
 
-# 6. Suportabilidade
-### 6.1 - Suportabilidade para Android
+# 5. Suportabilidade
+### 5.1 - Suportabilidade para Android
 <p align = "justify">A aplicação deverá ser suportada em dispositivos com Android a partir da versão [A DESIGNAR].
  
-### 6.2 - Suportabilidade para IOS
+### 5.2 - Suportabilidade para IOS
 <p align = "justify">A aplicação deverá ser suportada em dispositivos com IOS a partir da versão [A DESIGNAR].
 
-### 6.3 - Suportabilidade para uso Offline
+### 5.3 - Suportabilidade para uso Offline
 <p align = "justify">Algumas funcionalidades da aplicação poderão operar em modo offline, sendo elas Realizar Fiscalização e Consultar Informações de Legislação e da Cartilha, evitando transtornos e impedimentos para os usuários caso a conexão com a internet esteja comprometida.
 
 
-
-# 7. Restrições de Design  
+# 6. Restrições de Design  
 
 Para o projeto foram definidas algumas restrições. Assim são elas:
 As linguagens de software são, JavaScript e Python. A biblioteca que iremos utilizar é o React Native para desenvolver o Front-end e o framework para o Back-end será o Django. A ferramenta de desenvolvimento escolhida foi o Atom em conjunto com a ferramenta de versionamento, GitHub. O processo de software a ser utilizado é o RUP na primeira etapa e uma metodologia ágil na segunda. 	
 
-# 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line  
+# 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line  
 
 Ao longo da aplicação haverá um botão, que, ao ser pressionado, dará dicas ao usuário de ações que ele pode realizar na tela atual. Assim como também um espaço para que o usuário possa enviar dúvidas.
 
@@ -203,12 +202,12 @@ Ao longo da aplicação haverá um botão, que, ao ser pressionado, dará dicas 
 ### 8.3 Interfaces de Software
 * Sistemas Android e IOS
 
-# 10. Requisitos de Licenciamento
+# 9. Requisitos de Licenciamento
 <p align = "justify">Este é um software livre que utiliza a licença GPL que garante a liberdade de distribuir cópias do software e receber o código fonte do programa para modificá-lo ou usá-lo em algum outro software.
 
 Para maiores detalhes ou dúvidas, acesse https://www.gnu.org/licenses/gpl.html 
 
 
-# 11. Observações Legais, de Direitos Autorais
+# 10. Observações Legais, de Direitos Autorais
 
 <p align = "justify">Todos os direitos são livres para  distribuição, reprodução e análise. O código está sob licença GNU General Public License (GNU/GPL)
