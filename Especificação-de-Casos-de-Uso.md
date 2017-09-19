@@ -10,6 +10,7 @@
 |13/09/2017 | 0.6 | UC14- Pesquisar Escola| Miguel Alves |
 |14/09/2017 | 0.7 | UC17- Atualizar informações de contato(Atualização)  | Lucas Lermen |
 |17/09/2017 | 0.8 | UC18- Gerenciar Registro(Atualização) | Kamilla Costa |
+|18/09/2017 | 0.9 | UC02- Realizar Login(Atualização) | Gabriela Moraes |
 
 ## Sumário
 [UC01 - Cadastrar conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc01---cadastrar-conselheiro)
@@ -120,7 +121,7 @@ Este fluxo se inicia quando o conselheiro deseja se cadastrar no sistema.
 # UC02 - Fazer login
 
 ## 1 - Descrição 
-<p align = "justify">Esta funcionalidade é responsável por logar o usuário para que ele possa acessar as funcionalidades restritas. Para isso, é necessário que o usuário insira o CPF cadastrado previamente.
+<p align = "justify">Esta funcionalidade é responsável por logar o usuário para que ele possa acessar as funcionalidades restritas. Para isso, é necessário que o usuário insira o CPF e, no caso do presidente, uma senha, ambos cadastrados previamente.
 
 ## 2 - Atores
 <p align = "justify">Conselheiro e presidente.
@@ -143,24 +144,44 @@ Este fluxo se inicia quando o usuário deseja fazer o login na aplicação:
 
 2.O sistema redireciona o usuário para tela de login;
 
-3.É solicitado o preenchimento dos campos com os dados já cadastrados;
+3.O usuário seleciona a opção “Conselheiro”;
 
-4.O usuário clica no botão “Login”;
+4.É solicitado o preenchimento do campo CPF;
 
-5.O sistema valida os dados; [FE01]
+5.O usuário clica no botão “Entrar”;
 
-6.O sistema redireciona para a tela principal da aplicação;
+6.O sistema valida os dados; [FE01]
 
-7.O caso de uso se encerra.
+7.O sistema redireciona para a tela principal da aplicação;
 
-### 4.2 Fluxo de exceção
+8.O caso de uso se encerra.
+
+### 4.2 Fluxo Alternativo
+Este fluxo se inicia quando o usuário seleciona a opção “Presidente”:
+
+1.É solicitado o preenchimento dos campos CPF e senha;
+
+2.O usuário clica no botão “Entrar”;
+
+3.O sistema valida os dados; [FE01][FE02] 
+
+4.O sistema redireciona para a tela principal da aplicação;
+
+5.O caso de uso se encerra.
+
+### 4.3 Fluxo de exceção
 **[FE01] Validação do CPF**
-<p align = "justify">No passo 5 do fluxo principal, quando o usuário preencher o campo do CPF de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 3.
+<p align = "justify">No passo 6 do fluxo principal ou no passo 3 do fluxo alternativo, quando o usuário preencher o campo do CPF de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 4 do fluxo principal ou o passo 1 do fluxo alternativo.
+
+**[FE02] Validação da senha**
+<p align = "justify">No passo 3 do fluxo alternativo, quando o usuário preencher o campo da senha de maneira inválida ou não preencher, o sistema exibirá uma mensagem de erro e retomará o passo 1 do fluxo alternativo.
+
 
 ## 5 - Regras de negócio
 | **Nome do campo** | **Formato** | **Obrigatoriedade** |
 | --- | --- | --- | 
 | CPF | Número com 11 dígitos  | Sim |
+| Senha(Presidente) | Texto com no mínimo “” caracteres e no máximo “” caracteres | Sim |
 
 
 # UC17 - Atualizar informações de contato
@@ -262,8 +283,9 @@ Presidente
 
 ### 4.1 Fluxo principal
 <p align ="justify">Esse fluxo se inicia quando o usuário seleciona a pesquisa no menu principal.
-
 1. O usuário seleciona a opção “Pesquisar”.
+
+
 2. O sistema revela ao Usuário a barra de pesquisa.
 3. O Usuário deve preencher o campo com os dados desejados.
 4. O Usuário clica no botão “Pesquisar”.
@@ -282,7 +304,9 @@ Presidente
 6. O sistema retorna ao Usuário o resultado da busca.
 7. O sistema retorna ao caso de uso anterior.
 
+### 4.2 Fluxo de exceção
+
 ## 5 - Regras de negócio
 | Nome do Campo | Formato                                              | Obrigatoriedade |
 |---------------|------------------------------------------------------|-----------------|
-| Pesquisa      | Frase com letras e números, sem caracteres especiais | Não             |
+| Pesquisa      | Frase com letras e números, sem caracteres especiais | Sim             |
