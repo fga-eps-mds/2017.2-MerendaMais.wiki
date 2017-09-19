@@ -7,6 +7,7 @@
 |18/09/2017 | 0.3 | TC-UC17-Atualizar informações de contato | Lucas Lermen |
 |18/09/2017 | 0.4 | TC-UC18-Gerenciar Registro | Kamilla Costa|
 |18/09/2017 | 0.5 | TC-UC02-Realizar Login | Gabriela Moraes|
+|18/09/2017 | 0.6 | TC-UC14-Pesquisar Escola | Miguel Alves|
 
 
 ## Sumário
@@ -531,32 +532,48 @@ Os dados que serão analisados pelo presidente são:
 ## TC 01 - Pesquisar Escola com Sucesso
 
 ## TC 01- Descrição
+<p align = "justify">Este caso de teste verificará se a busca por uma escola foi executada com sucesso.
 
 ## TC 01- Pré - condições
-
+<p align = "justify">O usuário deve ter escolhido a opção “Pesquisar Escola” e inserir a frase para a pesquisa desejada.
 
 ## TC 01- Pós - condições
+<p align = "justify">O sistema irá retornar uma lista com os resultados das escolas que foram encontradas na busca.
 
 ## TC 01 - Dados Necessários
+| Nome do Campo | Descrição                                                 |
+|---------------|-----------------------------------------------------------|
+| Pesquisa      | “ Frase com letras e números, sem caracteres especiais. ” |
 
 ## TC 02 -  Pesquisa sem resultado
 
 ## TC 02- Descrição
+<p align = "justify">Esse caso de teste verificará se a busca não encontrou resultados.
 
 ## TC 02- Pré - condições
-
+<p align = "justify">	O usuário deve ter escolhido a opção “Pesquisar Escola” e inserir a frase para a pesquisa desejada.
 
 ## TC 02- Pós - condições
+<p align = "justify">O sistema não retornará nada na lista de pesquisa feita pelo usuário, pois não encontrou resultado para aquela frase. A escola pode não estar cadastrada, não existir ou ainda o usuário pode ter inserido algo errado na pesquisa.
 
 ## TC 02 - Dados Necessários
+| Nome do Campo | Descrição                                                 |
+|---------------|-----------------------------------------------------------|
+| Pesquisa      | “ Frase com letras e números, sem caracteres especiais. ” |
+
 
 ## TC 03 -  Pesquisa em branco
 
 ## TC 03- Descrição
+<p align = "justify">Esse caso de teste verificará o resultado para uma busca em branco.
 
 ## TC 03- Pré - condições
-
+<p align = "justify">	O usuário deve ter escolhido a opção “Pesquisar Escola” e realizar a busca com o campo Pesquisa em branco.
 
 ## TC 03- Pós - condições
+<p align = "justify">O sistema retornará uma lista com todas as escolas cadastradas relacionadas ao CAE do Conselheiro. Mostrará todas as escolas cadastradas de seu município ou da Federação.
 
 ## TC 03 - Dados Necessários
+| Nome do Campo | Descrição          |
+|---------------|--------------------|
+| Pesquisa      | "Campo em branco." |
