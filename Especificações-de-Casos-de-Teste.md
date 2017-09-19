@@ -6,6 +6,7 @@
 |17/09/2017 | 0.2 | TC-UC01-Cadastrar conselheiro | Maria Luiza |
 |18/09/2017 | 0.3 | TC-UC17-Atualizar informações de contato | Lucas Lermen |
 |18/09/2017 | 0.4 | TC-UC18-Gerenciar Registro | Kamilla Costa|
+|18/09/2017 | 0.5 | TC-UC02-Realizar Login | Gabriela Moraes|
 
 
 ## Sumário
@@ -320,24 +321,37 @@ E-mail.
 ## TC 01 - Login realizado com sucesso
 
 ## TC 01- Descrição
+<p align = "justify">Este caso de teste verificará se o usuário está cadastrado no banco de dados e se preencheu os dados corretamente.
 
 ## TC 01- Pré - condições
-
+<p align = "justify">O usuário deve estar cadastrado no sistema e deve ter inserido os dados de login corretamente.
 
 ## TC 01- Pós - condições
+<p align = "justify">O usuário terá acesso a tela principal do aplicativo.
 
 ## TC 01 - Dados Necessários
+| **Nome do campo** | **Descrição** |
+| --- | --- |
+| CPF | 123.456.789-11 |
+| Senha (Presidente) | Texto com no mínimo “” caracteres e no máximo “” caracteres|
 
 ## TC 02 - Falha no Login
 
 ## TC 02- Descrição
+<p align = "justify">Este caso de teste verificará se o usuário não está cadastrado ou se preencheu os dados de maneira incorreta.
 
 ## TC 02- Pré - condições
-
+<p align = "justify">O usuário não está cadastrado ou inseriu os dados de forma incorreta.
 
 ## TC 02- Pós - condições
+<p align = "justify">O sistema exibirá uma mensagem de erro e requisitará a inserção de dados novamente.
 
+| **Campo** | **Mensagem de Erro** |
+| --- | --- |
+| CPF | “CPF inválido. Digite novamente!” |
+| Senha (Presidente) | "Senha incorreta. Digite novamente!”|
 ## TC 02 - Dados Necessários
+<p align = "justify">CPF e senha (presidente).
 
 
 # UC17 - Atualizar Informações de Contato
