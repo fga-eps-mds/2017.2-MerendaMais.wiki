@@ -133,7 +133,7 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 | **UC16 - Acessar relatório** | Visualizar as informações dos relatórios feitos relacionados à escola determinada.  |
 | **UC17 - Atualizar Informações de contato** | Atualizar informações do conselheiro. |
 | **UC18 - Gerenciar registro** | Presidente gerencia os cadastros efetuados, podendo aceitar ou recusar. |
-
+| **UC19 - Atualizar informações de Perfil** | Mostra as informações que foram cadastradas pelo usuário. |
 
 # 5. Visão Lógica
 
