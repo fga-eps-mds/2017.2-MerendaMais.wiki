@@ -18,6 +18,18 @@ Para realizar o planejamento do gerenciamento dos custos do projeto, foi utiliza
 
 Os custos que serão apresentados neste documento tem como base cada artefato e atividade descrito na [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Estrutura-Anal%C3%ADtica-do-Projeto), assim como no [Cronograma](https://drive.google.com/drive/folders/0B8UtQEW9IdVZTTNyWkpuVEZIMDg).
 
+Cada atividade/entregável tem um percentual de esforço, que é calculado baseado no estado da mesma no final da iteração. A tabela abaixo descreve o significado dos marcos de percentual utilizados no projeto.
+
+| Percentual| Descrição |
+|:----:|:------:|
+| 0% | A atividade não foi iniciada (nenhum esforço foi disposto) | 
+| 25% | A atividade/artefato foi iniciada. | 
+| 25% | A atividade/artefato está 50% concluída. | 
+| 75% | A atividade/artefato precisa de refinamento. |
+| 100% | A atividade/artefato está concluída. |
+
+-----
+
 ### 4. Estimar Custos
 A estimativa dos custos deste projeto foi realizada com a utilização da técnica da estimativa de três pontos. O benefício desta técnica é uma melhora na precisão da estimativa.
 
