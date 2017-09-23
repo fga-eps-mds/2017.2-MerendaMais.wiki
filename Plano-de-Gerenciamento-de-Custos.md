@@ -11,10 +11,12 @@ Este artefato tem como objetivo descrever como os custos do projeto serão plane
 
 ### 2. Referências
 
-### 3. Planejar o Gerenciamento de Custos
-Para realizar o planejamento do gerenciamento dos custos do projeto, foi utilizado como base o orçamento inicial descrito no [Termo de Abertura do Projeto](), onde a estimativa fora detalhada. No [Termo de Abertura](), o valor unitário de cada membro do projeto foi descrito. O custo dos equipamentos pode ser encontrado no documento de [Aquisições](). 
+PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
 
-Os custos que serão apresentados neste documento tem como base cada artefato e atividade descrito na [Estrutura Analítica do Projeto](), assim como no [Cronograma]().
+### 3. Planejar o Gerenciamento de Custos
+Para realizar o planejamento do gerenciamento dos custos do projeto, foi utilizado como base o orçamento inicial descrito no [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto), onde a estimativa fora detalhada. No [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto), o valor unitário de cada membro do projeto foi descrito. O custo dos equipamentos pode ser encontrado no documento de [Aquisições](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Aquisi%C3%A7%C3%B5es). 
+
+Os custos que serão apresentados neste documento tem como base cada artefato e atividade descrito na [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Estrutura-Anal%C3%ADtica-do-Projeto), assim como no [Cronograma](https://drive.google.com/drive/folders/0B8UtQEW9IdVZTTNyWkpuVEZIMDg).
 
 ### 4. Estimar Custos
 A estimativa dos custos deste projeto foi realizada com a utilização da técnica da estimativa de três pontos. O benefício desta técnica é uma melhora na precisão da estimativa.
