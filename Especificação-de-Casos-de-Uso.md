@@ -11,6 +11,7 @@
 |14/09/2017 | 0.7 | UC17- Atualizar informações de contato(Atualização)  | Lucas Lermen |
 |17/09/2017 | 0.8 | UC18- Gerenciar Registro(Atualização) | Kamilla Costa |
 |18/09/2017 | 0.9 | UC02- Realizar Login(Atualização) | Gabriela Moraes |
+|24/09/2017 | 1.0 | UC19- Visualizar Informações do Perfil | Gabriela Moraes |
 
 ## Sumário
 [UC01 - Cadastrar conselheiro](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc01---cadastrar-conselheiro)
@@ -22,6 +23,8 @@
 [UC18 - Gerenciar registro](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc18---gerenciar-registro)
 
 [UC14 - Pesquisar escola](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc14---pesquisar-escola)
+
+[UC19 - Visualizar Informações do Perfil](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso/_edit#uc19---visualizar-informa%C3%A7%C3%B5es-do-perfil)
 
 # UC01 - Cadastrar conselheiro
 
@@ -310,3 +313,44 @@ Presidente
 | Nome do Campo | Formato                                              | Obrigatoriedade |
 |---------------|------------------------------------------------------|-----------------|
 | Pesquisa      | Frase com letras e números, sem caracteres especiais | Sim             |
+
+# UC19 - Visualizar Informações do Perfil
+
+## 1 - Descrição 
+<p align = "justify">Esta funcionalidade é responsável por mostrar as informações que o usuário cadastrou no sistema.
+
+
+## 2 - Atores
+<p align = "justify">Conselheiro e presidente.
+
+## 3 - Condições
+
+### 3.1 Pré - condições
+1.O usuário deve ter acesso à internet.
+
+2.O usuário deve possuir cadastro na aplicação.
+
+3.O usuário deve estar logado.
+
+
+### 3.2 Pós - condições
+1.Serão exibidas as informações cadastradas do usuário.
+
+## 4 - Fluxo de eventos
+
+### 4.1 Fluxo principal
+Este fluxo se inicia quando o usuário deseja ver suas informações cadastradas.
+
+1.O usuário seleciona a opção “Ver Perfil” .
+
+2.O sistema direciona para o relatório de dados.
+
+3.No relatório de perfil, o usuário pode ver as informações dos seguintes campos: Nome, CPF, Telefone, E-mail, Cargo, Segmento, Tipo do CAE e CAE.
+
+4.O caso de uso se encerra.
+
+
+
+
+
+
