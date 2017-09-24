@@ -24,7 +24,7 @@
 
 [UC14 - Pesquisar escola](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc14---pesquisar-escola)
 
-[UC19 - Visualizar Informações do Perfil](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso/_edit#uc19---visualizar-informa%C3%A7%C3%B5es-do-perfil)
+[UC19 - Visualizar Informações do Perfil](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso/#uc19---visualizar-informa%C3%A7%C3%B5es-do-perfil)
 
 # UC01 - Cadastrar conselheiro
 
