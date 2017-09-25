@@ -12,6 +12,7 @@
 |05/09/2017 | 0.7 | Metas e Restrições de Arquitetura (seção 3) |Lucas Penido|
 |06/09/2017 | 0.8 | Visão Lógica (seção 5) |Miguel Alves|
 |18/09/2017 | 0.9 | Representação da Arquitetura (seção 2)(Atualização) |Kamilla Costa|
+|24/09/2017 | 1.0 | Visão de casos de uso (seção 4)(Atualização) |Gabriela Moraes|
 
 
 # 1. Introdução
@@ -105,7 +106,7 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 # 4. Visão de Casos de Uso
 
 ### 4.1 Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/photo4999070740175235014-1.jpg)
+![Diagrama de Casos de Uso](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Diagrama_casos_de_uso.jpg)
 ### 4.2 Atores
 
 * **Conselheiro** - Ele é o usuário do sistema e dispõe do recurso de pesquisar escola, acessar visita e relatórios feitos, agendar evento (visita ou reunião),  convidar conselheiros para visitas ou reuniões e agente sanitário somente para visitas, realizar login, cadastrar conselheiro, realizar denúncias, consultar informações (cartilha, legislação e informações sobre reuniões) e iniciar a fiscalização.
@@ -133,7 +134,7 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 | **UC16 - Acessar relatório** | Visualizar as informações dos relatórios feitos relacionados à escola determinada.  |
 | **UC17 - Atualizar Informações de contato** | Atualizar informações do conselheiro. |
 | **UC18 - Gerenciar registro** | Presidente gerencia os cadastros efetuados, podendo aceitar ou recusar. |
-| **UC19 - Atualizar informações de Perfil** | Mostra as informações que foram cadastradas pelo usuário. |
+| **UC19 - Visualizar informações do Perfil** | Mostra as informações que foram cadastradas pelo usuário. |
 
 # 5. Visão Lógica
 
