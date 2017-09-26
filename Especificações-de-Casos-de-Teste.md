@@ -8,6 +8,7 @@
 |18/09/2017 | 0.4 | TC-UC18-Gerenciar Registro | Kamilla Costa|
 |18/09/2017 | 0.5 | TC-UC02-Realizar Login | Gabriela Moraes|
 |18/09/2017 | 0.6 | TC-UC14-Pesquisar Escola | Miguel Alves|
+|22/09/2017 | 0.7 | TC-UC19-Mostrar Informações do Usuário | Lucas Lermen |
 
 
 ## Sumário
@@ -577,3 +578,23 @@ Os dados que serão analisados pelo presidente são:
 | Nome do Campo | Descrição          |
 |---------------|--------------------|
 | Pesquisa      | "Campo em branco." |
+
+
+# UC 19 - Mostrar Informações do Usuário
+
+## TC 01 - Apresentar as informações do usuário
+
+## TC 01 - Descrição
+Esse caso de teste verificará se os dados do usuário serão apresentados na tela de acordo com os dados cadastrados.
+
+## TC 01 - Pré - Condições
+O usuário deve estar logado;
+O usuário deve ter acesso a internet;
+O usuário deve entrar na tela de exibir informações de perfil
+
+## TC 01 - Pós - Condições
+Os dados do usuário são apresentados
+
+## TC 01 - Dados Necessários
+Nenhum
+
