@@ -1,4 +1,4 @@
-<h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">:curry: Grupo 3</a></h1>
+<h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">:curry: Merenda+</a></h1>
 
 ## **:arrows_counterclockwise: _Release_ 1**
 
@@ -11,6 +11,8 @@
  * [:page_facing_up: Plano de Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Cronograma)
    * [:calendar: Cronograma Atual](https://drive.google.com/open?id=0B17H-b_myW1SRDI4VmhjRlVVUVU)
  * [:page_facing_up: Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Custos/)
+   * [:moneybag: Relatório de Custos](#)
+   * [:scroll: Relatório de Desempenho das Iterações](#)
  * [:page_facing_up: Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Escopo)
  * [:page_facing_up: Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-do-Projeto)
    * [:bar_chart: Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
