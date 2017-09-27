@@ -17,7 +17,7 @@
  * [:page_facing_up: Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Escopo)
  * [:page_facing_up: Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-do-Projeto)
    * [:bar_chart: Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
- * [:page_facing_up: Plano de Gerenciamento de Qualidade]()
+ * [:page_facing_up: Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Qualidade)
  * [:page_facing_up: Plano de Gerenciamento de Risco](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Risco)
    * [:clipboard: Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Relat%C3%B3rio-dos-Riscos)
  * [:page_facing_up: Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
