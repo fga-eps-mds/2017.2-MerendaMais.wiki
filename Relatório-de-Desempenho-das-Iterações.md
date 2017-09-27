@@ -5,7 +5,7 @@
 | 21/09/2017 | 0.1 | Abertura do Documento | Allan, Hugo, Igor, Roger |
 | 21/09/2017 | 0.2 | Objetivo | Roger |
 | 21/09/2017 | 0.3 | Desempenho | Allan, Hugo, Igor, Roger |
-| 27/09/2017 | 0.3 | Atualização da Iteração 5 | Roger |
+| 27/09/2017 | 0.4 | Atualização da Iteração 5 | Roger |
 
 -----
 ### Sumário
@@ -239,7 +239,7 @@ A iteração 2 teve seu início em 30/08/2017 e estendeu-se até 03/09/2017.  O 
 
 <p align = "justify"> O <b>Índice de Desempenho de Custos</b> ficou muito abaixo do valor ideal. Isto aconteceu por conta de dois fatores.</p>
 
-<p align = "justify"> O primeiro fator é o fato de que apenas 50% de cada caso de uso planejado para esta iteração foram realizados. A baixa produtividade dos casos de uso  aconteceu por conta da introdução de uma nova peça na arquitetura do software: o <i>Redux</i>. O <i> Redux</i> é uma peça da arquitetura que muda por completo a forma como os dados navegam na aplicação.</p>
+<p align = "justify"> O primeiro fator é o fato de que apenas 50% de cada caso de uso planejado para esta iteração foram realizados. A baixa produtividade dos casos de uso  aconteceu por conta da introdução de uma nova peça na arquitetura do software: o <i>Redux</i>. O <i> Redux</i> é uma peça da arquitetura que muda por completo a forma como os dados navegam na aplicação. A introdução do <i>Redux</i> também culminou na decisão da equime de gerência deretirar dois dos casos de uso previamente planejados para a realização.</p>
 
 <p align = "justify"> Como os casos de uso estavam sendo desenvolvidos sem a utilização desta tecnologia (por recomendação de um dos especialistas a disposição), foi necessária a adaptação destes antes da conclusão. Esta adaptação foi planejada para a iteração seguinte.</p>
 
