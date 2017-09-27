@@ -5,10 +5,10 @@
 |05/09/2017 | 0.1 | Iniciação do Documento | Lucas Penido |
 |05/09/2017 | 0.2 | Estruturação do Documento | Lucas Penido |
 |05/09/2017 | 0.3 | Visão de casos de uso (seção 4) | Maria Luiza |
-|05/09/2017 | 0.4 | Tamanho e desempenho (seção 8) | Lucas Lermen |
+|05/09/2017 | 0.4 | Tamanho e desempenho (seção 6) | Lucas Lermen |
 |05/09/2017 | 0.5 | Introdução (seção 1) |Kamilla Costa|
 |05/09/2017 | 0.5 | Representação da Arquitetura (seção 2) |Kamilla Costa|
-|05/09/2017 | 0.6 | Qualidade (seção 9) |Gabriela Chaves|
+|05/09/2017 | 0.6 | Qualidade (seção 7) |Gabriela Chaves|
 |05/09/2017 | 0.7 | Metas e Restrições de Arquitetura (seção 3) |Lucas Penido|
 |06/09/2017 | 0.8 | Visão Lógica (seção 5) |Miguel Alves|
 |18/09/2017 | 0.9 | Representação da Arquitetura (seção 2)(Atualização) |Kamilla Costa|
@@ -153,21 +153,12 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 [[Imagens/pacotes.png]]
 
 ## 5.3 Diagrama de Redux
-[[Imagens/Diagrama_Redux.png]]
+[[Imagens/Diagrama_Redux.jpg]]
 	
-# 6. Visão de Implementação
-
-## 6.1. Visão Geral
-
-## 6.2. Camadas
-
-# 7. Visão de Dados 
-
-# 8. Tamanho e Desempenho 
-
+# 6. Tamanho e Desempenho 
 <p align = "justify">A aplicação possui tendência a ser razoavelmente grande, por conta da quantidade de funções presentes no aplicativo, bem como da cartilha e da legislação que estarão anexadas no mesmo. O desempenho do aplicativo tende a ser bastante satisfatório. Isso se deve a dois fatores principais. O primeiro é o fato de que o aplicativo será utilizado apenas pelos conselheiros do PNAE, o que não causa um congestionamento no app, devido a não existir uma quantidade muito elevada de usuários. O segundo fator é que o React Native tem desempenho similar às aplicações feitas de forma nativa para os sistemas Android e iOS.
 
-# 9. Qualidade
+# 7. Qualidade
 <p align = "justify">A arquitetura utilizada possibilita a definição de algumas metas de qualidade, como facilidade na adição de novas funcionalidades, na manutenção e reaproveitamento de código, na divisão de tarefas entre os integrantes da equipe devido a possibilidade de desenvolvimento, testes e manutenção em paralelo, por ser uma arquitetura bastante utilizada aumenta a confiabilidade no software e, em caso de problemas, o suporte é maior e de fácil acesso.
 
 	 	 	 	
