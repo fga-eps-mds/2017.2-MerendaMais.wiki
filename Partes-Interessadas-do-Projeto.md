@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 10/09/2017 | 1.0 | Estrutura do documento | Roger Lenke |
-| 10/09/2017 | 2.0 |  Partes Interessadas Identificadas, Gerenciamento das partes interessadas | Roger Lenke |
+| 10/09/2017 | 0.1 | Estrutura do documento | Roger Lenke |
+| 10/09/2017 | 0.2 |  Partes Interessadas Identificadas, Gerenciamento das partes interessadas | Roger Lenke |
 
 -----
 
