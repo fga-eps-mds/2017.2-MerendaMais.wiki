@@ -5,6 +5,7 @@
 | 21/09/2017 | 0.1 | Abertura do Documento | Allan, Hugo, Igor, Roger |
 | 21/09/2017 | 0.2 | Objetivo | Roger |
 | 21/09/2017 | 0.3 | Desempenho | Allan, Hugo, Igor, Roger |
+| 27/09/2017 | 0.3 | Atualização da Iteração 5 | Roger |
 
 -----
 ### Sumário
