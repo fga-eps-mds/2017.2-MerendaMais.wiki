@@ -9,7 +9,7 @@
 |18/09/2017 | 0.5 | Introdução(1) e Confiabilidade(4) | Kamilla Costa |
 |18/09/2017 | 0.6 | Suportabilidade(5) e Requisitos de Licenciamento(9) | Gabriela Moraes |
 |18/09/2017 | 0.7 | Interfaces (8)| Miguel Alves |
-|27/09/2017 | 0.5 | Confiabilidade(4)(Atualização) | Kamilla Costa |
+|27/09/2017 | 0.8 | Confiabilidade(4) - Atualização | Kamilla Costa |
 
 # 1. Introdução
 ### 1.1 Finalidade
