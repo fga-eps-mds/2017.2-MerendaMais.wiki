@@ -57,6 +57,7 @@
 | Banco de Dados | Mostrar conceitos iniciais de modelagem de banco de dados | 17/08/2017 | 2 horas |
 | Técnicas de programação | Mostrar as principais técnicas de programação para que toda a equipe construa um código homogêneo, que todos consigam entender e trabalhar. | 18/08/2017 | 2 horas |
 | Documentação | Introduzir os documentos que deverão ser feitos pela equipe de MDS, mostrando a importância deles e como devem ser feitos. | 18/08/2017 | 1 hora |
+| Arquitetura | Introduzir sobre a arquitetura que será utilizada para facilitar a criação do documento de arquitetura | 04/09/2017 | 1,5 hora |
 
 
 ### 7. Referências Bibliográficas
