@@ -118,7 +118,7 @@ O CAE possui algumas responsabilidades, entre elas :
 | Para          | Conselheiros do PNAE                                                                                                                     |
 |---------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | que           | precisam de auxílio no trabalho de fiscalização da eficiência e regularidade na utilização dos recursos destinados à alimentação escolar |
-| o             | [NOME] é um aplicativo mobile                                                                                                            |
+| o             | Merenda Mais é um aplicativo mobile                                                                                                            |
 | que           | auxilia na organização, informação e atuação do conselheiro                                                                              |
 | diferente de  | visitas onde as verificações, relatórios e conclusões são feitas a mão em papel                                                          |
 | nosso produto | oferece uma forma dinâmica e padronizada para o trabalho do conselheiro, facilitando a fiscalização e armazenando os dados encontrados   |
