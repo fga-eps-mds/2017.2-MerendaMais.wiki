@@ -24,3 +24,15 @@ Os dados relacionados ao controle de custos e horas se encontra nesta [planilha]
 * Gráficos - apresenta os gráficos da EVM, Variação de Custo x Prazo além do Índice de Desempenho de Custo x Índice de Desempenho de Prazo.
 
 * Custo Final da _Release 1_ - Apresenta o custo total da _Release 1_.
+
+## EVM
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Evm.png"></p>
+
+## Variações de Custo e Prazo
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/SVxCV.png"></p>
+
+## Índice de Desempenho de Custo e Prazo
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/SPIxCPI.png"></p>
+
