@@ -103,7 +103,7 @@ Para nomeação de <i>branch</i> deve ser seguida a seguinte nomenclatura:
 
 ### 4.4. Política de aprovação do código
 
-<p align = "justify">O código será aprovado se for funcional e siga todas as especificações da folha de estilo. Todas as funcionalidades desenvolvidas nas <i>branches</i> que estejam finalizadas devem ser integradas à <i>branch devel</i>. Quando a funcionalidade integrada à <i>devel</i> estiver estável e testada, deverá ser realizado um <i>pull request</i> para  <i>branch master</i>. O <i>label</i> do <i>pull request</i> deve ser igual ao nome do caso de uso desenvolvido (na metodologia tradicional) ou igual à história de usuário desenvolvida (na metodologia ágil).
+<p align = "justify">O código será aprovado se for funcional e se seguir todas as especificações da folha de estilo. Todas as funcionalidades desenvolvidas nas <i>branches</i> que estejam finalizadas devem ser integradas à <i>branch devel</i>. Quando a funcionalidade integrada à <i>devel</i> estiver estável e testada, deverá ser realizado um <i>pull request</i> para  <i>branch master</i>. O <i>label</i> do <i>pull request</i> deve ser igual ao nome do caso de uso desenvolvido (na metodologia tradicional) ou igual à história de usuário desenvolvida (na metodologia ágil).
 
 <p align = "justify">A equipe de gerência ficará responsável por revisar cada um dos <i>pull requests</i> e integrar na <i>branch master</i> (na metodologia tradicional), enquanto na metodologia ágil essa tarefa será de responsabilidade do <i>Scrum master da Sprint</i>. Caso as especificações definidas não tenham sido atendidas o <i>pull request</i> deverá ser recusado.
 
