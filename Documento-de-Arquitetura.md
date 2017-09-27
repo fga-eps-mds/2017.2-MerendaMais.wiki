@@ -151,6 +151,9 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 
 ## 5.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 [[Imagens/pacotes.png]]
+
+## 5.3 Diagrama de Redux
+[[Imagens/Diagrama_Redux.png]]
 	
 # 6. Visão de Implementação
 
