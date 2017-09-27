@@ -2,11 +2,11 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 27/08/2017 | 1.0 | Estrutura inicial do documento e Introdução. | Igor Gabriel |
-| 27/08/2017 | 2.0 | Detalhamento das atividades e Ferramenta. | Igor Gabriel, Hugo Alves |
-| 27/08/2017 | 3.0 | Nível de precisão. | Igor Gabriel |
-| 27/08/2017 | 4.0 | Seção 2.3 | Roger Lenke |
-| 01/09/2017 | 5.0 | Reescrita do tópico Modelo para desenvolvimento do Cronograma do Projeto. | Roger Lenke |
+| 27/08/2017 | 0.1 | Estrutura inicial do documento e Introdução. | Igor Gabriel |
+| 27/08/2017 | 0.2 | Detalhamento das atividades e Ferramenta. | Igor Gabriel, Hugo Alves |
+| 27/08/2017 | 0.3 | Nível de precisão. | Igor Gabriel |
+| 27/08/2017 | 0.4 | Seção 2.3 | Roger Lenke |
+| 01/09/2017 | 0.5 | Reescrita do tópico Modelo para desenvolvimento do Cronograma do Projeto. | Roger Lenke |
 
 -----
 
