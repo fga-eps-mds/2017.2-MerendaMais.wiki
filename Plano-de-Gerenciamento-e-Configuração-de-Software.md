@@ -72,7 +72,7 @@
 
 ### 3.2. Git / GitHub - Versionamento
 
-<p align = "justify">O git é uma ferramenta de controle de versão distribuído, possuindo forte suporte para desenvolvimento não-linear. O <i>Github</i> é uma ferramenta de controle de versão que hospeda na <i>web</i> os repositórios <i>Git</i>, e também pode ser utilizada como ferramenta de gerenciamento de projetos.
+<p align = "justify">O git é uma ferramenta de controle de versão distribuído, possuindo forte suporte para desenvolvimento não-linear. O <i>Github</i> é uma ferramenta que hospeda as versões do <i>software</i>, utilizando o git, na <i>web</i> os repositórios <i>Git</i>, e também pode ser utilizada como ferramenta de gerenciamento de projetos.
 
 ## 4. Políticas
 ### 4.1. Repositório do projeto
