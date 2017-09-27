@@ -170,7 +170,7 @@ Onde se armazena todos os estados da aplicação em uma única árvore de objeto
 Na Store ficam armazenadas as informações que são disponíveis por todo o aplicativo, e é através do MapStateToProps que envia o que está na Store para o Component. O Component , por sua vez, envia para as Actions as informações através de props. A Action pode ser disparar tanto outra Action, como types e payloads para os Reducers. Esses types são os tipos das Actions e os payloads o que está sendo enviado para ser modificado. No Reducer ocorre o reconhecimento do tipo da Action e aciona o seu reducer correspondente, o qual modifica o payload passado. Este, por sua vez, atualiza a Store, a qual notifica o Container, que atualiza o Component. Permitindo um ciclo, que se repete  por toda a aplicação.
 
 ## 5.5 Diagrama de Redux
-[[Imagens/Diagrama_Redux.jpg]]
+[[Imagens/Diagrama_Redux.png]]
 	
 # 6. Tamanho e Desempenho 
 <p align = "justify">A aplicação possui tendência a ser razoavelmente grande, por conta da quantidade de funções presentes no aplicativo, bem como da cartilha e da legislação que estarão anexadas no mesmo. O desempenho do aplicativo tende a ser bastante satisfatório. Isso se deve a dois fatores principais. O primeiro é o fato de que o aplicativo será utilizado apenas pelos conselheiros do PNAE, o que não causa um congestionamento no app, devido a não existir uma quantidade muito elevada de usuários. O segundo fator é que o React Native tem desempenho similar às aplicações feitas de forma nativa para os sistemas Android e iOS.
