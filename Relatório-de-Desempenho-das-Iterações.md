@@ -87,7 +87,7 @@
 
 <p align = “justify”>Fazendo a relação dos índices com a tabela, observa-se que o projeto está classificado como <i>Bom</i>, já que ficamos pouco acima do custo, - contudo de forma justificável -, e dentro do prazo, entregando todo o planejado.</p>
 
-[IMAGEM DA TABELA INDICANDO A CÉLULA DA ITERAÇÃO ATUAL]
+[[Imagens/iteracao0.png]]
 
 ##### 2.1.4 Problemas e Aprendizados
 * O desenvolvimento do projeto permaneceu travado durante muito tempo, devido ao fato de não possuirmos um clinte definido.
@@ -123,7 +123,7 @@
 
 <p align = “justify”>Fazendo a relação dos índices com a tabela, observa-se que o projeto está classificado como <i>Bom</i>, já que ficamos abaixo do custo, - contudo de forma justificável -, e dentro do prazo, entregando todo o planejado.</p>
 
-[IMAGEM DA TABELA INDICANDO A CÉLULA DA ITERAÇÃO ATUAL]
+[[Imagens/iteracao1.png]]
 
 ##### 2.2.4 Problemas e Aprendizados
 * Nesta iteração, a equipe descobriu que precisaria trabalhar com outras duas equipes para realizar o projeto. Isso ocasionou em um grande <i>overhead</i> de trabalho, já que as equipes precisavam se organizar de maneira a decidir como o projeto seria feito, além de criar problemas relacionados ao escopo de cada um dos grupos, de que forma seriamos avaliados pela disciplina, bem como o tamanho e o tipo de aplicação que cada um iria realizar.
@@ -163,7 +163,7 @@ A iteração 2 teve seu início em 30/08/2017 e estendeu-se até 03/09/2017.  O 
 
 <p align = "justify"> A partir deste ponto, os gestores do projeto passaram a alocar muitos recursos do projeto para atividades que envolviam a arquitetura, como estudo da linguagem e dojos, de maneira a tentar diminuir o risco da arquitetura. </p>
 
-[IMAGEM DA TABELA INDICANDO A CÉLULA DA ITERAÇÃO ATUAL]
+[[Imagens/iteracao2.png]]
 
 ##### 2.3.4 Problemas e Aprendizados
 
@@ -207,7 +207,7 @@ A iteração 2 teve seu início em 30/08/2017 e estendeu-se até 03/09/2017.  O 
 
 <p align = "justify">Além do documento de arquitetura, a especificação de Casos de Teste ficou imcompleta devido a ausência de um membro da equipe de desenvolvimento responsável pela confecção de uma parte deste artefato.</p>
 
-[IMAGEM DA TABELA INDICANDO A CÉLULA DA ITERAÇÃO ATUAL]
+[[Imagens/iteracao3.png]]
 
 ##### 2.4.4 Problemas e Aprendizados
 * Houve uma nova descoberta acerca da arquitetura, o que fez com que a finalização e a concretização do Documento de Arquitetura não pudesse ser realizada.
@@ -245,6 +245,8 @@ A iteração 2 teve seu início em 30/08/2017 e estendeu-se até 03/09/2017.  O 
 <p align = "justify"> Outro fator para o mal rendimento nos custos foi a exorbitante quantidade de horas que a equipe de desenvolvimento utilizou para realizar estudos relacionados a linguagem de programação, adicionando trinta e sete horas à realização da atividade de estudo. Apesar desse feito ter um impacto negativo nos custos do projeto, ele foi muito importante para a diminuição dos riscos arquiteturais do projeto.</p>
 
 <p align = “justify”>Fazendo a relação dos índices com a tabela, é possível perceber que o projeto está classificado como <b>Ruim</b>. Isto acontece principalmente por conta dos atrasos causados pelas mudanças arquiteturais no projeto, que travaram o desenvolvimento e as decisões a todo momento.</p>
+
+[[Imagens/iteracao4.png]]
 
 <p align = "justify">Com a nova mudança arquitetural, a equipe de gerência planejou diversas reuniões com especialistas na iteração seguinte, para replanejar e reconstruir a arquitetura do projeto utilizando o <i>Redux</i>.</p>
 
