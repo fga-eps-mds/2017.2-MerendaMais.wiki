@@ -2,9 +2,9 @@
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
-| 02/09/2017 | 1.0 | Introdução. | Allan Nobre |
-| 02/09/2017 | 2.0 | SWOT | Toda Equipe |
-| 02/09/2017 | 3.0 | Categorização dos Riscos - EAR | Toda Equipe |
+| 02/09/2017 | 0.1 | Introdução. | Allan Nobre |
+| 02/09/2017 | 0.2 | SWOT | Toda Equipe |
+| 02/09/2017 | 0.3 | Categorização dos Riscos - EAR | Toda Equipe |
 
 -----
 
