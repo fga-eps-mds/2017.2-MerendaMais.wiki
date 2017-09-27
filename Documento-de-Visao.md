@@ -11,6 +11,7 @@
 |24/08/2017 | 0.7| Faixas de Qualidade (seção 7) | Gabriela Chaves |
 |24/08/2017 | 0.8| Descrição da parte interessada ao usuário (seção 3) e Precedência e prioridade (seção 8) | Kamilla Costa Souza |
 |18/09/2017 | 0.9| Precedência e Prioridade (seção 8)(Atualização) | Kamilla Costa |
+|27/09/2017 | 1.0| Atualização do nome da aplicação no tópico Posicionamento (seção 2) | Kamilla Costa |
 
 
 ## Sumário
