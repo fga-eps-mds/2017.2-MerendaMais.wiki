@@ -260,26 +260,38 @@ A iteração 2 teve seu início em 30/08/2017 e estendeu-se até 03/09/2017.  O 
 
 ##### 2.6.1 Descrição
 
-[...]
+<p align = "justify"> A iteração 5 foi a última iteração do projeto antes da Release 1, indo do dia 18/09 até 27/09. Nessa iteração, a equipe ficou responsável por finalizar os casos de uso, que não foram concluídos na iteração passada. Além disso, a equipe possuiu o desafio de adaptar o que já havia sido desenvolvido à arquitetura <i>Redux</i>. As dívidas arquiteturais envolvendo o <a href="">Diagrama de Arquitetura</a> também foram alvo da iteração.</p>
 
 ##### 2.6.2 Indicadores e custos
 
 | Horas Planejadas | Horas Trabalhadas |
 | :---: | :---: |
-|  horas |  horas |
+|  121 horas e 30 minutos |  242 horas e 30 minutos |
 
 | Custo Planejado (PV) | Custo Real (AC) | Valor Agregado (EV) |
 | :---: | :---: |:---:|
-| R$  | R$  | R$  |
+| R$ 4.398,30  | R$ 8.778,50  | R$ 5.176,60  |
 
 | Variação de Custos (CV) | Variação de Prazos (SV) | Índices de Desempenho de Custos (CPI) | Índices de Desempenho de Prazos (SPI) |
 | :---: | :---: | :---: | :---: |
-| R$  | R$  |  |  |
+| R$ - 3601,90  | R$ 778,30  | 0,59 | 1,18 |
 
 ##### 2.6.3 Análise dos Indicadores
-[...]
+
+Essa iteração foi onde a equipe utilizou a maior parte das horas da semana para finalizar as dívidas de iterações passadas, como o <a href="">Documento de Arquitetura</a> e os casos de uso do sistema.
+
+Para uma melhor representação da arquitetura do sistema e por sugestão dos monitores da disciplinas, a equipe decidiu não desenvolver o caso de uso <a href=""> UC17 - Atualizar informações de Contato </a> por completo. No lugar deste caso de uso, a equipe adicionou o caso de uso <a href=""> UC19 - Visualizar informações de contato </a>, que permitiria fazer o uso de requisições entre o front-end e o back-end.
+
+O <b> Índice de Desempenho de Custos </b> ficou num péssimo valor, muito abaixo de 1. Isso acontece porque a equipe trabalhou quase o dobro de horas planejadas, de maneira a conseguir entregar todo o valor planejado e finalizar todas as dívidas técnicas do projeto. O retrabalho em torno da aplicação do <i> Redux </i> também aumentou muito o IDC.
+
+O <b> Índice de Desempenho de Prazo </b> ficou em um valor acima de 1, o que indica que a equipe conseguiu entregar todas as atividades com sucesso. É fácil perceber que isso tem relação direta com a grande quantidade de tempo gasta para entregar as dívidas de iterações passadas, o que acabou aumentando o <b> Valor Agregado </b> da iteração.
+
+<p align = "justify">Se utlizarmos a tabela descrita no <a href="">Plano de Gerenciamento de Custo</a>, podemos observar que o projeto finalizou esta iteração na avaliação <b> Bom </b>. É importante lembrar que isso se deve ao fato de que, para o contexto da disciplina, a finalização das atividades planejadas é mais importante do que os custos do projeto.</p>
 
 ##### 2.6.4 Problemas e Aprendizados
-[...]
+
+* Muitas horas foram utilizadas para a realização do novo caso de uso e também para a aplicação do Redux, assim como a finalização destes.
+* O custo do projeto ficou muito alto devido as horas trabalhadas.
+
 
 [Início](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Relat%C3%B3rio-de-Desempenho-das-Itera%C3%A7%C3%B5es#)
