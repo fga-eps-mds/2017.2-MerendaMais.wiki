@@ -2,18 +2,18 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 28/08/2017 | 1.0 | Estrutura inicial do documento | Hugo Alves |
-| 29/08/2017 | 2.0 | Introdução | Allan Nobre |
-| 29/08/2017 | 3.0 | Plano de gerenciamento de mudanças | Allan Nobre |
-| 29/08/2017 | 4.0 | Linha de base de custos | Allan Nobre |
-| 29/08/2017 | 5.0 | Planos | Allan Nobre |
-| 29/08/2017 | 6.0 | Manutenção da integridade das linhas de base | Igor Gabriel |
-| 29/08/2017 | 7.0 | Ciclo de vida do projeto | Roger Lenke |
-| 29/08/2017 | 8.0 | Linha de base do escopo | Hugo Alves |
-| 29/08/2017 | 9.0 | Linha de base do cronograma | Hugo Alves |
-| 29/08/2017 | 10.0 | Plano de Gerenciamento de Configurações | Hugo Alves |
-| 31/08/2017 | 11.0 | Refatoração do Documento | Allan Nobre |
-| 08/09/2017 | 12.0 | Refatorando Plano de Gerenciamento de Mudanças | Allan Nobre |
+| 28/08/2017 | 0.1.0 | Estrutura inicial do documento | Hugo Alves |
+| 29/08/2017 | 0.2 | Introdução | Allan Nobre |
+| 29/08/2017 | 0.3 | Plano de gerenciamento de mudanças | Allan Nobre |
+| 29/08/2017 | 0.4 | Linha de base de custos | Allan Nobre |
+| 29/08/2017 | 0.5 | Planos | Allan Nobre |
+| 29/08/2017 | 0.6 | Manutenção da integridade das linhas de base | Igor Gabriel |
+| 29/08/2017 | 0.7 | Ciclo de vida do projeto | Roger Lenke |
+| 29/08/2017 | 0.8 | Linha de base do escopo | Hugo Alves |
+| 29/08/2017 | 0.9 | Linha de base do cronograma | Hugo Alves |
+| 29/08/2017 | 1.0 | Plano de Gerenciamento de Configurações | Hugo Alves |
+| 31/08/2017 | 1.1 | Refatoração do Documento | Allan Nobre |
+| 08/09/2017 | 1.2 | Refatorando Plano de Gerenciamento de Mudanças | Allan Nobre |
 
 -----
 
