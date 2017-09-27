@@ -2,11 +2,11 @@
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
-| 12/08/2017 | 1.0 | Introdução. | Igor Gabriel |
-| 12/08/2017 | 2.0 | Políticas. | Igor Gabriel |
-| 10/09/2017 | 3.0 | Item de Configuração. | Allan Nobre |
-| 10/09/2017 | 4.0 | Uso das Issues. | Roger Lenke |
-| 10/09/2017 | 5.0 | Deployment. | Allan Nobre, Roger Lenke |
+| 12/08/2017 | 0.1 | Introdução. | Igor Gabriel |
+| 12/08/2017 | 0.2 | Políticas. | Igor Gabriel |
+| 10/09/2017 | 0.3 | Item de Configuração. | Allan Nobre |
+| 10/09/2017 | 0.4 | Uso das Issues. | Roger Lenke |
+| 10/09/2017 | 0.5 | Deployment. | Allan Nobre, Roger Lenke |
 
 -----
 
