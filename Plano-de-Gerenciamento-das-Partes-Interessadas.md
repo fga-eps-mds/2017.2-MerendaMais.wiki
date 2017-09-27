@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 10/09/2017 | 1.0 | Justificativa do Projeto | Roger Lenke |
-| 10/09/2017 | 2.0 | Processo de Gerenciamento das Partes Interessadas e Referências | Roger Lenke |
+| 10/09/2017 | 0.1 | Justificativa do Projeto | Roger Lenke |
+| 10/09/2017 | 0.2 | Processo de Gerenciamento das Partes Interessadas e Referências | Roger Lenke |
 
 -----
 
