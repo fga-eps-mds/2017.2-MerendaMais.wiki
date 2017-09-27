@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 08/09/2017 | 1.0 | Criação do documento | Hugo Alves |
+| 08/09/2017 | 0.1 | Criação do documento | Hugo Alves |
 
 -----
 
