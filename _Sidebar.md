@@ -12,6 +12,7 @@
    * [:calendar: Cronograma Atual](https://drive.google.com/open?id=0B17H-b_myW1SRDI4VmhjRlVVUVU)
  * [:page_facing_up: Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Custos/)
    * [:moneybag: Relatório de Custos](#)
+   * [:moneybag: Planilha de Custos (https://docs.google.com/spreadsheets/d/1z8bph84L01h8DD629PRncrfRRMt6H3JSH7yoMj3tRPE/edit#gid=0)
    * [:scroll: Relatório de Desempenho das Iterações](#)
  * [:page_facing_up: Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Escopo)
  * [:page_facing_up: Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-do-Projeto)
