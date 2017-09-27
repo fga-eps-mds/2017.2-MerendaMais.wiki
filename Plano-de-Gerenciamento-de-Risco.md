@@ -3,8 +3,8 @@
 ## Histórico de Revisões
 | Data | Versão | Descrição | Autores |
 |:----:|:------:|:---------:|:-------:|
-| 03/09/2017 | 1.0 | Planejamento dos Riscos  | Toda a Equipe |
-| 03/09/2017 | 2.0 | Atualização das tabelas de Quantificação do Impacto e Probabilidade | Toda a Equipe |
+| 03/09/2017 | 0.1 | Planejamento dos Riscos  | Toda a Equipe |
+| 03/09/2017 | 0.2 | Atualização das tabelas de Quantificação do Impacto e Probabilidade | Toda a Equipe |
 
 
 ----------
