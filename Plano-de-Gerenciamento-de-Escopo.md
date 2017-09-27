@@ -1,11 +1,11 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 27/08/2017 | 1.0 | Estrutura inicial do documento | Allan Nobre |
-| 27/08/2017 | 2.0 | Introdução | Roger Lenke |
-| 27/08/2017 | 3.0 | Processo de aceitação das entregas | Igor Gabriel |
-| 27/08/2017 | 4.0 | Processos para criação, aprovação e manutenção da EAP | Roger Lenke |
-| 27/08/2017 | 5.0 | Processo para definição da Declaração de Escopo do Projeto | Allan Nobre |
-| 27/08/2017 | 6.0 | Plano de gerenciamento de mudanças de escopo | Allan Nobre |
+| 27/08/2017 | 0.1 | Estrutura inicial do documento | Allan Nobre |
+| 27/08/2017 | 0.2 | Introdução | Roger Lenke |
+| 27/08/2017 | 0.3 | Processo de aceitação das entregas | Igor Gabriel |
+| 27/08/2017 | 0.4 | Processos para criação, aprovação e manutenção da EAP | Roger Lenke |
+| 27/08/2017 | 0.5 | Processo para definição da Declaração de Escopo do Projeto | Allan Nobre |
+| 27/08/2017 | 0.6 | Plano de gerenciamento de mudanças de escopo | Allan Nobre |
 
 -----
 
