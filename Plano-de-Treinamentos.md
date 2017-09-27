@@ -29,18 +29,18 @@
 
 ### 2. O que será feito
 
-<p align = "justify">Os treinamentos (ou dojos), são feitos para nivelar o conhecimento técnico da equipe, principalmente nessa fase inicial do projeto. Com isso, os primeiros treinamentos são necessários  para que a equipe de desenvolvimento tenha noção da metodologia adotada na primeira parte da disciplina e outros conhecimentos básicos que serão bastante utilizado no desenvolvimento, como dojo de GIT e dos documentos requeridos.  
-<p align = "justify">Também são ministrados treinamentos sobre as tecnologias utilizadas para o desenvolvimento do software e de configuração de ambiente, para que assim todos do time tenham o mesmo ambiente de desenvolvimento, evitando futuros problemas de incompatibilidade.
+<p align = "justify">Os treinamentos (ou dojos), serão feitos para nivelar o conhecimento técnico da equipe, principalmente nessa fase inicial do projeto. Com isso, os primeiros treinamentos são necessários  para que a equipe de desenvolvimento tenha noção da metodologia adotada na primeira parte da disciplina e outros conhecimentos básicos que serão bastante utilizado no desenvolvimento, como dojo de GIT e dos documentos requeridos.  
+<p align = "justify">Também serão ministrados treinamentos sobre as tecnologias utilizadas para o desenvolvimento do software e de configuração de ambiente, para que assim todos do time tenham o mesmo ambiente de desenvolvimento, evitando futuros problemas de incompatibilidade.
 
 
 ### 3. Quem irá fazer
 
-<p align = "justify">Os dojos são realizados por pessoas capacitadas, que são muita das vezes alunos da equipe de GPP, porém isso não impede que especialistas no assunto, convidados pela professora ou pelo próprio time, também realizem essas atividades. Além dos treinamentos, os integrantes dos grupos também podem e devem estudar por conta própria, pelos meios que mais os forem agradáveis.
+<p align = "justify">Os dojos serão realizados por pessoas capacitadas, que são muita das vezes alunos da equipe de GPP, porém isso não impede que especialistas no assunto, convidados pela professora ou pelo próprio time, também realizem essas atividades. Além dos treinamentos, os integrantes dos grupos também podem e devem estudar por conta própria, pelos meios que mais os forem agradáveis.
 
 
 ### 4. Quando será feito
 
-<p align = "justify">A maioria dos treinamentos são realizados presencialmente em horários em que a maioria dos integrantes não tenham aula, porém alguns deles são feitos não presencialmente via Hangouts. O planejamento dos dojos e suas durações podem ser encontrados no Cronograma ou na tabela nos tópicos abaixo.
+<p align = "justify">A maioria dos treinamentos serão realizados presencialmente em horários em que a maioria dos integrantes não tenham aula, porém alguns deles serão feitos não presencialmente via Hangouts. O planejamento dos dojos e suas durações podem ser encontrados no Cronograma ou na tabela nos tópicos abaixo.
 
 
 ### 5. Como será feito
