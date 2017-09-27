@@ -14,6 +14,7 @@
 |18/09/2017 | 0.9 | Representação da Arquitetura (seção 2)(Atualização) |Kamilla Costa|
 |24/09/2017 | 1.0 | Visão de casos de uso (seção 4)(Atualização) |Gabriela Moraes|
 |27/09/2017 | 1.1 | Atualização do nome da aplicação nas seções Escopo e Visão Geral |Kamilla Costa|
+|27/09/2017 | 1.2 | Atualização na (seção 2),(seção 4) e (seção 5) |Kamilla Costa|
 
 # 1. Introdução
 
@@ -87,11 +88,12 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 
 * Model: É por onde se tem acesso ao banco de dados e arquivos, ou seja é a parte onde se encontra a lógica de negócios.
 
-* View: Responsável pela interface do usuário.
+* Template: Responsável pela interface do usuário.
 
-* Controller: Responsável pelo fluxo da aplicação, recebendo requisições que foram solicitadas pelo usuário e assim enviar à Model e  as respostas e são direcionadas a View.
+* View: Responsável pelo fluxo da aplicação, recebendo requisições que foram solicitadas pelo usuário e enviando à Model e assim direcionando as respostas ao Template.
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Arq.jpg)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/diagrama_arq.jpg)
+
 
 
 # 3. Metas e Restrições de Arquitetura
@@ -106,7 +108,7 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 # 4. Visão de Casos de Uso
 
 ### 4.1 Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Diagrama_casos_de_uso.jpg)
+![Diagrama de Casos de Uso](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/diagram_use.jpg)
 ### 4.2 Atores
 
 * **Conselheiro** - Ele é o usuário do sistema e dispõe do recurso de pesquisar escola, acessar visita e relatórios feitos, agendar evento (visita ou reunião),  convidar conselheiros para visitas ou reuniões e agente sanitário somente para visitas, realizar login, cadastrar conselheiro, realizar denúncias, consultar informações (cartilha, legislação e informações sobre reuniões) e iniciar a fiscalização.
@@ -152,7 +154,22 @@ Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que 
 ## 5.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 [[Imagens/pacotes.png]]
 
-## 5.3 Diagrama de Redux
+## 5.3. Uso do Redux
+<p align = "justify">O Redux é um framework  JavaScript que funciona como um container de estados ou seja ele gerencia todos os estados da aplicação.
+O redux se baseia em três conceitos:
+
+1 - Single Source of Truth (SSOT): unica fonte de verdade.
+Onde se armazena todos os estados da aplicação em uma única árvore de objetos,ou seja a unica fonte de informação de estados.
+
+2 - State is Read-Only: A ideia é impedir a alteração direta dos estados da aplicação, de forma que só seja possível alterar um estado e emitindo uma action que contenha um objeto descrevendo o que ocorreu.
+
+3 - Changes are Made With Pure Funcions: Mudanças são feitas com funções puras.Para efetivar as mudanças com base nos objetos que descrevem as alterações das actions é necessário implementar reducers: funções puras que recebem os estados e uma ação e seu objetivo é descrever como a ação recebida levará o estado atual ao estado seguinte.
+
+## 5.4. Implementação do Redux
+<p align = "justify">O projeto foi desenvolvido com base no Redux, aplicado ao React Native. O Redux possibilita uma melhor organização do projeto, dividindo em Store, Containers, Components, Actions e Reducers, o qual forma um ciclo. 
+Na Store ficam armazenadas as informações que são disponíveis por todo o aplicativo, e é através do MapStateToProps que envia o que está na Store para o Component. O Component , por sua vez, envia para as Actions as informações através de props. A Action pode ser disparar tanto outra Action, como types e payloads para os Reducers. Esses types são os tipos das Actions e os payloads o que está sendo enviado para ser modificado. No Reducer ocorre o reconhecimento do tipo da Action e aciona o seu reducer correspondente, o qual modifica o payload passado. Este, por sua vez, atualiza a Store, a qual notifica o Container, que atualiza o Component. Permitindo um ciclo, que se repete  por toda a aplicação.
+
+## 5.5 Diagrama de Redux
 [[Imagens/Diagrama_Redux.jpg]]
 	
 # 6. Tamanho e Desempenho 
