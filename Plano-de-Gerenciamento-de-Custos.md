@@ -1,7 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 23/09/2017 | 1.0 | Criação da Estrutura do Documento | Roger Lenke |
-| 23/09/2017 | 2.0 | Conteúdo do documento | Roger Lenke |
+| 23/09/2017 | 0.1 | Criação da Estrutura do Documento | Roger Lenke |
+| 23/09/2017 | 0.2 | Conteúdo do documento | Roger Lenke |
 -----
 
 ### 1. Introdução
