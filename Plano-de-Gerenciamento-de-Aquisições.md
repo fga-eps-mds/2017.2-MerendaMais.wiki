@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 09/09/2017 | 1.0 | Estrutura inicial do documento | Allan Nobre |
-| 09/09/2017 | 2.0 | Documento Concluído | Allan Nobre |
+| 09/09/2017 | 0.1 | Estrutura inicial do documento | Allan Nobre |
+| 09/09/2017 | 0.2 | Documento Concluído | Allan Nobre |
 
 -----
 
