@@ -28,6 +28,8 @@
 
 [5. Interpretação](#5-interpretação)  
 
+[6. Gerenciamento dos Riscos Identificados](#6-gerenciamento-dos-riscos-identificados)  
+
 -----
 
 ## 1. Introdução
@@ -1999,5 +2001,8 @@
         </tr>
     </tbody>
 </table>
+
+## 6. Gerenciamento dos Riscos Identificados
+
 
 [Início](#1-introdução)
