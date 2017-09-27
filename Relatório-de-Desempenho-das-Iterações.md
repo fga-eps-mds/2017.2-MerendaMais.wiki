@@ -260,7 +260,7 @@ A iteração 2 teve seu início em 30/08/2017 e estendeu-se até 03/09/2017.  O 
 
 ##### 2.6.1 Descrição
 
-<p align = "justify"> A iteração 5 foi a última iteração do projeto antes da Release 1, indo do dia 18/09 até 27/09. Nessa iteração, a equipe ficou responsável por finalizar os casos de uso, que não foram concluídos na iteração passada. Além disso, a equipe possuiu o desafio de adaptar o que já havia sido desenvolvido à arquitetura <i>Redux</i>. As dívidas arquiteturais envolvendo o <a href="">Diagrama de Arquitetura</a> também foram alvo da iteração.</p>
+<p align = "justify"> A iteração 5 foi a última iteração do projeto antes da Release 1, indo do dia 18/09 até 27/09. Nessa iteração, a equipe ficou responsável por finalizar os casos de uso, que não foram concluídos na iteração passada. Além disso, a equipe possuiu o desafio de adaptar o que já havia sido desenvolvido à arquitetura <i>Redux</i>. As dívidas arquiteturais envolvendo o <a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Documento-de-Arquitetura">Diagrama de Arquitetura</a> também foram alvo da iteração.</p>
 
 ##### 2.6.2 Indicadores e custos
 
@@ -278,15 +278,15 @@ A iteração 2 teve seu início em 30/08/2017 e estendeu-se até 03/09/2017.  O 
 
 ##### 2.6.3 Análise dos Indicadores
 
-Essa iteração foi onde a equipe utilizou a maior parte das horas da semana para finalizar as dívidas de iterações passadas, como o <a href="">Documento de Arquitetura</a> e os casos de uso do sistema.
+Essa iteração foi onde a equipe utilizou a maior parte das horas da semana para finalizar as dívidas de iterações passadas, como o <a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a> e os casos de uso do sistema.
 
-Para uma melhor representação da arquitetura do sistema e por sugestão dos monitores da disciplinas, a equipe decidiu não desenvolver o caso de uso <a href=""> UC17 - Atualizar informações de Contato </a> por completo. No lugar deste caso de uso, a equipe adicionou o caso de uso <a href=""> UC19 - Visualizar informações de contato </a>, que permitiria fazer o uso de requisições entre o front-end e o back-end.
+Para uma melhor representação da arquitetura do sistema e por sugestão dos monitores da disciplinas, a equipe decidiu não desenvolver o caso de uso <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc17---atualizar-informa%C3%A7%C3%B5es-de-contato"> UC17 - Atualizar informações de Contato </a> por completo. No lugar deste caso de uso, a equipe adicionou o caso de uso <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc19---visualizar-informa%C3%A7%C3%B5es-do-perfil"> UC19 - Visualizar informações de contato </a>, que permitiria fazer o uso de requisições entre o front-end e o back-end.
 
 O <b> Índice de Desempenho de Custos </b> ficou num péssimo valor, muito abaixo de 1. Isso acontece porque a equipe trabalhou quase o dobro de horas planejadas, de maneira a conseguir entregar todo o valor planejado e finalizar todas as dívidas técnicas do projeto. O retrabalho em torno da aplicação do <i> Redux </i> também aumentou muito o IDC.
 
 O <b> Índice de Desempenho de Prazo </b> ficou em um valor acima de 1, o que indica que a equipe conseguiu entregar todas as atividades com sucesso. É fácil perceber que isso tem relação direta com a grande quantidade de tempo gasta para entregar as dívidas de iterações passadas, o que acabou aumentando o <b> Valor Agregado </b> da iteração.
 
-<p align = "justify">Se utlizarmos a tabela descrita no <a href="">Plano de Gerenciamento de Custo</a>, podemos observar que o projeto finalizou esta iteração na avaliação <b> Bom </b>. É importante lembrar que isso se deve ao fato de que, para o contexto da disciplina, a finalização das atividades planejadas é mais importante do que os custos do projeto.</p>
+<p align = "justify">Se utlizarmos a tabela descrita no <a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Custos/">Plano de Gerenciamento de Custo</a>, podemos observar que o projeto finalizou esta iteração na avaliação <b> Bom </b>. É importante lembrar que isso se deve ao fato de que, para o contexto da disciplina, a finalização das atividades planejadas é mais importante do que os custos do projeto.</p>
 
 ##### 2.6.4 Problemas e Aprendizados
 
