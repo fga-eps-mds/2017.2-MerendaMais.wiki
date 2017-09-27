@@ -9,6 +9,7 @@
 |18/09/2017 | 0.5 | Introdução(1) e Confiabilidade(4) | Kamilla Costa |
 |18/09/2017 | 0.6 | Suportabilidade(5) e Requisitos de Licenciamento(9) | Gabriela Moraes |
 |18/09/2017 | 0.7 | Interfaces (8)| Miguel Alves |
+|27/09/2017 | 0.5 | Confiabilidade(4)(Atualização) | Kamilla Costa |
 
 # 1. Introdução
 ### 1.1 Finalidade
@@ -144,7 +145,7 @@ O documento está organizado da seguinte maneira:
 
 # 4. Confiabilidade
 ### 4.1 Garantia de Disponibilidade
-<p align = "justify">Algumas funcionalidades da aplicação estarão disponíveis para que o usuário possa fazer uso sem necessidade de conexão com a internet como por exemplo iniciar fiscalização,agendar visita,listar agendamentos,consultar cartilha ou legislação,convidar conselheiro entre outra funções básicas da rotina de serviço, porém outras funções onde há necessidade de conexão com API e a nuvem cívica, será necessário em que o usuário tenha conexão com a internet. 
+<p align = "justify">Algumas funcionalidades da aplicação estarão disponíveis para que o usuário possa fazer uso sem necessidade de conexão com a internet como por exemplo iniciar fiscalização,agendar visita,listar agendamentos,consultar cartilha ou legislação,convidar conselheiro entre outras funções básicas da rotina de serviço, porém em outras funções onde há necessidade de conexão com API e a nuvem cívica, será necessário que o usuário tenha conexão com a internet. 
 
 ### 4.2 Garantia de Armazenamento de Dados 
 <p align = "justify">A aplicação deve manter todos os dados informados pelos conselheiros para que não se perca nenhuma informação que foi obtida em uma das visitas e seja necessário realizar outra visita novamente.
