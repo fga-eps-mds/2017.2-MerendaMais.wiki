@@ -287,7 +287,11 @@ O <b> Índice de Desempenho de Custos </b> ficou num péssimo valor, muito abaix
 
 O <b> Índice de Desempenho de Prazo </b> ficou em um valor acima de 1, o que indica que a equipe conseguiu entregar todas as atividades com sucesso. É fácil perceber que isso tem relação direta com a grande quantidade de tempo gasta para entregar as dívidas de iterações passadas, o que acabou aumentando o <b> Valor Agregado </b> da iteração.
 
-<p align = "justify">Se utlizarmos a tabela descrita no <a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Custos/">Plano de Gerenciamento de Custo</a>, podemos observar que o projeto finalizou esta iteração na avaliação <b> Bom </b>. É importante lembrar que isso se deve ao fato de que, para o contexto da disciplina, a finalização das atividades planejadas é mais importante do que os custos do projeto.</p>
+<p align = "justify">Se utlizarmos a tabela descrita no <a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Custos/">Plano de Gerenciamento de Custo</a>, podemos observar que o projeto finalizou esta iteração na avaliação <b> São necessários mais dados </b>. Porém, a equipe avalia o fim desta iteração como <b> Bom </b> já que, apesar do indicador, não seria possível estar adiantado no cronograma,
+ considerando que o período além da Release 1 não foi planejado.</p>
+
+[[Imagens/iteracao5.png]]
+
 
 ##### 2.6.4 Problemas e Aprendizados
 
