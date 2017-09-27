@@ -39,7 +39,7 @@
 | Equipe | Papel | Responsabilidades |
 |:----:|:----:|:----:|
 | GPP | Gerência do projeto | Planejar o gerenciamento do projeto, além de monitorar e controlar a execução das atividades propostas no planejamento. |
-| MDS | Desenvolvimento de software | Definir a visão do projeto, especificar os requisitos e a arquitetura do software e desenvolver e testar a solução proposta. |
+| MDS | Desenvolvimento de software | Definir a visão do projeto, especificar os requisitos e a arquitetura do software, além de desenvolver e testar a solução proposta. |
 | Coachs | Consultoria técnica | Auxiliar as equipes no desenvolvimento de suas respectivas atividades. |
 
 #### 3.1 Equipe de gerenciamento
