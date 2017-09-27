@@ -59,6 +59,7 @@
 | Documentação | Introduzir os documentos que deverão ser feitos pela equipe de MDS, mostrando a importância deles e como devem ser feitos. | 18/08/2017 | 1 hora |
 | Arquitetura | Introduzir sobre a arquitetura que será utilizada para facilitar a criação do documento de arquitetura | 04/09/2017 | 1,5 hora |
 
+<p align = "justify">Os treinamentos de linguagem não têm datas definidas ou expectativas de duração, pois deverão ser marcados sempre que a equipe de gerência observar que os membros estão com dificuldades e houver disponibilidade de horário dos monitores/especialistas da linguagem. Com isso, eles não entrarão nesse cronograma.</p>
 
 ### 7. Referências Bibliográficas
 
