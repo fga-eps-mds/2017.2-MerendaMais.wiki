@@ -280,4 +280,4 @@ A iteração 2 teve seu início em 30/08/2017 e estendeu-se até 03/09/2017.  O 
 ##### 2.6.4 Problemas e Aprendizados
 [...]
 
-[Início](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/_new#sum%C3%A1rio)
+[Início](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Relat%C3%B3rio-de-Desempenho-das-Itera%C3%A7%C3%B5es)
