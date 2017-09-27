@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | --- | --- | --- | --- |
-| 09/09/2017 | 1.0 | Introdução, Objetivo, Comunicação | Igor. |
+| 09/09/2017 | 0.1 | Introdução, Objetivo, Comunicação | Igor. |
 
 -----
 
