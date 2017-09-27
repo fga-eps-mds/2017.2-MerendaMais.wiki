@@ -13,7 +13,7 @@
 |06/09/2017 | 0.8 | Visão Lógica (seção 5) |Miguel Alves|
 |18/09/2017 | 0.9 | Representação da Arquitetura (seção 2)(Atualização) |Kamilla Costa|
 |24/09/2017 | 1.0 | Visão de casos de uso (seção 4)(Atualização) |Gabriela Moraes|
-
+|27/09/2017 | 1.1 | Atualização do nome da aplicação nas seções Escopo e Visão Geral |Kamilla Costa|
 
 # 1. Introdução
 
@@ -21,7 +21,7 @@
 <p align = "justify">Este documento tem como objetivo apresentar a arquitetura escolhida para o desenvolvimento do software. Logo são utilizadas diversas abordagens técnicas da arquitetura em diferentes aspectos do sistema, de forma que fiquem esclarecidas as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo.
 
 ## 1.2. Escopo
-<p align = "justify">O documento percorre toda a arquitetura do aplicativo [nome] , desenvolvido em uma multiplataforma para Android e IOS, esclarecendo suas características,objetivos e restrições arquiteturais.
+<p align = "justify">O documento percorre toda a arquitetura do aplicativo Merenda Mais , desenvolvido em uma multiplataforma para Android e IOS, esclarecendo suas características,objetivos e restrições arquiteturais.
 
 ## 1.3. Definições,Acrônimos e Abreviações
 <p align = "justify">Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
@@ -60,7 +60,7 @@ Este documento faz referência aos seguintes links e/ou documentos:
 [Cartilha para conselheiros do Programa Nacional de Alimentação Escolar (PNAE)](https://portal.tcu.gov.br/biblioteca-digital/cartilha-para-conselheiros-do-programa-nacional-de-alimentacao-escolar-pnae-6-edicao.htm)
 
 ## 1.5. Visão Geral
-<p align = "justify">Este documento descreve os detalhes das características arquiteturais do software [nome] a ser desenvolvido, especificando os problemas relacionados a arquitetura da solução em software.
+<p align = "justify">Este documento descreve os detalhes das características arquiteturais do software Merenda Mais a ser desenvolvido, especificando os problemas relacionados a arquitetura da solução em software.
 <p align = "justify">   Estrutura do documento:
 
 -Introdução.
