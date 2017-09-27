@@ -50,7 +50,7 @@
 * **Nível operacional**, que levanta as questões para alcançar os objetivos; 
 * **Nível de medida**, onde são definidas as métricas que irão resolver as questões geradas no nível anterior. 
 
-<p align = "justify"> O planejamento integral do GQM pode ser encontrado no repositório <a href=>Omnitrix</a>.
+<p align = "justify"> O planejamento integral do GQM pode ser encontrado no repositório <a href=https://github.com/FGA-MED/Ominitrix>Omnitrix</a>.
 
 # 3. Monitoramento e Controle
 
