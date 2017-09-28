@@ -26,7 +26,7 @@ Os dados relacionados ao controle de custos e horas se encontra nesta [planilha]
 * Custo Final da _Release 1_ - Apresenta o custo total da _Release 1_.
 
 ## EVM
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/Evm.png"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo3/Imagens/EVM1.png"></p>
 
 ## Variações de Custo e Prazo
 
