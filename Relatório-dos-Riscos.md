@@ -2004,5 +2004,80 @@
 
 ## 6. Gerenciamento dos Riscos Identificados
 
+<p align = "justify">Riscos que ocorreram no período da Release 1. </p>
+
+### 6.1. R01 - A equipe teve dificuldades com a utilização da Nuvem Cívica
+
+<p align = "justify">A equipe teve dificuldades com a utilização da Nuvem Cívica em vários aspectos que causaram um problema arquitetural para o projeto complexo de se solucionar. </p>
+
+<p align = "justify">A dificuldade em entender como a Nuvem funcionava mais profundamente fez com que a equipe perdesse uma enorme quantidade de recursos tentando resolver este empecilho, de modo que gerou um atraso arquitetural, já que estávamos em dúvida entre utilizar um Back-end próprio para o tratamento de dados ou utilizar somente o App Cívico como substituto. </p>
+
+<p align = "justify">A fim de sanar este problema, a equipe buscou fazer testes na Nuvem Cívica para entender melhor seu funcionamento, contudo, uma das especificações para fazer requisições nela era ter uma aplicação cadastrada no site disponibilizado por eles para obter um <i>token</i> e só então utilizar esse <i>token</i> para acessar os dados desejados. </p>
+
+<p align = "justify">Ao tentar realizar esse procedimento, nos deparamos com problemas no site disponibilizado para gerar o <i>token</i> e ficamos impossibilitados de testá-la da forma como pretendíamos. Dessa forma, para não travar o desenvolvimento do projeto mais ainda, tomamos a decisão de prosseguir com a criação da nossa própria API e ir desenvolvendo paralelamente a resolução desse impedimento. </p>
+
+<p align = "justify">Foi realizada uma reunião com os desenvolvedores da Nuvem Cívica para resolver essa barreira e tirar algumas dúvidas a respeito da utilização desta. Após esse encontro via Hangouts, muitas dúvidas foram sanadas e o problema da aquisição do <i>token</i> foi solucionado. </p>
+
+<p align = "justify">A decisão tomada foi continuar utilizando e desenvolvendo a API da equipe como um intermediário do Front-end com a Nuvem Cívica, de modo que reduz o número de requisições que o usuário final deve fazer, dimuindo o consumo de internet móvel necessária para usar o App. </p>
+
+### 6.2. R02 - A equipe teve dificuldade com a linguagem de programação utilizada
+
+<p align = "justify">Vale ressaltar neste ponto que a equipe de desenvolvimento possuía nenhuma experiência tanto com a linguagem do Front-end - React Native - quanto com a linguagem do Back-end - Python Django -, ao passo que a equipe de gerência possuía uma experiência anterior com a linguagem utilizada no Back-end. </p>
+
+<p align = "justify">Assim, houveram muitas dificuldades em aprender a linguagem do front-end por parte da equipe como um todo. Apesar das diversas horas de estudo e Dojos realizados com especialistas, o React Native envolvia arquiteturas e paradigmas nunca vistos pelo time, além de existirem poucas pessoas no ambiente acadêmico com disposição suficiente para ajudar efetivamente no desenvolvimento do trabalho. </p>
+
+<p align = "justify">Tendo em vista essa dificuldade com o React Native, a equipe de gerência decidiu deixar a equipe de desenvolvimento mais focada nela, ao passo que GPP tomou a responsabilidade de desenvolver, inicialmente, a API em python Django - levando em conta a pré experiência com a linguagem pretendida -. Contudo, foi necessária a utilização de um framework adptado pra criação de APIs em Django, chamado Django Rest, que acabou se mostrando um tanto quanto diferenciado do modelo parão do Django, gerando alguns atrasos devido ao acréscimo de dificuldade em aprender mais um conteúdo diferente para o projeto. </p>
+
+<p align = "justify">A utilização do Redux como framework para organizar requisições e <i>states</i> no React Native impactou muito o projeto para não ser abordado neste tópico. </p>
+
+<p align = "justify">A equipe de gerência havia considerado um risco muito alto aprender um framework a mais, além de todos os outros já necessários ao projeto, por isso tinha planejado aplicar o redux após a release 1. Contudo, de acordo com opiniões especializadas, era mais sábio aplicá-lo o mais cedo possível, a fim de evitar grandes refatorações no código, devido a diferença de implementação que o Redux traz consigo. </p>
+
+<p align = "justify">Foi feito o possível para mitigar esse risco, contudo ele ainda teve um forte impacto no projeto, refletindo na quantidade de recursos alocado para estudos e no atraso de entregas referentes a arquitetura do projeto e aos próprios Casos de Uso. </p>
+
+### 6.3. R05 - O aplicativo não se comunica com suas outras versões em outras plataformas
+
+<p align = "justify"> Por conta da dificuldade com a compreensão da arquitetura do projeto, assim como a peculiaridade na qual três equipes desenvolveriam em conjunto, esse risco não pode ser evitado.</p>
+    
+<p align = "justify"> Inicialmente, a equipe de gerência se dispôs a trabalhar em equipe e, por diversas vezes, tomou a frente da comunicação para tentar ao máximo agregar as partes críticas do projeto de maneira a entregar o melhor software possível para o cliente. No entanto, esse <i>overhead</i> de comunicação acabou por prejudicar o trabalho, já que era difícil realizar a comunicação sem depender da resposta das demais equipes. </p>
+    
+<p align = "justify"> Por conta deste fator, e levando em consideração a avaliação que é realizada na Release 1, a equipe de gerência decidiu, em conjunto, trabalhar de maneira independente, mantendo uma comunicação constante com os clientes do projeto e realizando-a de acordo com suas próprias necessidades. </p>
+
+<p align = "justify"> Como era de se esperar, isso atrapalhou o desenvolvimento do projeto. A falta de integração ocasionou na independência do aplicativo para com suas outras versões, de maneira que a comunicação, atualmente, não ocorre. </p>
+
+### 6.4. R07 - Houveram erros de planejamento
+
+<p align = "justify"> Por conta da falta de experiência da equipe de gerência, os erros de planejamento foram constantes em todas as iterações do projeto.</p>
+    
+<p align = "justify"> Os erros de planejamento incluem atividades superestimadas, atividades subestimadas, planejamentos feitos em ordem ilógica e prioridades aplicadas de forma errônea. Estes erros causaram alta variação no custo do projeto, fugindo do planejado e atividades com entregas atrasadas, prejudicando o andamento do desenvolvimento. Um dos erros mais gritantes de planejamento foi a realização do <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a>, que só foi concluido ao final da última iteração.</p>
+    
+<p align ="justify"> Para diminuir o impacto destes erros, a equipe procurou replanejar as atividades e as prioridades de acordo com o andamento do projeto ao final de cada iteração. Esse replanejamento culminou em várias mudanças, como o adiamento da conclusão do <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a>, a remoção dos casos de uso <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc17---atualizar-informa%C3%A7%C3%B5es-de-contato">UC17</a>, <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc18---gerenciar-registro">UC18</a>, <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#uc14---pesquisar-escola">UC14</a> e a realização de vários treinamentos.</p>
+
+### 6.5. R010 - Houveram atrasos nas entregas das atividades
+
+<p align = "justify"> Devido aos desafios arquiteturais da linguagem, assim como erros de planejamento, algumas atividades ficaram atrasadas.</p>
+
+<p align = "justify">Entre as atividades atrasadas estão o Documento de Arquitetura, Plano de Configuração de <i>Software</i>, especificação de casos de Teste, além do desenvolvimento dos Casos de Uso.</p>
+    
+<p align = "justify">Algumas das atividades atrasadas foram concluídas na iteração seguinte em que foram atrasadas, porém o documento de Arquitetura foi um caso a parte, pois se arrastou durante várias iterações tendo seu término somente na última iteração. </p>
+
+<p align = "justify">Para tentar mitigar a dificuldade encontrada, devido a arquitetura, a equipe conversou e consultou alguns especialistas, o que culminou em uma solução para a arquitetura do projeto, sendo possível a conclusão do Documento de Arquitetura. </p>
+
+### 6.6. R011 - Atividades não foram feitas
+
+<p align = "justify">Devido às dificuldades com a linguagem e arquitetura, além dos erros de planejamento, três casos de uso que foram planejados foram removidos após conversas dentro da equipe e com especialistas da tecnologia, pois seria inviável realizá-los até a primeira <i>Release</i>. Entretanto, um novo caso de uso foi alocado para ser desenvolvido, diminuindo um pouco o impacto no projeto.</p>
+    
+### 6.7. R012 - A equipe ficou ociosa
+
+<p align = "justify">Este risco ocorreu em uma iteração em específico do projeto, onde a equipe de gerência cometeu um erro de planejamento grotesco, alocando recursos de maneira exagerada para a elaboração do Diagrama de Casos de Uso. Isso culmuniou na ociosidade da equipe de desenvolvimento, e dificultou a realização do <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a>.</p>
+
+<p align ="justify"> Para evitar que esse risco tivesse ainda mais impacto no projeto, a equipe realizou o replanejamento das iterações subsequentes de maneira a realizar o desenvolvimento do artefato atrasado. </p>
+
+<p align ="justify">Nas iterações iniciais, a equipe apresentou certa ociosidade, contudo, isso se deveu ao fato de que não possuíamos cliente definido ainda, o que acarretou em poucas atividades possíveis de serem executadas. </p>
+
+### 6.8. R014 - Atividades importantes atrasaram além da conta
+
+<p align = "justify">Como foi explanado no tópico 6.5, várias atividades foram entregues tardiamente, porém uma delas foi um caso extremo que atrasou além da conta.</p> 
+
+<p align = "justify">Essa atividade foi a criação do <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a>, que foi planejado para a iteração 2, mas teve que ser repensado diversas vezes ao longo do projeto, só sendo entregue na quinta iteração. Essa demora aconteceu devido a falta de conhecimento sobre as possíveis arquiteturas utilizadas com o <i>React Native</i>, da qual inicialmente não seria utilizada uma API e nem o <i>framework Redux</i>, que seria adicionado na segunda parte da disciplina. Porém, após diversos estudos e conversas com especialistas, percebeu-se que seria mais plausível para a disciplina implementar o <i>Redux</i> até a R1, além do uso da API. Com isso, a tomada e execução dessas decisões levaram muito mais tempo do que o previsto, acarretando nesse atraso exagerado.</p>
 
 [Início](#1-introdução)
