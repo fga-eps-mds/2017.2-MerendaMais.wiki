@@ -15,6 +15,7 @@
 |24/09/2017 | 1.0 | Visão de casos de uso (seção 4)(Atualização) |Gabriela Moraes|
 |27/09/2017 | 1.1 | Atualização do nome da aplicação nas seções Escopo e Visão Geral |Kamilla Costa|
 |27/09/2017 | 1.2 | Atualização na (seção 2),(seção 4) e (seção 5) |Kamilla Costa|
+|27/09/2017 | 1.3 | Adicionando DE-R e Diagrama Lógico | Hugo Alves |
 
 # 1. Introdução
 
@@ -171,7 +172,14 @@ Na Store ficam armazenadas as informações que são disponíveis por todo o apl
 
 ## 5.5 Diagrama de Redux
 [[Imagens/Diagrama_Redux.png]]
-	
+
+## 5.6 Banco de Dados
+Devido aos dados que são usados pela aplicação serem fornecidos pela Nuvem Cívica, a aplicação não possui um banco de dados proprietário. Contudo, os diagramas entidade-relacionamento e lógico são importantes para dar uma visão sobre as entidades que compõe os dados presentes na nuvem, e como elas se relacionam no contexto do projeto. 
+#### 5.6.1 Diagrama Entidade-Relacionamento (DE-R)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/DiagramaConceitual.jpg)
+#### 5.6.2 Diagrama Lógico
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/DiagramaLogico.jpg)
+
 # 6. Tamanho e Desempenho 
 <p align = "justify">A aplicação possui tendência a ser razoavelmente grande, por conta da quantidade de funções presentes no aplicativo, bem como da cartilha e da legislação que estarão anexadas no mesmo. O desempenho do aplicativo tende a ser bastante satisfatório. Isso se deve a dois fatores principais. O primeiro é o fato de que o aplicativo será utilizado apenas pelos conselheiros do PNAE, o que não causa um congestionamento no app, devido a não existir uma quantidade muito elevada de usuários. O segundo fator é que o React Native tem desempenho similar às aplicações feitas de forma nativa para os sistemas Android e iOS.
 
