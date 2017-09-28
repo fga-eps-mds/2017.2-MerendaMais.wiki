@@ -87,7 +87,6 @@ Segundo o <i>PMBOK</i>, existem, pelo menos, três tipos de mudanças:
 
 Na primeira etapa, as mudanças seguirão o seguinte processo:
 
-	[imagem do Processo]
 
 <p align = "justify">Após uma mudança ser identificada, esta será avaliada pela equipe de gerência do projeto (GPP), de modo a verificar os impactos causados e quais artefatos e etapas serão afetados. Caso esta mudança seja viável, ela será aplicada ao projeto, de modo que todas as alterações necessárias - documentos, artefatos, código - sejam efetuadas, evitando a existência de versões desatualizadas no projeto. Contudo, se a mudança for inviável, esta passará por uma tentativa de negociação para que se torne aplicável, porém, caso isso não seja acordado possível, ela será rejeitada.</p>
 
@@ -118,18 +117,17 @@ Na primeira etapa, as mudanças seguirão o seguinte processo:
 ### 6. Planos de Gerenciamento
 Os planos dentro deste documento foram feitos separadamente nos artefatos abaixo:
 
- * [Plano de Gerenciamento de Aquisições]
- * [Plano de Gerenciamento de Comunicação]
- * [Plano de Gerenciamento de Configuração de _Software_]
+ * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
+ * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+ * [Plano de Gerenciamento de Configuração de _Software_](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software)
  * [Plano de Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Cronograma)
- * [Plano de Gerenciamento de Custo]
+ * [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Custos)
  * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Escopo)
- * [Plano de Gerenciamento de Iterações]
  * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-do-Projeto)
- * [Plano de Gerenciamento de Qualidade]
- * [Plano de Gerenciamento de Recursos Humanos]
+ * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Qualidade)
+ * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
  * [Plano de Gerenciamento de Risco](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Risco)
-
+ * [Plano de Gerenciamento de Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 ### 7. Referências Bibliográficas
 
 >PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
