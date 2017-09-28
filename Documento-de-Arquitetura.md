@@ -16,6 +16,7 @@
 |27/09/2017 | 1.1 | Atualização do nome da aplicação nas seções Escopo e Visão Geral |Kamilla Costa|
 |27/09/2017 | 1.2 | Atualização na (seção 2),(seção 4) e (seção 5) |Kamilla Costa|
 |27/09/2017 | 1.3 | Adicionando DE-R e Diagrama Lógico | Hugo Alves |
+|27/09/2017 | 1.4 | Atualização da (seção 2) |Kamilla Costa|
 
 # 1. Introdução
 
@@ -84,8 +85,8 @@ Este documento faz referência aos seguintes links e/ou documentos:
 -Qualidade.
 
 # 2. Representação da Arquitetura
-<p align = "justify"> A arquitetura do projeto que propomos seguirá o padrão Model, View e Controller.
-Utilizando este padrão, a Model e Controller serão trabalhadas em uma API que será o back-end do projeto feito em Python Django e a view em React Native respectivamente.
+<p align = "justify"> A arquitetura do projeto que propomos seguirá o padrão Model, View e Template.
+Utilizando este padrão, a Model e a View serão trabalhadas em uma API que será o back-end do projeto feito em Python Django e o Template em React Native respectivamente.
 
 * Model: É por onde se tem acesso ao banco de dados e arquivos, ou seja é a parte onde se encontra a lógica de negócios.
 
