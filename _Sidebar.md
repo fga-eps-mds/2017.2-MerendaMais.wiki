@@ -2,6 +2,9 @@
 
 ## **:arrows_counterclockwise: _Release_ 1**
 
+* [Apresentação da Release 1](https://docs.google.com/presentation/d/12prdqiO92hukwK_H4PUaFr9t5xknE6jJ5mAm3oG7VT0/edit?usp=sharing)
+* [Release Notes](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Release-Notes)
+
 #### **:chart_with_upwards_trend: Gerenciamento do Projeto**
  * [:page_facing_up: Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto)
  * [:page_facing_up: Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
