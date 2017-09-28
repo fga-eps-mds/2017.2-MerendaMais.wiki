@@ -73,7 +73,7 @@
 
 ### 3. Requisitos de Alto Nível
 
-<p align = "justify">O [NOME] será desenvolvido para diferentes plataformas mobile, a fim de abranger a maior quantidade de conselheiros possíveis sem a necessidade de haver a troca de aparelho celular para a utilização da aplicação. A utilização do software acontecerá através de aparelhos móveis, como celulares e tablets, tendo em vista o ambiente da visita, que requer praticidade no momento da fiscalização.
+<p align = "justify">O Merenda+ será desenvolvido para diferentes plataformas mobile, a fim de abranger a maior quantidade de conselheiros possíveis sem a necessidade de haver a troca de aparelho celular para a utilização da aplicação. A utilização do software acontecerá através de aparelhos móveis, como celulares e tablets, tendo em vista o ambiente da visita, que requer praticidade no momento da fiscalização.
 
 <p align = "justify">A aplicação contará com funcionalidades auxiliadoras, nas quais permitirão que os conselheiros possam agendar e compartilhar eventos - visitas às escolas, reuniões, entre outros -, acessar dados sobre eventos anteriores, gerar relatórios de dados a respeito das fiscalizações, consultar informações de legislações possivelmente necessárias, sondar roteiros de fiscalização no momento da visita ou quando desejar e denunciar atos ilegais escandalosos de forma rápida e eficiente.
 
