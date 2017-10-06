@@ -1,14 +1,18 @@
 <h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">:curry: Merenda+</a></h1>
 
-## **:arrows_counterclockwise: _Release_ 2**
-* **__Sprint__ 0** 
-  * [Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-0)  
-  * [Resultados]()
+---
 
-## **:arrows_counterclockwise: _Release_ 1**
+## **:gift: _Release_ 2**
+### **:arrows_counterclockwise: __Sprint__ 0** 
+  * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-0)  
+  * [:pushpin: Resultados]()
 
-* [Apresentação da Release 1](https://docs.google.com/presentation/d/12prdqiO92hukwK_H4PUaFr9t5xknE6jJ5mAm3oG7VT0/edit?usp=sharing)
-* [Release Notes](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Release-Notes)
+---
+
+## **:gift: _Release_ 1**
+
+* [:tv: Apresentação da Release 1](https://docs.google.com/presentation/d/12prdqiO92hukwK_H4PUaFr9t5xknE6jJ5mAm3oG7VT0/edit?usp=sharing)
+* [:pencil: Release Notes](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Release-Notes)
 
 #### **:chart_with_upwards_trend: Gerenciamento do Projeto**
  * [:page_facing_up: Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Termo-de-Abertura-do-Projeto)
