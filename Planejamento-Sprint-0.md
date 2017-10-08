@@ -36,7 +36,7 @@
 
 ## 3. Planejamento das Histórias
 
-<p align = "justify"> O planejamento das histórias foi feito de acordo com os riscos relatados pela professora Carla e pelos monitores da disciplina durante a _Release_ 1. Isso resultou em histórias relacionadas à refatoração do código de acordo com uma nova ferramenta, o _ESLINT_, assim como na criação de uma _Spike_ para que a equipe possa ter uma introdução à realização de testes.
+<p align = "justify"> O planejamento das histórias foi feito de acordo com os riscos relatados pela professora Carla e pelos monitores da disciplina durante a <i>Release</i> 1. Isso resultou em histórias relacionadas à refatoração do código de acordo com uma nova ferramenta, o <i>ESLINT</i>, assim como na criação de uma <i>Spike</i> para que a equipe possa ter uma introdução à realização de testes.
 
 ## 4. Histórias da _Sprint_
 
@@ -84,7 +84,7 @@
 
 ---
 
-**TS03** - Eu, como desenvolvedor, desejo refatorar a Tela Principal, para aplicar a folha de estilo ao código.
+**TS03** - Eu, como desenvolvedor, desejo refatorar a Tela Inicial, para aplicar a folha de estilo ao código.
 
 **_Tasks_**:
 -  Instalar a dependência no package.json (npm install);
