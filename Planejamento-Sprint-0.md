@@ -1,16 +1,16 @@
+Planejamento Sprint 0
+==
+
 **Número da Sprint**: 0
 
-**Data de Início**: 03/10/2017
+**Data de Início**: 04/10/2017
 
-**Data de Término**: 09/10/2017
+**Data de Término**: 10/10/2017
 
 **Duração**: Uma semana
 
-**Pontos Planejados**: 
+**Pontos Planejados**: 38
 
-**Pontos Adicionados**: 0
-
-**Pontos Totais**: 
 
 -------
 
@@ -36,7 +36,7 @@
 
 ## 3. Planejamento das Histórias
 
-<p align = "justify"> O planejamento das histórias foi feito de acordo com os riscos relatados pela professora Carla e pelos monitores da disciplina durante a <i>Release</i> 1. Isso resultou em histórias relacionadas à refatoração do código de acordo com uma nova ferramenta, o <i>ESLINT</i>, assim como na criação de uma <i>Spike</i> para que a equipe possa ter uma introdução à realização de testes.
+<p align = "justify"> O planejamento das histórias foi feito de acordo com os riscos relatados pela professora Carla e pelos monitores da disciplina durante a <i>Release</i> 1. Isso resultou em histórias relacionadas à refatoração do código de acordo com uma nova ferramenta, o <i>ESLINT</i>, assim como na criação de uma <i>Spike</i> para que a equipe possa ter uma introdução à realização de testes.</p>
 
 ## 4. Histórias da _Sprint_
 
