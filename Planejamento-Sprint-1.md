@@ -57,7 +57,7 @@ Planejamento Sprint 1
 - Mostrar filtrando pelos dois.
 - O Campo de município deve vir preenchido automaticamente com o do conselheiro, contudo ele pode alterar.
 
-**Pontos**: 13
+**Pontos**: 13  
 **Responsáveis**: Roger, Penido.
 
 ---
@@ -70,7 +70,7 @@ Planejamento Sprint 1
 - Ser capaz de editar o telefone, o email, o nome, ou todos.
 - Receber os dados atualizados do conselheiro.
 
-**Pontos**: 8
+**Pontos**: 8  
 **Responsáveis**: Maria Luiza, Allan Nobre
 
 ---
@@ -84,7 +84,7 @@ Planejamento Sprint 1
 - Conversar com o Fábio, pra descobrir informações sobre os testes que ele está realizando.
 - Descobrir como ver a cobertura dos testes do React Native (travis.yml do projeto do Fábio).
 
-**Pontos**: 13
+**Pontos**: 13  
 **Responsáveis**: Miguel Alves, Lucas Lermen, Gabriela Moraes.
 
 ---
@@ -96,7 +96,7 @@ Planejamento Sprint 1
 - Substituir o código pelo componente criado.
 
 
-**Pontos**: 2
+**Pontos**: 2  
 **Responsáveis**: Kamilla, Hugo Alves.
 
 ---
@@ -114,7 +114,7 @@ Planejamento Sprint 1
 
 -  Refatorar o Reducer (arquivo counselorReducer).
 
-**Pontos**: 5
+**Pontos**: 5  
 **Responsáveis**: Miguel Alves
 
 ---
@@ -130,6 +130,6 @@ Planejamento Sprint 1
 
 - Criar o container referente a própria Tela;
 
-**Pontos**: 5
+**Pontos**: 5  
 **Responsáveis**: Gabriela Moraes e Kamilla Costa.
 
