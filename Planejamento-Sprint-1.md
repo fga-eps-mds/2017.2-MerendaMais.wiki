@@ -101,24 +101,6 @@ Planejamento Sprint 1
 
 ---
 
-**TS01** - Eu, como desenvolvedor, desejo refatorar a Tela de Cadastro, para aplicar a folha de estilo ao código.
-
-**_Tasks_**:
--  Instalar a dependência no package.json (npm install);
-
--  Instalar o Plug-in no Atom: Linter-Eslint;
-
--  Código sem erros com a folha de estilo;
-
--  Criar o container referente a própria Tela;
-
--  Refatorar o Reducer (arquivo counselorReducer).
-
-**Pontos**: 5  
-**Responsáveis**: Miguel Alves
-
----
-
 **TS02** - Eu, como desenvolvedor, desejo refatorar a Tela de Login, para aplicar a folha de estilo ao código.
 
 **_Tasks_**:
