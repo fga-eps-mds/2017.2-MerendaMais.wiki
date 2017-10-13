@@ -1,6 +1,3 @@
-Planejamento Sprint 0
-==
-
 **Número da Sprint**: 0
 
 **Data de Início**: 04/10/2017
@@ -16,11 +13,9 @@ Planejamento Sprint 0
 
 [1. Papéis](#1-papéis)
 
-[2. Pareamento](#2-pareamento)
+[2. Planejamento das Histórias](#2-planejamento-das-historias)
 
-[3. Planejamento das Histórias](#3-planejamento-das-historias)
-
-[4. Histórias da _Sprint_](#4-histórias-da-sprint)
+[3. Histórias da _Sprint_](#3-histórias-da-sprint)
 
 -------
 
@@ -30,15 +25,12 @@ Planejamento Sprint 0
 
 **Product Owner**: Allan Nobre
 
-## 2. Pareamento
 
-
-
-## 3. Planejamento das Histórias
+## 2. Planejamento das Histórias
 
 <p align = "justify"> O planejamento das histórias foi feito de acordo com os riscos relatados pela professora Carla e pelos monitores da disciplina durante a <i>Release</i> 1. Isso resultou em histórias relacionadas à refatoração do código de acordo com uma nova ferramenta, o <i>ESLINT</i>, assim como na criação de uma <i>Spike</i> para que a equipe possa ter uma introdução à realização de testes.</p>
 
-## 4. Histórias da _Sprint_
+## 3. Histórias da _Sprint_
 
 **S01** - Estudar a respeito da aplicação de testes em React Native - prioritariamente Testes Unitários - utilizando a ferramenta JEST.
 
