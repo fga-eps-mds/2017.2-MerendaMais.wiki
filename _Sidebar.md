@@ -3,7 +3,7 @@
 ## **:gift: _Release_ 2**
 ### **:arrows_counterclockwise: __Sprint__ 0** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-0)  
-  * [:pushpin: Resultados]()
+  * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-0)
 
 ---
 
