@@ -38,7 +38,7 @@ Quadro de conhecimento ao final da Sprint.
 
 [[Imagens/quadro_sprint_0.PNG]]
 
-### 1.6 Análise do _Scrum Master_
+## 2. Análise do _Scrum Master_
 
 <p align = "justify"> A equipe foi capaz de realizar os rituais propostos para o <i>scrum</i>, de maneira que o planejamento, a revisão e a retrospectiva tiveram suas funções cumpridas. É importante evidenciar, no entanto, que a revisão não foi tão importante, já que a maioria das histórias estava relacionada a refatoração do código, o que ocasionou nas mesmas tasks para todas as histórias. </p>
 
