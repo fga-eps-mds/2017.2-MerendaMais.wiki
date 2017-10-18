@@ -7,7 +7,7 @@
 
 ---
 
-### **:arrows_counterclockwise: __Sprint__ 1** 
+### **:white_check_mark: __Sprint__ 1** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-1)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-1)
 ---
