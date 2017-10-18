@@ -12,6 +12,12 @@
   * [:pushpin: Resultados]()
 ---
 
+### **:arrows_counterclockwise: __Sprint__ 2** 
+  * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-2)
+  * [:pushpin: Resultados]()
+---
+
+
 ## **:gift: _Release_ 1**
 
 * [:tv: Apresentação da Release 1](https://docs.google.com/presentation/d/12prdqiO92hukwK_H4PUaFr9t5xknE6jJ5mAm3oG7VT0/edit?usp=sharing)
