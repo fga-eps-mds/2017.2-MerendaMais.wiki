@@ -13,7 +13,7 @@
 
 ### 1.3 _Velocity_
 
-[[Imagens/velocity_0.png]]
+[[Imagens/velocity_1.png]]
 
 ### 1.4 Retrospectiva
 
@@ -44,6 +44,10 @@ Quadro de conhecimento ao final da Sprint 1.
 
 ## 2. Análise do _Scrum Master_
 
-<p align = "justify">  </p>
+<p align = "justify"> Os resultados foram bem produtivos, pois todas as histórias planejadas foram concluídas, incluindo a dívida da <i>sprint</i> passada. Além disso, um dos pontos negativos apontados na <i>sprint</i> 0 era em relação a dificuldade de se aplicar os testes, porém como nessa <i>sprint</i> foram alocados mais recursos para a realização da nova <i>spike</i> de teste, houve um avanço significativo em relação aos testes, isso se deve pelo empenho da equipe em buscar especialistas no assunto.</p>
 
-<p align = "justify"> </p>
+<p align = "justify"> O pareamento foi novamente um dos pontos elogiados pelos membros do time, tanto em dupla quanto o triplo. Já as reuniões diárias foram realizadas utilizando somente o <i>Telegram</i>. No entanto, a equipe sentiu falta de reuniões presenciais. </p>
+
+<p align = "justify"> Alguns indicadores de processo ficaram ruins, como o <i>Burndown</i>. Isto aconteceu porque, mesmo que todas as histórias estivessem concluídas ao final da <i>sprint</i>, algumas com antecedência, devido alguns problemas do <i>Product Owner</i> com outras disciplinas, não houve tempo hábil para que ele avaliasse os <i>Pull Requests (PR)</i> com antecedência, assim como, alguns erros encontrados na integração contínua, isso acabou acarretando em atrasos na integração das histórias da <i>sprint</i>. </p>
+    
+<p align = "justify"> Foi percebido na retrospectiva que há uma frustração geral da equipe com as reuniões de retrospectiva e planejamento, pois elas são feitas via <i>hangouts</i> e começam um pouco tarde, se estendendo até a madrugada. Deste modo, é necessário que a equipe encontre uma maneira de realizar essas mais rápidas. </p>
