@@ -39,7 +39,7 @@ Planejamento Sprint 1
 
 ## 3. Planejamento das Histórias
 
-<p align = "justify"> O planejamento das histórias foi feito de acordo com os riscos relatados pela professora Carla e pelos monitores da disciplina durante a <i>Release</i> 1. Isso resultou em histórias relacionadas à refatoração do código de acordo com uma nova ferramenta, o <i>ESLINT</i>, assim como na criação de uma <i>Spike</i> para que a equipe possa ter uma introdução à realização de testes.</p>
+<p align = "justify"> </p>
 
 ## 4. Histórias da _Sprint_
 
