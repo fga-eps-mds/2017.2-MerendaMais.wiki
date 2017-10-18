@@ -1,0 +1,50 @@
+Resultados Sprint 1
+===
+
+## 1. Indicadores de Qualidade do Processo
+
+### 1.1 Fechamento da _Sprint_
+
+**Pontos Concluídos:** 41
+
+[[Imagens/planejado_vs_concluido_1.png]]
+### 1.2 _Burndown_
+
+[[Imagens/burndown_1.png]]
+
+### 1.3 _Velocity_
+
+[[Imagens/velocity_0.png]]
+
+### 1.4 Retrospectiva
+
+
+
+|Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|Pontuação das Histórias|
+|---|------|-----|---|---|
+|Allan Nobre| Pareamento ótimo; Aprendizado; Todas as histórias foram completas. | Falta de tempo devido a outras disciplinas. | _Daily_ presencial. | (US03) - Pontos condizentes |
+|Hugo Alves| História concluída rapidamente; Pareamento. | História simples demais. | Pegar uma história mais complexa. | (TS06) - Pontos condizentes. |
+|Lucas Lermen| Pareamento triplo foi bom; Aprendizado sobre teste.  | Falta de conhecimento sobre os testes. | Pelo menos um _daily_ presencial. | (S02) - Pontos condizentes. |
+|Maria Luiza| Aprendizado; História tranquila; Pareamento. | Erros desconhecidos na aplicação. | Reuniões mais cedo. | (US03) - pontos condizentes. |
+| Roger Lenke | Bom pareamento; Aprendizado sobre a linguagem; História finalizada; Equipe responsável pelos teste foi muito bem. | Reuniões demoradas. | Encontrar uma forma para que as reuniões sejam mais rápidas. | História superestimada (US01) - poderia ser 8 pontos. |
+|Gabriela Moares| Pareamento triplo foi bom; Aprendizado sobre testes; Conclusão da história que estava pendente. | Falta de tempo devido a avaliações e trabalhos. | As reuniões poderiam ser mais cedo. | (S02 e TS02) - os pontos foram condizentes com a historia. |
+|Miguel Alves| Pareamento triplo, Aprendizado em relação aos testes e ao _react_; Apoio do especialista (Fábio); Conclusão de todas as histórias. | Uma melhor alocação dos recursos. | Reuniões mais rápidas e objetivas.| (S02) - Pontuação condizente. |
+|Kamilla| Disponibilidade de pareamento; História tranquila.| Dificuldade de pareamento por falta de conhecimento. | Reuniões mais rápidas. | (TS02 e TS06) - Pontos condizentes. |
+|Lucas Penido| Aprendizado da Api, Nuvem Cívica e React; Pareamento; História concluída. | Alocação de mais história. | Reuniões mais cedo.| História superestimada (US01) - deveria ter sido 8 pontos. |
+
+
+### 1.5 Quadro de Conhecimento
+
+Quadro de conhecimento da _Sprint_ passada:
+
+[[Imagens/quadro_sprint_0.PNG]]
+
+Quadro de conhecimento ao final da Sprint 1.
+
+[[Imagens/quadro_sprint_1.png]]
+
+## 2. Análise do _Scrum Master_
+
+<p align = "justify">  </p>
+
+<p align = "justify"> </p>
