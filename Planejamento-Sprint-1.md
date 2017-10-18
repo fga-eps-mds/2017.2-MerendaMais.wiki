@@ -19,11 +19,9 @@ Planejamento Sprint 1
 
 [1. Papéis](#1-papéis)
 
-[2. Pareamento](#2-pareamento)
+[2. Planejamento das Histórias](#2-planejamento-das-historias)
 
-[3. Planejamento das Histórias](#3-planejamento-das-historias)
-
-[4. Histórias da _Sprint_](#4-histórias-da-sprint)
+[3. Histórias da _Sprint_](#3-histórias-da-sprint)
 
 -------
 
@@ -33,15 +31,13 @@ Planejamento Sprint 1
 
 **Product Owner**: Allan Nobre
 
-## 2. Pareamento
+## 2. Planejamento das Histórias
 
+<p align = "justify"> O planejamento foi feito com a priorização das histórias pelo <i>Product Owner</i>. Como foi observado que a <i>spike</i> para o estudo de testes, da <i>sprint</i> passada, não seria suficiente para criar uma base de conhecimento nos membros da equipe, decidiu-se priorizar mais uma <i>spike</i> de teste nessa <i>sprint</i> para tentar alavancar o conhecimento da equipe. Porém, observando os pontos negativos e sugestões de melhorias da retrospectiva da <i>sprint</i> passada, a equipe decidiu alocar mais recursos para essa <i>spike</i> de teste, o que culminou em um pareamento triplo. Além disso, a <i>Techinical Storie (TS)</i> que ficou como dívida para essa <i>sprint</i> também foi adicionada.</p>
 
+<p align = "justify"> Os pareamentos para essa <i>sprint</i> foram decididos de acordo com o quadro de conhecimento, onde as duplas e o trio, foram definidos de acordo com o conhecimento das tecnologias, ou seja, quem estava com o conhecimento mais elevado em determinada tecnologia, que tinha relação com a história de usuário, em questão, era alocado com um pessoa que tinha um conhecimento mais baixo, afim de disseminar o conhecimento entre os membros da equipe.</p>
 
-## 3. Planejamento das Histórias
-
-<p align = "justify"> </p>
-
-## 4. Histórias da _Sprint_
+## 3. Histórias da _Sprint_
 
 **US01** - Eu, como conselheiro, desejo pesquisar por escolas para saber quais posso escolher com o objetivo de sediar eventos.
 
