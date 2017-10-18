@@ -9,7 +9,7 @@
 
 ### **:arrows_counterclockwise: __Sprint__ 1** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-1)
-  * [:pushpin: Resultados]()
+  * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-1)
 ---
 
 ### **:arrows_counterclockwise: __Sprint__ 2** 
