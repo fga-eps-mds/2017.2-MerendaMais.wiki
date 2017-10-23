@@ -48,6 +48,6 @@ Quadro de conhecimento ao final da Sprint 1.
 
 <p align = "justify"> O pareamento foi novamente um dos pontos elogiados pelos membros do time, tanto em dupla quanto o triplo. Já as reuniões diárias foram realizadas utilizando somente o <i>Telegram</i>. No entanto, a equipe sentiu falta de reuniões presenciais. </p>
 
-<p align = "justify"> Alguns indicadores de processo ficaram ruins, como o <i>Burndown</i>. Isto aconteceu porque, mesmo que algumas histórias que foram concluídas com antecedência, devido alguns problemas encontrados na integração contínua, fez com que ocorresse atrasos na integração das histórias da <i>sprint</i>, fazendo com que as histórias so fossem entregues no último dia. </p>
+<p align = "justify"> Alguns indicadores de processo ficaram ruins, como o <i>Burndown</i>. Isto aconteceu porque, mesmo que algumas histórias que foram concluídas com antecedência, devido alguns problemas encontrados na integração contínua, acarretou em atrasos na integração das histórias da <i>sprint</i>, fazendo com que estas só fossem entregues no último dia. </p>
     
 <p align = "justify"> Foi percebido na retrospectiva que há uma frustração geral da equipe com as reuniões de retrospectiva e planejamento, pois elas são feitas via <i>hangouts</i> e começam um pouco tarde, se estendendo até a madrugada. Deste modo, é necessário que a equipe encontre uma maneira de realizar essas mais rápidas. </p>
