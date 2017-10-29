@@ -17,6 +17,10 @@
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-2)
 ---
 
+### **:arrows_clockwise: __Sprint__ 3** 
+  * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-3)
+  * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-3)
+---
 
 ## **:gift: _Release_ 1**
 
