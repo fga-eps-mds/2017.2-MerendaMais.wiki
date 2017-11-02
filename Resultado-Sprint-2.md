@@ -46,4 +46,4 @@ Quadro de conhecimento ao final da Sprint.
 
 <p align = "justify"> Houve um descontentamento geral da equipe em relação a utilização da Nuvem, que não permitia a realização do cadastro/login da maneira que o cliente queria. Por esse motivo, foi agendada uma reunião presencial com a equipe responsável pela Nuvem e a Cliente, a ser realizada no início da sprint seguinte.</p>
     
-<p align = "justify"> Apesar da história de maior importância, a TS07, que envolvia a utilziação da Nuvem para a autenticação e cadastro, não ter sido concluida, sua realização foi suficiente para que todos entendessem como a tecnologia funciona e, também, para possibilitar a realização de histórias posteriores.</p>
+<p align = "justify"> Apesar da história de maior importância, a TS08, que envolvia a utilização da Nuvem para a autenticação e cadastro, não ter sido concluida, sua realização foi suficiente para que todos entendessem como a tecnologia funciona e, também, para possibilitar a realização de histórias posteriores.</p>
