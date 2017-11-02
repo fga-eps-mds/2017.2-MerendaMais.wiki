@@ -18,7 +18,11 @@
 
 [3. Replanejamento Estratégico](#3-replanejamento-estratégico)
 
-[4. Histórias da _Sprint_](#4-histórias-da-sprint)
+[4. Histórias da _Sprint_](#4-histórias-da-sprint)  
+
+  * [4.1. Planejadas](#41-planejadas)
+
+  * [4.2. Dívidas Técnicas](#42-dívidas-técnicas)
 
 -------
 
@@ -42,79 +46,32 @@
 
 <p align = "justify">No dia 26/10/2017 foi realizada uma reunião com o cliente do projeto e com alguns desenvolvedores representantes da Nuvem Cívica. Esta reunião foi extremamente importante para a tomada de decisões que prosseguiram no decorrer da Sprint. </p>
 
+<p align = "justify">Foram identificadas mudanças de requisitos, tais como: Inserção de e-mail e senha para o cadastro e login de conselheiros - visando a adaptação do projeto a Nuvem Cívica -, Mudanças em campos e informações de cadastro, Dados novos a serem editados pelo conselheiro, Nova funcionalidades terem de ser implementadas na Nuvem Cívica para permitir o gerenciamento de conselheiros pelo presidente do CAE, Mudança no formato de campos do checkList, Limitações no agendamento de visitas - visando restringir o acesso do conselheiro a escolas para evitar visitar fora do domínio dele - e Sugestão dos desenvolvedores da Nuvem Cívica em não utilizar uma API auxiliar para realização de transações com a Nuvem Cívica. </p>
+
+<p align = "justify">Desse modo, foram reescritas algumas tasks das histórias correntes na Sprint, para que o uso da API em Django, até então pouco utilizda pela equipe, fosse abolida das implementações atuais, além da diminuição do escopo de algumas US's que não poderiam ser concluídas devido alterações necessárias na Nuvem Cívica. </p>
+
+<p align = "justify">Durante uma das reuniões diárias, foi identificado um risco de não término da <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/21">US04</a> devido ao seu tamanho e complexidade. Assim, após a reunião com os desenvolvedores da Nuvem Cívica somado ao conhecimento adquirido com eles sobre algumas estruturas da Nuvem Cívica - alvos das histórias da Sprint atual - foi possível particionar tal US em duas, na qual deu origem a <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/51">US08</a> e a <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/21">US04</a> propriamente dita, diminuindo sua pontuação de 21 para 13 pontos. </p>
+
+<p align = "justify">A respeito da duração da Sprint, foi identificado um obstáculo que não permitiu com a equipe fosse reunida no dia 31/10/2017 para realizar o fechamento, como o de costume. Assim, foi decidido postergar o final da Sprint em 1 dia, levando as reunião de finalização ao dia 01/11/2017. </p>
 
 ## 4. Histórias da _Sprint_
 
-**TS07** - Eu, como desenvolvedor, desejo validar os campos de entrada do aplicativo para impedir erros de entrada.
+### 4.1. Planejadas
 
-**_Tasks_**:
-- Não permitir a entrada de campos que estejam em formatos incorretos.
-- Informar ao usuário que o campo está incorreto e indicar o formato correto.
-
-**Pontos**: 8
-**Responsáveis**: Lucas Lermen e Kamilla Costa.
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/39"><b>US02</b></a> - Eu, como conselheiro, desejo visualizar as informações de uma escola para acessar seus relatórios e informações.
 
 ---
 
-**TS08** - Eu, como desenvolvedor, desejo transferir o cadastro do usuário para Nuvem Cívica para que o Tribunal de Contas de União tenha um controle dos conselheiros cadastrados.
-
-**_Tasks_**:
-
-- Estudar como o usuário é tratado na Nuvem Cívica;
-- Cadastrar usuários na Nuvem Cívica pelo login do aplicativo;
-- Verificar se há a necessidade de passar o usuário pela API;
-- Verificar como ficam os atributos extras na Nuvem Cívica (CAE, CAE_Type, Presidente/Conselheiro, etc), observando a estrutura de perfil;
-- Modificar a estrutura do React para utilizar a Nuvem ao invés da API (Registro, Login, Editar Dados);
-
-**Pontos**: 13
-**Responsáveis**: Allan Nobre e Lucas Penido.
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/21"><b>US04</b></a> - Eu, como conselheiro, desejo agendar uma visita à para realizar a fiscalização.
 
 ---
 
-**US05** - Eu, como conselheiro, desejo preencher a checklist de estoque de alimentos para que os relatórios da fiscalização possam ser gerados posteriormente.
-
-**_Tasks_**:
-
-- Criar tela da checklist;
-- Criar cada pergunta da checklist e suas possívels opções (sim e não);
-- Escolher melhor forma de armazenar a resposta na store;
-- Indicar quantas telas/perguntas faltam para finalizar aquela checklist.
-- Criar campo opcional de informações extras para a checklist.
-
-**Pontos**: 8
-**Responsáveis**: Maria Luiza e Hugo Alves.
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/72"><b>US07</b></a> - Eu, como presidente, desejo acessar a lista com todos os conselheiros relacionados ao meu CAE para saber quais deles devem ser gerenciados.
 
 ---
 
-**TS09** - Eu, como desenvolvedor, desejo testar as actions não assíncronas do código para garantir que elas estão livres de erros.
+### 4.2. Dívidas Técnicas
 
-**_Tasks_**:
-
-- Arquivo de actions totalmente testado.
-
-**Pontos**: 3
-**Responsáveis**: Roger Lenke e Miguel Alves.
-
----
-
-**TS10** - Eu, como desenvolvedor, desejo testar o reducer do conselheiro para garantir que ele está livre de erros.
-
-**_Tasks_**:
-
-- Reducer totalmente testado.
-
-**Pontos**: 3
-**Responsáveis**: Miguel Alves.
-
----
-
-**TS11** - Eu, como desenvolvedor, desejo testar a tela de cadastro para garantir que ela está livre de erros.
-
-**_Tasks_**:
-
-- Tela de Cadastro totalmente testado.
-
-**Pontos**: 5
-**Responsáveis**: Gabriela Moraes e Igor Gabriel.
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/50"><b>TS08</b></a> - Eu, como desenvolvedor, desejo transferir o cadastro do usuário para Nuvem Cívica para que o Tribunal de Contas de União tenha um controle dos conselheiros cadastrados.
 
 ---
