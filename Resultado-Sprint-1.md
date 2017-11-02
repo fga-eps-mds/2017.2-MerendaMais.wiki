@@ -1,5 +1,3 @@
-----
-
 ## 1. Indicadores de Qualidade do Processo
 
 ### 1.1 Fechamento da _Sprint_
