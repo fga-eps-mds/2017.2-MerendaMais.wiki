@@ -28,7 +28,7 @@
 
 ## 2. Planejamento das Histórias
 
-<p align = "justify">O planejamento foi feito com a piorização das histórias pelo product owner. Com o sucesso da spike de testes, a equipe resolveu transformar os testes que não foram realizados nas sprints anteriores em histórias técnicas a serem realizadas nessa sprint. Como boa parte das histórias está relacionada a realização de testes, os membros da equipe sugeriram que a equipe planejasse mais pontos do que o velocity da sprint anterior indicava. </p>
+<p align = "justify">O planejamento foi feito com a priorização das histórias pelo product owner. Com o sucesso da spike de testes, a equipe resolveu transformar os testes que não foram realizados nas sprints anteriores em histórias técnicas a serem realizadas nessa sprint. Como boa parte das histórias está relacionada a realização de testes, os membros da equipe sugeriram que a equipe planejasse mais pontos do que o velocity da sprint anterior indicava. </p>
     
 <p align = "justify">Também foram planejadas mudanças essenciais para fazer a comunicação com a Nuvem Cívica, como a transferência do usuário, anteriormente cadastrado na API Django, para a Nuvem . Isto serve como preparação para o desenvolvimento de funcionalidades subsequentes, como a realização de um agendamento. </p>
 
