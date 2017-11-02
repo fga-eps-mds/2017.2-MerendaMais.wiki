@@ -8,7 +8,7 @@
 
 **Pontos Planejados**: 39*
 
-**Pontos Adicionados**: 13
+**Pontos Adicionais**: 13
 
 **Pontos Totais**: 52
 
