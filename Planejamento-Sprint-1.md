@@ -1,6 +1,3 @@
-Planejamento Sprint 1
-==
-
 **Número da Sprint**: 1
 
 **Data de Início**: 11/10/2017
@@ -21,7 +18,11 @@ Planejamento Sprint 1
 
 [2. Planejamento das Histórias](#2-planejamento-das-historias)
 
-[3. Histórias da _Sprint_](#3-histórias-da-sprint)
+[3. Histórias da _Sprint_](#3-histórias-da-sprint)  
+
+  * [3.1. Planejadas](#31-planejadas)
+
+  * [3.2. Dívidas Técnicas](#32-dívidas-técnicas)
 
 -------
 
@@ -39,75 +40,30 @@ Planejamento Sprint 1
 
 ## 3. Histórias da _Sprint_
 
-**US01** - Eu, como conselheiro, desejo pesquisar por escolas para saber quais posso escolher com o objetivo de sediar eventos.
-
-**_Tasks_**:
-- Criar a tela principal do aplicativo.
-- Criar side bar.
-- Criar tela para pesquisa de escola, com os campos idênticos ao do Protótipo de Alta Fidelidade.
-- Realizar a comunicação com a API do django.
-- Realizar a comunicação da API com a Nuvem.
-- Não é possível realizar pesquisas com os dois campos em branco.
-- Mostrar escolas filtrando por nome escrito.
-- Mostrar escolas filtrando por município.
-- Mostrar filtrando pelos dois.
-- O Campo de município deve vir preenchido automaticamente com o do conselheiro, contudo ele pode alterar.
-
-**Pontos**: 13  
-**Responsáveis**: Roger, Penido.
+### 3.1. Planejadas
 
 ---
 
-**US03** - Eu, como conselheiro, desejo editar meus dados de perfil para manter minhas informações atualizadas.
-
-**_Tasks_**:
-
-- Fazer comunicação com a API do django, utilizando PUT.
-- Ser capaz de editar o telefone, o email, o nome, ou todos.
-- Receber os dados atualizados do conselheiro.
-
-**Pontos**: 8  
-**Responsáveis**: Maria Luiza, Allan Nobre
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/25"><b>US01</b></a> - Eu, como conselheiro, desejo pesquisar por escolas para saber quais posso escolher com o objetivo de sediar eventos.
 
 ---
 
-**S02** - Estudar quais são os tipos de teste realizados em React Native/Javascript e definir quais são viáveis de serem realizados no projeto.
-
-**_Tasks_**:
-
-- Conjunto de tipos de teste que podem ser realizados.
-- Demonstrar como realizar os testes do tipo definido.
-- Conversar com o Fábio, pra descobrir informações sobre os testes que ele está realizando.
-- Descobrir como ver a cobertura dos testes do React Native (travis.yml do projeto do Fábio).
-
-**Pontos**: 13  
-**Responsáveis**: Miguel Alves, Lucas Lermen, Gabriela Moraes.
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/3"><b>US03</b></a> - Eu, como conselheiro, desejo editar meus dados de perfil para manter minhas informações atualizadas.
 
 ---
 
-**TS06** - Eu, como desenvolvedor, desejo transformar o header do aplicativo em um component para que ele possa ser utilizado em outras telas.
-
-- Refatorar o código do header em um arquivo separado e transformá-lo em um component.
-- Definir props para mudanças dinâmicas em cada tela (organizar as props).
-- Substituir o código pelo componente criado.
-
-
-**Pontos**: 2  
-**Responsáveis**: Kamilla, Hugo Alves.
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/40"><b>S02</b></a> - Estudar quais são os tipos de teste realizados em React Native/Javascript e definir quais são viáveis de serem realizados no projeto.
 
 ---
 
-**TS02** - Eu, como desenvolvedor, desejo refatorar a Tela de Login, para aplicar a folha de estilo ao código.
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/44"><b>TS06</b></a> - Eu, como desenvolvedor, desejo transformar o header do aplicativo em um component para que ele possa ser utilizado em outras telas.
 
-**_Tasks_**:
-- Instalar a dependência no package.json (npm install);
+---
 
--  Instalar o Plug-in no Atom: Linter-Eslint;
+### 3.2. Dívidas Técnicas
 
-- Código sem erros com a folha de estilo;
+---
 
-- Criar o container referente a própria Tela;
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/32"><b>TS02</b></a> - Eu, como desenvolvedor, desejo refatorar a Tela de Login, para aplicar a folha de estilo ao código.
 
-**Pontos**: 5  
-**Responsáveis**: Gabriela Moraes e Kamilla Costa.
-
+---
