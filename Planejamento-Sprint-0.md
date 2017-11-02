@@ -8,14 +8,15 @@
 
 **Pontos Planejados**: 38
 
-
 -------
 
 [1. Papéis](#1-papéis)
 
 [2. Planejamento das Histórias](#2-planejamento-das-historias)
 
-[3. Histórias da _Sprint_](#3-histórias-da-sprint)
+[3. Histórias da _Sprint_](#3-histórias-da-sprint)  
+
+  * [3.1. Planejadas](#31-planejadas)
 
 -------
 
@@ -32,102 +33,30 @@
 
 ## 3. Histórias da _Sprint_
 
-**S01** - Estudar a respeito da aplicação de testes em React Native - prioritariamente Testes Unitários - utilizando a ferramenta JEST.
-
-**_Tasks_**:
-- Apresentar teste feito de alguma parte do código já concluído na Release 1.
-
-**Pontos**: 13
-**Responsáveis**: Lucas Penido e Hugo Alves
+### 3.1. Planejadas
 
 ---
 
-**TS01** - Eu, como desenvolvedor, desejo refatorar a Tela de Cadastro, para aplicar a folha de estilo ao código.
-
-**_Tasks_**:
--  Instalar a dependência no package.json (npm install);
-
--  Instalar o Plug-in no Atom: Linter-Eslint;
-
--  Código sem erros com a folha de estilo;
-
--  Criar o container referente a própria Tela;
-
--  Refatorar o Reducer (arquivo counselorReducer).
-
-**Pontos**: 5
-**Responsáveis**: Miguel Alves
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/30"><b>S01</b></a> - Estudar a respeito da aplicação de testes em React Native - prioritariamente Testes Unitários - utilizando a ferramenta JEST.
 
 ---
 
-**TS02** - Eu, como desenvolvedor, desejo refatorar a Tela de Login, para aplicar a folha de estilo ao código.
-
-**_Tasks_**:
-- Instalar a dependência no package.json (npm install);
-
--  Instalar o Plug-in no Atom: Linter-Eslint;
-
-- Código sem erros com a folha de estilo;
-
-- Criar o container referente a própria Tela;
-
-**Pontos**: 5
-**Responsáveis**: Gabriela Moraes e Kamila Costa
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/31"><b>TS01</b></a> - Eu, como desenvolvedor, desejo refatorar a Tela de Cadastro, para aplicar a folha de estilo ao código.
 
 ---
 
-**TS03** - Eu, como desenvolvedor, desejo refatorar a Tela Inicial, para aplicar a folha de estilo ao código.
-
-**_Tasks_**:
--  Instalar a dependência no package.json (npm install);
-
--  Instalar o Plug-in no Atom: Linter-Eslint;
-
--  Código sem erros com a folha de estilo;
-
--  Criar o container referente a própria Tela;
-
--  Refatorar as Actions (counselorActions).
-
-**Pontos**: 5
-**Responsáveis**: Allan Nobre e Lucas Lermen
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/32"><b>TS02</b></a> - Eu, como desenvolvedor, desejo refatorar a Tela de Login, para aplicar a folha de estilo ao código.
 
 ---
 
-**TS04** - Eu, como desenvolvedor, desejo refatorar a Tela de Perfil, para aplicar a folha de estilo ao código.
-
-**_Tasks_**:
--  Instalar a dependência no package.json (npm install);
-
--  Instalar o Plug-in no Atom: Linter-Eslint;
-
--  Código sem erros com a folha de estilo;
-
--  Criar o container referente a própria Tela;
-
--  Refatorar o arquivo App;
-
--  Refatorar o arquivo Store;
-
--  Refatorar o arquivo Routes;
-
-**Pontos**: 5
-**Responsáveis**: Maria Luiza e Igor Gabriel
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/33"><b>TS03</b></a> - Eu, como desenvolvedor, desejo refatorar a Tela Inicial, para aplicar a folha de estilo ao código.
 
 ---
 
-**TS05** - Eu, como desenvolvedor, desejo refatorar a Tela de Alterar Dados, para aplicar a folha de estilo ao código.
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/34"><b>TS04</b></a> - Eu, como desenvolvedor, desejo refatorar a Tela de Perfil, para aplicar a folha de estilo ao código.
 
-**_Tasks_**:
--  Instalar a dependência no package.json (npm install);
+---
 
--  Instalar o Plug-in no Atom: Linter-Eslint;
-
--  Código sem erros com a folha de estilo;
-
--  Criar o container referente a própria Tela;
-
-**Pontos**: 5
-**Responsáveis**: Lucas Lermen e Hugo Alves
+<a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/35"><b>TS05</b></a> - Eu, como desenvolvedor, desejo refatorar a Tela de Alterar Dados, para aplicar a folha de estilo ao código.
 
 ---
