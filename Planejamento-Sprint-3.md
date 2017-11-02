@@ -58,6 +58,8 @@
 
 ### 4.1. Planejadas
 
+---
+
 <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/39"><b>US02</b></a> - Eu, como conselheiro, desejo visualizar as informações de uma escola para acessar seus relatórios e informações.
 
 ---
@@ -71,6 +73,8 @@
 ---
 
 ### 4.2. Dívidas Técnicas
+
+---
 
 <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/50"><b>TS08</b></a> - Eu, como desenvolvedor, desejo transferir o cadastro do usuário para Nuvem Cívica para que o Tribunal de Contas de União tenha um controle dos conselheiros cadastrados.
 
