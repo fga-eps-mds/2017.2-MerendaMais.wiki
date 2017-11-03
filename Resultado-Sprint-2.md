@@ -1,9 +1,8 @@
-
 ## 1. Indicadores de Qualidade do Processo
 
 ### 1.1 Fechamento da _Sprint_
 
-**Pontos Concluídos:** 
+**Pontos Concluídos:** 27 
 
 [[Imagens/planejado_vs_concluido_2.PNG]]
 
