@@ -4,30 +4,29 @@
 
 **Pontos Concluídos:** 52
 
-[[Imagens/planejado_vs_concluido_3.PNG]]
+[[Imagens/Sprint3/planejado_vs_concluido_3.png]]
 
 ### 1.2 _Burndown_
 
-[[Imagens/burndown_3.PNG]]
+[[Imagens/Sprint3/burndown_3.png]]
 
 ### 1.3 _Velocity_
 
-[[Imagens/velocity_3.PNG]]
+[[Imagens/Sprint3/velocity_3.png]]
 
 ### 1.4 Retrospectiva
 
 |Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria| Pontuação das histórias |
 |---|------|-----|---|---|
-|Allan Nobre| Pareamento extremamente produtivo, Conhecimento absurdamente superior a Sprint passada, início da semana universitária ajudou a dar o gás. | Os requisitos do software não corresponderam ao funcionamento da Nuvem Cívica | Observar as histórias simultâneas para verificar se existem conflitos entre as histórias e ajustar os critérios de aceitação | Pontução menor que a atribuída |
-|Hugo Alves| Pareamento foi muito bom, aumento no conhecimento da linguagem devido a história mais complexa. | Dificuldade com os testes. | Nenhuma. | Pontuação coerente (US05). |
-|Lucas Lermen| Pareamento muito bom, aumento de conhecimento sobre React e testes. | Dificuldade com alguns teste | Deixar explícito todas as tarefas nas tasks. | Adequada |
-|Maria Luiza| Pareamento bom e melhor conhecimento sobre o Redux.| Dificuldades com testes. |Deixar explícito todas as tarefas nas tasks.|Adequada |
-|Igor Gabriel| Pareamento foi bom; Aumento do conhecimento sobre testes | Dificuldade em entender como testar algumas funcionalidades da linguagem | Nenhuma | Pontuação coerente (TS11) |
-|Gabriela Moares| Pareamento foi bom; expansão do conhecimento sobre testes | Dificuldade com alguns testes | Nenhuma | Pontuação condizente (TS11) |
-|Miguel Alves| Pareamento muito bom e dinâmico. Aprofundamento do conhecimento sobre testes. Alinhamento do grupo. Descoberta de riscos e problemas a serem enfrentados. Comunicação com o cliente.| Discrepâncias entre os requisitos do cliente e o funcionamento da Nuvem Cívica. | Destruam a Nuvem.| Coerente|
-|Kamilla|Pareamento muito bom, compartilhamento de conhecimentos |Dificuldade em desenvolver testes de algumas telas |Nenhuma |Pontuação condizente (TS07)
-|Lucas Penido| Pareamento bom; melhora mútua no conhecimento | Falhas conhecidas apenas durante o desenvolvimento; Controvérsia entre os requisitos do cliente e o funcionamento da Nuvem Cívica; A Nuvem Cívica as vezes não deixava claro como proceder | Se importar menos com o cliente | Pontuação não condizente, deveria ser maior |
-
+|Hugo Alves| Aprendizado sobre a utilização da Nuvem Cívica, o que possibilitou a equipe conseguir utilizá-la. Reunião presencial com o cliente foi importante para dar e receber um feedback sobre o projeto, além de resolver algumas dúvidas. | Dificuldades pontuais com a linguagem e a Nuvem Cívica, além das dificuldades com alguns testes. | Nenhuma | Condizente (US07) |
+|Lucas Lermen| Trio de paramento bom, com boa disponibilidade. Aumento do conhecimento sobre a Nuvem Cívica | Falta de conhecimento sobre a Nuvem Cívica atrasou um pouco o ínicio do trabalho| Haver no trio/dupla alguém que tenha mais conhecimento sobre o assunto da sprint| Alta mas condizente (US04) |
+|Maria Luiza|Pareamento E conhecimento sobre a nuvem. |Dificuldade de horário com o trio| Fazer uma escala de horário de pareamento no início da sprint para facilitar os horários.|Pontuação Alta (US07).|
+|Igor Gabriel| Pareamento em trio foi bom e interessante; Aprendizado em relação a nuvem civica. | Falta de conhecimento sobre a nuvem entre os membros acabou atrasando o inicio da história | Nenhuma | (US04) Coerente |
+|Gabriela Moares| Pareamento foi bom. Aumento do conhecimento sobre a Nuvem Cívica. | Algumas dificuldades no pareamento e com alguns tipos de teste. | . | Condizente(US02). |
+|Miguel Alves|  Decisão sobre como deve funcionar o pareamento. O pareamento foi bom. Reunião com o cliente excelente. Esclarecimento sobre dúvidas e requisitos e alinhamento sobre o futuro do projeto. Conhecimento aprofundado.| Nenhum | Sprints como essa onde agregamos mais valor. Reutilização do pareamento triplo. |  Condizente(US02) |
+|Kamilla|Trio de paramento bom, com boa disponibilidade. Aumento do conhecimento sobre a Nuvem Cívica|Falta de conhecimento sobre a Nuvem Cívica atrasou um pouco o ínicio do trabalho|Haver no trio/dupla alguém que tenha mais conhecimento sobre o assunto da sprint|condizente (US04) |
+|Lucas Penido| Aumento de conhecimento de testes | Disponibilidade em horários diferentes | . | Condizente (US07) |
+|Roger Lenke| História Terminada | Demoramos muito a começar a história, o que diminuiu a produtividade. Eu tive que focar em outras atividades como solucionar o problema de qualidade, o que também atrasou a história. | Definir melhor os papéis dos membros em relação a atividades extra-história. | Condizente (US02) |
 
 ### 1.5 Quadro de Conhecimento
 
@@ -37,7 +36,7 @@ Quadro de conhecimento Sprint 2
 
 Quadro de conhecimento ao final da Sprint.
 
-[[Imagens/quadro_sprint_3.PNG]]
+[[Imagens/Sprint3/quadro_sprint_3.png]]
 
 ## 2. Análise do _Scrum Master_
 
