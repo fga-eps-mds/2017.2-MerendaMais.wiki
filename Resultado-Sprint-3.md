@@ -22,10 +22,10 @@
 |Lucas Lermen| Trio de paramento bom, com boa disponibilidade. Aumento do conhecimento sobre a Nuvem Cívica | Falta de conhecimento sobre a Nuvem Cívica atrasou um pouco o ínicio do trabalho| Haver no trio/dupla alguém que tenha mais conhecimento sobre o assunto da sprint| Alta mas condizente (US04) |
 |Maria Luiza|Pareamento E conhecimento sobre a nuvem. |Dificuldade de horário com o trio| Fazer uma escala de horário de pareamento no início da sprint para facilitar os horários.|Pontuação Alta (US07).|
 |Igor Gabriel| Pareamento em trio foi bom e interessante; Aprendizado em relação a nuvem civica. | Falta de conhecimento sobre a nuvem entre os membros acabou atrasando o inicio da história | Nenhuma | (US04) Coerente |
-|Gabriela Moares| Pareamento foi bom. Aumento do conhecimento sobre a Nuvem Cívica. | Algumas dificuldades no pareamento e com alguns tipos de teste. | . | Condizente(US02). |
+|Gabriela Moares| Pareamento foi bom. Aumento do conhecimento sobre a Nuvem Cívica. | Algumas dificuldades no pareamento e com alguns tipos de teste. | Nenhuma | Condizente(US02). |
 |Miguel Alves|  Decisão sobre como deve funcionar o pareamento. O pareamento foi bom. Reunião com o cliente excelente. Esclarecimento sobre dúvidas e requisitos e alinhamento sobre o futuro do projeto. Conhecimento aprofundado.| Nenhum | Sprints como essa onde agregamos mais valor. Reutilização do pareamento triplo. |  Condizente(US02) |
 |Kamilla|Trio de paramento bom, com boa disponibilidade. Aumento do conhecimento sobre a Nuvem Cívica|Falta de conhecimento sobre a Nuvem Cívica atrasou um pouco o ínicio do trabalho|Haver no trio/dupla alguém que tenha mais conhecimento sobre o assunto da sprint|condizente (US04) |
-|Lucas Penido| Aumento de conhecimento de testes | Disponibilidade em horários diferentes | . | Condizente (US07) |
+|Lucas Penido| Aumento de conhecimento de testes | Disponibilidade em horários diferentes | Nenhuma | Condizente (US07) |
 |Roger Lenke| História Terminada | Demoramos muito a começar a história, o que diminuiu a produtividade. Eu tive que focar em outras atividades como solucionar o problema de qualidade, o que também atrasou a história. | Definir melhor os papéis dos membros em relação a atividades extra-história. | Condizente (US02) |
 
 ### 1.5 Quadro de Conhecimento
@@ -40,4 +40,4 @@ Quadro de conhecimento ao final da Sprint.
 
 ## 2. Análise do _Scrum Master_
 
-<p align = "justify"> A sprint foi finalizada com sucesso, com todos os rituais sendo realizados e com todas as histórias sendo completadas.</p>
+<p align = "justify"> A sprint foi finalizada com sucesso, com todos os rituais sendo realizados e com todas as histórias planejadas concluídas, incluindo a dívida herdada da Sprint anterior. O maior objetivo da Sprint foi cumprido, de modo que todos os integrantes da equipe obtiveram contato com a Nuvem Cívica e o cadastro foi completamente transferido para o App Cívico.</p>
