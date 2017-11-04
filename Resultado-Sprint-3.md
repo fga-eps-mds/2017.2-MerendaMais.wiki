@@ -45,3 +45,5 @@ Quadro de conhecimento ao final da Sprint.
 <p align = "justify"> Com o usuário hospedado na Nuvem, o restante das funcionalidades que dependiam de acesso a nuvem através de <i>tokens</i> de usuário podem agora ser implementadas com sucesso, permitindo que mais delas possam ser priorizadas de fato. </p>
 
 <p align = "justify"> A reunião realizada no dia 26/10/2017 foi bastante proveitosa e nos rendeu algumas mudanças de requisitos, que, felizmente, nos permitiram particionar histórias que possivelmente não seriam concluídas em tempo hábil até o término Sprint. Por outro lado, foram descobertas algumas dependência de certas histórias com funcionalidades ainda não implementadas na Nuvem Cívica. Tais funcionalidades, na reunião, foram acordadas de serem implementadas para que algumas histórias do projeto pudessem ser concluídas posteriormente. </p>
+
+<p align = "justify"> Apesar do <i>burndown</i> parecer não satisfatório, todas as histórias foram feitas no decorrer da Sprint corretamente, bastando observar a frequência de commits. Essa queda súbita deu-se pois os Pull Requets foram dados ao final da Sprint, contudo o trabalho foi, corretamente, contínuo. </p>
