@@ -1,6 +1,8 @@
 <h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">:curry: Merenda+</a></h1>
 
 ## **:gift: _Release_ 2**
+[:bar_chart: Planejamento da Release](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-da-Release)  
+
 ### **:white_check_mark: __Sprint__ 0** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-0)  
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-0)
