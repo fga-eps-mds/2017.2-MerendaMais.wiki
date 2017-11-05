@@ -1,10 +1,10 @@
 ## Sumário
 
-[1. Introdução](#1-papéis)
+[1. Introdução](#1-introdução)
 
 [2. React Native - Ambiente](#2-react-native---ambiente)
 
-[3. Python Django - Ambiente](#3-python-django-ambiente)
+[3. Python Django - Ambiente](#3-python-django---ambiente)
 
 -------
 
