@@ -13,3 +13,5 @@
 <p align = "justify"> Com todas as histórias definidas, foi realizada a divisão do escopo planejado entre as _Sprints_ condizentes com o tempo do projeto. </p>
 
 [[Imagens/RoadMap.jpg]]
+
+<a href="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/RoadMap.jpg">Imagem Ampliada</a>
