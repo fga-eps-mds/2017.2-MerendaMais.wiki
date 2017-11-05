@@ -2,9 +2,9 @@
 
 [1. Introdução](#1-papéis)
 
-[2. React Native - Ambiente](#2-papéis)
+[2. React Native - Ambiente](#2-react-native---ambiente)
 
-[3. Python Django - Ambiente](#3-planejamento-das-historias)
+[3. Python Django - Ambiente](#3-python-django-ambiente)
 
 -------
 
