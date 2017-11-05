@@ -68,7 +68,9 @@ Note, porém, que deverá fazer isso em cada novo terminal que abrir, até você
 Agora, para se certificar de que deu tudo certo, digite:
 
 `` node --version ``  
-e
+
+e  
+
 `` npm --version ``  
 
 As versões destas duas aplicações devem ser retornadas a você.
