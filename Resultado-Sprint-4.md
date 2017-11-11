@@ -40,4 +40,8 @@ Quadro de conhecimento ao final da Sprint.
 
 ## 2. Análise do _Scrum Master_
 
-<p align = "justify"></p>
+<p align = "justify">Para essa sprint, todas as histórias foram finalizadas no prazo, e por terem sido priorizadas algumas histórias mais simples, algumas delas foram terminadas no meio da sprint e por isso o gráfico do Burndown ficou em pouco melhor. A entrega completa dessas histórias também aconteceu devido ao amadurecimento contínuo da equipe que está acontecendo no decorrer do projeto.</p>
+
+<p align = "justify">Nessa sprint, foi possível implementar algumas mudanças e questionamentos que surgiram depois da reunião com o cliente, no qual foi mudado a forma que o usuário se cadastra e entra na aplicação, que agora está mais integrado com a maneira da Nuvem Cívica. Além disso, a forma que o relatório deve ser feito também sofreu uma mudança de requisito na reunião, no qual agora cada item do checklist da fiscalização pode ter três estados: visto, não visto e não verificado (default), diferente dos dois estados planejados anteriormente.</p>
+
+<p align = "justify">Entretanto, foi colocado como ponto negativo a falta de comunicação dentro do time, pois faltou o feedback constante das duplas de pareamento sobre o andamento das histórias, sendo que isso foi colocado como melhoria para a próxima sprint. Também houve a reclamação que algumas boas práticas de programação não estão sendo utilizadas, deixando a qualidade do código ruim, além da disparidade do número de commits entre os membros, que está acontecendo principalmente por alguns integrantes commitarem mais atômicamente e outros não.</p>
