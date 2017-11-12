@@ -57,6 +57,7 @@
    * [:bar_chart: Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
  * [:page_facing_up: Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Qualidade)
    * [:triangular_ruler: Relatório de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Relat%C3%B3rio-de-Qualidade)
+   * [Instalação da ferramenta Sonar para coleta de métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Instala%C3%A7%C3%A3o-da-Ferramenta-Sonar-para-a-coleta-de-m%C3%A9tricas)
  * [:page_facing_up: Plano de Gerenciamento de Risco](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Risco)
    * [:clipboard: Riscos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Relat%C3%B3rio-dos-Riscos)
  * [:page_facing_up: Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
