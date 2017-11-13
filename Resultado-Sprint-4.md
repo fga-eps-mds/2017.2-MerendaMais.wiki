@@ -2,7 +2,7 @@
 
 ### 1.1 Fechamento da _Sprint_
 
-**Pontos Concluídos:** 
+**Pontos Concluídos:** 41 
 
 [[Imagens/Sprint4/planejado_vs_concluido_4.PNG]]
 
