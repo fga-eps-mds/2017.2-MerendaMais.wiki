@@ -31,7 +31,7 @@ Planejamento Sprint 5
 
 **Scrum Master**: Allan Nobre
 
-**Product Owner**: Igor Marciano
+**Product Owner**: Igor Gabriel
 
 ## 2. Planejamento das Histórias
 
