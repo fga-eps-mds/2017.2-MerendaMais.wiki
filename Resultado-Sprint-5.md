@@ -1,0 +1,43 @@
+## 1. Indicadores de Qualidade do Processo
+
+### 1.1 Fechamento da _Sprint_
+
+**Pontos Concluídos:** 30
+
+[[Imagens/Sprint5/planejado_vs_concluido_5.png]]
+
+### 1.2 _Burndown_
+
+[[Imagens/Sprint5/burndown_5.png]]
+
+### 1.3 _Velocity_
+
+[[Imagens/Sprint5/velocity_5.png]]
+
+### 1.4 Retrospectiva
+
+|Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria| Pontuação das histórias |
+|---|------|-----|---|---|
+|Hugo Alves| Foi uma história interessante de ser feita, além do pareamento ter sido bom, pois houve uma ajuda mútua dentro da dupla de pareamento. | Devido à cliente não ter respondido com os dados que eram necessárias para a história, ela não pôde ser concluída com esses dados. | Colocar um horário fixo para realização das reuniões diárias. | Pontuação condizente (US22) |
+|Lucas Lermen| Penido mito. Pareamento bom com boa utilização de conhecimento | JavasCript/ReactNative imprevisível | Colocar um horário fixo para realização das reuniões diárias. | Pontuação condizente (US23) |
+|Maria Luiza|Pareamento bom, aprendizado sobre Redux | Nenhum | Nenhuma | Pontuação condizente(US13), Pontuação condizente(TS20) |
+|Igor Gabriel| Roger mito. Conseguimos terminar a história mesmo sendo trocada no meio da sprint. Aumento de conhecimento sobre os testes. | Limitação em relação ao expo | Nenhuma | (TS18) Foi condizente |
+|Gabriela Moares|Pareamento bom, aprendizado sobre a Nuvem cívica e Redux | Limitação na forma de pesquisa devido a nuvem cívica | Nenhuma |Pontuação condizente(US13), Pontuação condizente(TS20) |
+|Miguel Alves| Pareamento muto bom. Dupla de pareamento compreensiva e dedicada. Entrega completa da história. Projeto chegando à fase final. | Nenhum | Nenhuma | Pontuação Condizente (US22) |
+|Kamilla|Dupla de pareamento complacente|Eletrônicos estragados na minha vida| Nenhum |Pontuação condizente (TS17)|
+|Lucas Penido|Bom pareamento e aumento no conhecimento sobre o React Native | JavaScript/ReactNative imprevisível | nenhuma | Pontuação condizente (US23) |
+|Roger Lenke| Apesar da troca de histórias, a história que recebemos foi terminada. Além dsso, mesmo os testes mais difíceis foram realizados. | Saturado da disciplina. Reuniões não contribuem tanto e ocupam muito tempo. Os demais membros não dão a devida importância nas reuniões. Mesmo com o horário da reunião sendo avisado previamente, alguns membros da equipe não compareceram e se atrasaram. | Acabar com as reuniões ou realizá-las do jeito certo. Realizar a troca de conhecimento em relação ao código pelo pull request ao invés de fazer uma reunião de mil horas. | Pontuação (TS18) Condizente. |
+
+### 1.5 Quadro de Conhecimento
+
+Quadro de conhecimento Sprint 4
+
+[[Imagens/Sprint4/quadro_sprint_4.PNG]]
+
+Quadro de conhecimento ao final da Sprint.
+
+[[Imagens/Sprint5/quadro_sprint_5.png]]
+
+## 2. Análise do _Scrum Master_
+
+<p align = "justify"> </p>
