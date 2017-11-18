@@ -4,15 +4,15 @@
 
 **Pontos Concluídos:** 30
 
-[[Imagens/Sprint5/planejado_vs_concluido_5.png]]
+[[Imagens/Sprint5/planejado_vs_concluido_5.PNG]]
 
 ### 1.2 _Burndown_
 
-[[Imagens/Sprint5/burndown_5.png]]
+[[Imagens/Sprint5/burndown_5.PNG]]
 
 ### 1.3 _Velocity_
 
-[[Imagens/Sprint5/velocity_5.png]]
+[[Imagens/Sprint5/velocity_5.PNG]]
 
 ### 1.4 Retrospectiva
 
@@ -36,7 +36,7 @@ Quadro de conhecimento Sprint 4
 
 Quadro de conhecimento ao final da Sprint.
 
-[[Imagens/Sprint5/quadro_sprint_5.png]]
+[[Imagens/Sprint5/quadro_sprint_5.PNG]]
 
 ## 2. Análise do _Scrum Master_
 
