@@ -40,4 +40,8 @@ Quadro de conhecimento ao final da Sprint.
 
 ## 2. Análise do _Scrum Master_
 
-<p align = "justify"> </p>
+<p align = "justify"> A Sprint foi finalizada com sucesso, com todos os rituais sendo realizados, contudo uma das histórias planejadas - <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/43"><b>TS20</b></a> - não foi concluída. Apesar disso, o maior objetivo da Sprint foi cumprido, de modo que as funcionalidades que formavam o agendamento de uma fiscalização foram completamente concluídas, fazendo com que o agendamento, agora, possa ser feito completamente. </p>
+
+<p align = "justify"> Com o agendamento funcionamento corretamente, é possível implementar a funcionalidade de realizar fiscalizações relacionadas ao agendamento, de modo que o núcleo da aplicação estará em torno dessas funcionalidades. </p>
+
+<p align = "justify"> Apesar do <i>burndown</i> parecer não satisfatório, todas as histórias foram feitas no decorrer da Sprint corretamente, bastando observar a frequência de commits. Essa queda súbita deu-se pois os Pull Requets foram dados ao final da Sprint, contudo o trabalho foi, corretamente, contínuo. Algumas histórias apresentaram commits do meio pro final do tempo da Sprint, contudo, isso acontece devido a estudos para que as funcionalidades sejam implementadas, além de indisponibilidade de tempo por parte da equipe por conta, principalmente, de atividades de outras disciplinas decorrentes do final do semestre. </p>
