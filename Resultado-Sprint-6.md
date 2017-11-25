@@ -32,7 +32,7 @@
 
 Quadro de conhecimento Sprint 5
 
-[[Imagens/Sprint5/quadro_sprint_5.png]]
+[[Imagens/Sprint5/quadro_sprint_5.PNG]]
 
 Quadro de conhecimento ao final da Sprint.
 
