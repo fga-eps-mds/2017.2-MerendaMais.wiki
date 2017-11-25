@@ -34,9 +34,14 @@
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-5)
 ---
 
-### **:arrows_clockwise: __Sprint__ 6** 
+### **:white_check_mark: __Sprint__ 6** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-6)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-6)
+---
+
+### **:arrows_clockwise: __Sprint__ 7** 
+  * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-7)
+  * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-7)
 ---
 
 ## **:gift: _Release_ 1**
