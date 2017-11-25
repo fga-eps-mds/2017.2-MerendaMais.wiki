@@ -39,3 +39,9 @@ Quadro de conhecimento ao final da Sprint.
 [[Imagens/Sprint6/quadro_sprint_6.PNG]]
 
 ## 2. Análise do _Scrum Master_
+
+<p align = "justify"> A Sprint foi finalizada com sucesso, com todos os rituais sendo realizados, contudo uma das histórias planejadas - <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/22"><b>US19</b></a> - não foi concluída. Apesar disso, um dos objetivos da Sprint foi cumprido, de modo que a história mais crítica - <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/116"><b>US28</b></a> -, que envolve o início de uma fiscalização, foi concluída com sucesso, permitindo que a história responsável pelo término da fiscalização fosse priorizada mais cedo. </p>
+
+<p align = "justify"> Infelizmente, a história não concluída bloqueou uma outra história para a próxima Sprint, de modo que foi necessário um replanejamento no RoadMap para que a história bloqueada fosse trocada por outra sem pendência. </p>
+
+<p align = "justify"> Apesar do <i>burndown</i> parecer não satisfatório, todas as histórias foram feitas no decorrer da Sprint corretamente, bastando observar a frequência de commits. Essa queda súbita deu-se pois os Pull Requets foram dados ao final da Sprint, contudo o trabalho foi, corretamente, contínuo. Algumas histórias apresentaram commits do meio pro final do tempo da Sprint, contudo, isso acontece devido a estudos para que as funcionalidades sejam implementadas, além de indisponibilidade de tempo por parte da equipe por conta, principalmente, de atividades de outras disciplinas decorrentes do final do semestre. </p>
