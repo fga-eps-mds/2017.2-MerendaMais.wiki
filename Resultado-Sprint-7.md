@@ -39,3 +39,9 @@ Quadro de conhecimento ao final da Sprint.
 [[Imagens/Sprint7/quadro_sprint_7.PNG]]
 
 ## 2. Análise do _Scrum Master_
+
+<p align = "justify">Esta com certeza foi a prior sprint do time. Diversas histórias não foram concluídas e, no geral, a qualidade do código desenvolvido pela equipe caiu consideravelmente. Existem muitos fatores que contribuem para isso, como a chegada do final do semestre letivo, que é evidenciada por vários integrandes na retrospectiva. </p>
+
+<p align = "justify">Por esses fatores, as histórias <a href = "https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/91">US12</a> e <a href = "https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/95">US26</a> não foram concluídas. O fato da história US12 não ter sido concluída representa um grande risco para o projeto, já que ela é a responsável por finalizar por completo o processo de fiscalização realizado pelo conselheiro. Por conta disso, ela será trabalhada com prioridade maior na próxima sprint.</p>
+
+<p align = "justify">No mais, as demais histórias foram concluídas, com atenção especial para a <a href = "https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/22">TS19</a>, que era dívida de sprints anteriores.</p>
