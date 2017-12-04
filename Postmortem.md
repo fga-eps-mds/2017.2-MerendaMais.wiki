@@ -29,3 +29,4 @@
 * Dividas de sprints.
 * Falta de conhecimento prévio da linguagem.
 * Falta de conhecimento prévio sobre uso da nuvem cívica.
+* Problemas com relação ao uso da API como back-end do projeto.
