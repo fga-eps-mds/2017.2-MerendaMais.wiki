@@ -172,7 +172,7 @@ Este fluxo se inicia quando o usuário deseja fazer o login na aplicação:
 
 4.O usuário clica no botão “Entrar”;
 
-5.O sistema valida os dados; [FE01][FE02]
+5.O sistema valida os dados; **[FE01][FE02]**
 
 6.O sistema redireciona para a tela principal da aplicação;
 
