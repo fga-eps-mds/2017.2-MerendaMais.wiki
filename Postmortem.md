@@ -12,7 +12,7 @@
 [3. Pontos Fracos](#3-pontos-fracos)   
  
 # 1. Introdução
-<p align = "justify">O presente documento tem por finalidade explanar os pontos positivos e negativos da segunda release que ocorreram durante o andamento do projeto, na qual foi adotada a metodologia ágil de desenvolvimento.
+<p align = "justify">O presente documento tem por finalidade explanar os pontos positivos e negativos do projeto Merenda Mais.
 
 # 2. Pontos Fortes
 * Integração da equipe
