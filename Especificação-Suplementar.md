@@ -10,6 +10,7 @@
 |18/09/2017 | 0.6 | Suportabilidade(5) e Requisitos de Licenciamento(9) | Gabriela Moraes |
 |18/09/2017 | 0.7 | Interfaces (8)| Miguel Alves |
 |27/09/2017 | 0.8 | Confiabilidade(4) - Atualização | Kamilla Costa |
+|04/12/2017 | 0.9 | Atualização das sessões Confiabilidade(4) e Suportabilidade(5) | Gabriela Moraes |
 
 # 1. Introdução
 ### 1.1 Finalidade
@@ -144,13 +145,11 @@ O documento está organizado da seguinte maneira:
 
 
 # 4. Confiabilidade
-### 4.1 Garantia de Disponibilidade
-<p align = "justify">Algumas funcionalidades da aplicação estarão disponíveis para que o usuário possa fazer uso sem necessidade de conexão com a internet como por exemplo iniciar fiscalização,agendar visita,listar agendamentos,consultar cartilha ou legislação,convidar conselheiro entre outras funções básicas da rotina de serviço, porém em outras funções onde há necessidade de conexão com API e a nuvem cívica, será necessário que o usuário tenha conexão com a internet. 
 
-### 4.2 Garantia de Armazenamento de Dados 
+### 4.1 Garantia de Armazenamento de Dados 
 <p align = "justify">A aplicação deve manter todos os dados informados pelos conselheiros para que não se perca nenhuma informação que foi obtida em uma das visitas e seja necessário realizar outra visita novamente.
 
-### 4.3  Garantia de Segurança de Dados Informados
+### 4.2  Garantia de Segurança de Dados Informados
 <p align = "justify">O sistema não possui uma forma de bloquear informações para alguns usuários uma vez que todas as informações armazenadas são disponibilizadas para qualquer usuário que tiver seu cadastro na aplicação, o critério de segurança utilizado na aplicação é o fato de que o cadastro do usuário só se manterá na aplicação caso o presidente aprove o mesmo, limitando assim que apenas os conselheiros que tiverem o cadastro validado pelo presidente tenham acesso a todas as informações armazenadas.
 
 # 5. Suportabilidade
@@ -159,10 +158,6 @@ O documento está organizado da seguinte maneira:
  
 ### 5.2 - Suportabilidade para IOS
 <p align = "justify">A aplicação deverá ser suportada em dispositivos com IOS a partir da versão [A DESIGNAR].
-
-### 5.3 - Suportabilidade para uso Offline
-<p align = "justify">Algumas funcionalidades da aplicação poderão operar em modo offline, sendo elas Realizar Fiscalização e Consultar Informações de Legislação e da Cartilha, evitando transtornos e impedimentos para os usuários caso a conexão com a internet esteja comprometida.
-
 
 # 6. Restrições de Design  
 
