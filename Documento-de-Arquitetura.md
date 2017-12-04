@@ -24,10 +24,11 @@
 <p align = "justify">Este documento tem como objetivo apresentar a arquitetura escolhida para o desenvolvimento do software. Logo são utilizadas diversas abordagens técnicas da arquitetura em diferentes aspectos do sistema, de forma que fiquem esclarecidas as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo.
 
 ## 1.2. Escopo
-<p align = "justify">O documento percorre toda a arquitetura do aplicativo Merenda Mais , desenvolvido em uma multiplataforma para Android e IOS, esclarecendo suas características,objetivos e restrições arquiteturais.
+<p align = "justify">O documento percorre toda a arquitetura do aplicativo Merenda Mais , desenvolvido em uma multiplataforma para Android e IOS, esclarecendo suas características, objetivos e restrições arquiteturais.
 
 ## 1.3. Definições,Acrônimos e Abreviações
 <p align = "justify">Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
+
 * IOS - Sistema operacional móvel da Apple Inc.
 
 * SO - Sistema Operacional  
