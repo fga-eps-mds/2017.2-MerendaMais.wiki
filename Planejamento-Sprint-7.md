@@ -24,8 +24,6 @@
 
 - [3.2. Dívidas Técnicas](#32-dívidas-técnicas)  
 
-- [3.3. Histórias Adicionais](#33-histórias-adicionais)  
-
 -------
 
 ## 1. Papéis
