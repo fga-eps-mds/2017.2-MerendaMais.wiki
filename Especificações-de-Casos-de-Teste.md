@@ -385,7 +385,7 @@ Município.
 | Senha | "Senha incorreta. Digite novamente!”|
 
 ## TC 02 - Dados Necessários
-<p align = "justify">E-mail e senha (presidente).
+<p align = "justify">E-mail e senha.
 
 
 # UC17 - Atualizar Informações de Contato
