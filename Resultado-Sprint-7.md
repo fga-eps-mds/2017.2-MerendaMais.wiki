@@ -2,7 +2,7 @@
 
 ### 1.1 Fechamento da _Sprint_
 
-**Pontos Concluídos:** 
+**Pontos Concluídos:** 23
 
 [[Imagens/Sprint7/planejado_vs_concluido_7.PNG]]
 
@@ -30,9 +30,9 @@
 
 ### 1.5 Quadro de Conhecimento
 
-Quadro de conhecimento Sprint 7
+Quadro de conhecimento Sprint 6
 
-[[Imagens/Sprint6/quadro_sprint_6.png]]
+[[Imagens/Sprint6/quadro_sprint_6.PNG]]
 
 Quadro de conhecimento ao final da Sprint.
 
@@ -44,4 +44,4 @@ Quadro de conhecimento ao final da Sprint.
 
 <p align = "justify">Por esses fatores, as histórias <a href = "https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/91">US12</a> e <a href = "https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/95">US26</a> não foram concluídas. O fato da história US12 não ter sido concluída representa um grande risco para o projeto, já que ela é a responsável por finalizar por completo o processo de fiscalização realizado pelo conselheiro. Por conta disso, ela será trabalhada com prioridade maior na próxima sprint.</p>
 
-<p align = "justify">No mais, as demais histórias foram concluídas, com atenção especial para a <a href = "https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/22">TS19</a>, que era dívida de sprints anteriores.</p>
+<p align = "justify">No mais, as demais histórias foram concluídas, com atenção especial para a <a href = "https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/22">US19</a>, que era dívida de sprints anteriores.</p>
