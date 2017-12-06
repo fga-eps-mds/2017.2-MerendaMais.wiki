@@ -17,6 +17,7 @@
 |27/09/2017 | 1.2 | Atualização na (seção 2),(seção 4) e (seção 5) |Kamilla Costa|
 |27/09/2017 | 1.3 | Adicionando DE-R e Diagrama Lógico | Hugo Alves |
 |27/09/2017 | 1.4 | Atualização da (seção 2) |Kamilla Costa|
+|06/12/2017 | 1.5 | Atualização da seção 3 |Gabriela Moraes|
 
 # 1. Introdução
 
@@ -101,8 +102,8 @@ Utilizando este padrão, a Model e a View serão trabalhadas em uma API que ser�
 
 # 3. Metas e Restrições de Arquitetura
 
-* Desenvolver o front-end da aplicação em JavaScript com o Framework React Native [versão 0.48].  
-* Desenvolver o back-end da aplicação em Python [versão 3.6] com o Framework Django [versão 2.1].  
+* Desenvolver o front-end da aplicação em JavaScript com o Framework React Native [versão 0.48]. 
+* Utilizar a Nuvem Cívica do TCU como back-end da aplicação.   
 * Suporte dos sistemas operacionais: IOS e Android.  
 * Disponibilidade de funções e informações 7 dias por semana / 24 horas por dia. O usuário deve conseguir realizar a sua tarefa mesmo que não haja uma conexão com a internet.  
 * O sistema deve suportar o acesso de todos os 80 mil conselheiros voluntários do PNAE.  
