@@ -161,9 +161,9 @@ O documento está organizado da seguinte maneira:
 <p align = "justify">A aplicação deverá ser suportada em dispositivos com IOS a partir da versão [A DESIGNAR].
 
 # 6. Restrições de Design  
-
 Para o projeto foram definidas algumas restrições. Assim são elas:
-A linguagem de software é JavaScript. A biblioteca que iremos utilizar é o React Native para desenvolver o Front-end e o Back-end será a Nuvem Cívica do TCU. A ferramenta de desenvolvimento escolhida foi o Atom em conjunto com a ferramenta de versionamento, GitHub. O processo de software a ser utilizado é o RUP na primeira etapa e uma metodologia ágil na segunda. 	
+
+<p align = "justify">A linguagem de software é JavaScript. A biblioteca que iremos utilizar é o React Native para desenvolver o Front-end e o Back-end será a Nuvem Cívica do TCU. A ferramenta de desenvolvimento escolhida foi o Atom em conjunto com a ferramenta de versionamento, GitHub. O processo de software a ser utilizado é o RUP na primeira etapa e uma metodologia ágil na segunda. 	
 
 # 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line  
 
