@@ -18,6 +18,7 @@
 |27/09/2017 | 1.3 | Adicionando DE-R e Diagrama Lógico | Hugo Alves |
 |27/09/2017 | 1.4 | Atualização da (seção 2) |Kamilla Costa|
 |06/12/2017 | 1.5 | Atualização da seção 3 |Gabriela Moraes|
+|06/12/2017 | 1.6| Atualização da seção 2, seção 5.1 e 5.2 |Kamilla Costa|
 
 # 1. Introdução
 
@@ -87,14 +88,14 @@ Este documento faz referência aos seguintes links e/ou documentos:
 -Qualidade.
 
 # 2. Representação da Arquitetura
-<p align = "justify"> A arquitetura do projeto que propomos seguirá o padrão Model, View e Template.
-Utilizando este padrão, a Model e a View serão trabalhadas em uma API que será o back-end do projeto feito em Python Django e o Template em React Native respectivamente.
+<p align = "justify"> A arquitetura do projeto que propomos seguirá o padrão Model, View e Controller.
+Utilizando este padrão, a Model corresponde a nuvem cívica utilizada e a View e a Controller ao React Native respectivamente.
 
 * Model: É por onde se tem acesso ao banco de dados e arquivos, ou seja é a parte onde se encontra a lógica de negócios.
 
-* Template: Responsável pela interface do usuário.
+* Controller: Responsável pelo fluxo da aplicação, recebendo requisições que foram solicitadas pelo usuário e enviando à Model e assim direcionando as respostas a View.
 
-* View: Responsável pelo fluxo da aplicação, recebendo requisições que foram solicitadas pelo usuário e enviando à Model e assim direcionando as respostas ao Template.
+* View: Responsável pela interface do usuário.
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/diagrama_arq.jpg)
 
@@ -145,11 +146,8 @@ Utilizando este padrão, a Model e a View serão trabalhadas em uma API que ser�
 # 5. Visão Lógica
 
 ## 5.1. Visão Geral
-<p align = "justify">A aplicação é desenvolvida segundo a arquitetura MVT. Tal arquitetura prevê a estruturação do projeto em Model, View e Template, porém, devido aos requisitos da aplicação algumas pequenas alterações serão feitas na estrutura citada, a fim de suprir a demanda requerida. Para este projeto criaremos um front-end utilizando a biblioteca React Native do JavaScript, e um back-end utilizando a tecnologia Python/Django. Também utilizaremos a Nuvem Cívica como banco de dados para a aplicação, onde serão armazenados os dados gerados e de onde grande parte das informações serão recebidas.
-<p align = "justify">Dessa forma, a Model continua com sua estrutura intacta, definindo como os dados devem ser modelados, como os dados dos conselheiros, a estrutura dos agendamentos, relatórios e etc. A View ficará responsável pela comunicação e mediação. Ela receberá as requisições do usuário, provindas do front-end em React Native, e vai redirecionar para uma requisição na nuvem, tendo como retorno uma estrutura de dados compatível com a estrutura do React.
-<p align = "justify">Assim, a Model e a View serão desenvolvidas em Django, que funcionará como nosso back-end. Já o Template (front-end) será desenvolvido em React Native, para que possa ser visualizada em dispositivos móveis, mais específico, Android e IOS.
-<p align = "justify">Com esta estrutura, se faz necessário uma API para que os dados sejam passados de forma correta entre Django, React e o banco de dados. Tal API será desenvolvida e trataremos quase todos os dados em forma de JSON.
-<p align = "justify">Então, para este projeto, a arquitetura também pode ser entendida como MV-React, como é explicado no diagrama a seguir.
+<p align = "justify">A aplicação é desenvolvida segundo a arquitetura MVC. Tal arquitetura prevê a estruturação do projeto em Model, View e Controller. Para este projeto criaremos um front-end utilizando a biblioteca React Native do JavaScript, e um back-end por meio da utilização da nuvem cívica como banco de dados para a aplicação, onde serão armazenados os dados gerados e de onde grande parte das informações serão recebidas.
+<p align = "justify">Dessa forma, a Model continua com sua estrutura intacta, definindo como os dados devem ser modelados, como os dados dos conselheiros, a estrutura dos agendamentos, relatórios e etc. a View (front-end) será desenvolvida em React Native, para que possa ser visualizada em dispositivos móveis, mais específico, Android e IOS, ficando responsável pela interface do usuário. A Controller ficará responsável pela comunicação e mediação.Ela receberá as requisições do usuário, provindas do front-end em React Native, e redirecionará para uma requisição na nuvem, tendo como retorno uma estrutura de dados compatível com a estrutura do React.
 
 
 [[Imagens/MVReact.png]]
