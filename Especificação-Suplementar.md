@@ -11,6 +11,7 @@
 |18/09/2017 | 0.7 | Interfaces (8)| Miguel Alves |
 |27/09/2017 | 0.8 | Confiabilidade(4) - Atualização | Kamilla Costa |
 |04/12/2017 | 0.9 | Atualização das sessões Confiabilidade(4) e Suportabilidade(5) | Gabriela Moraes |
+|06/12/2017 | 1.0 | Atualização da sessão Restrições de Design(6) | Gabriela Moraes |
 
 # 1. Introdução
 ### 1.1 Finalidade
@@ -162,7 +163,7 @@ O documento está organizado da seguinte maneira:
 # 6. Restrições de Design  
 
 Para o projeto foram definidas algumas restrições. Assim são elas:
-As linguagens de software são, JavaScript e Python. A biblioteca que iremos utilizar é o React Native para desenvolver o Front-end e o framework para o Back-end será o Django. A ferramenta de desenvolvimento escolhida foi o Atom em conjunto com a ferramenta de versionamento, GitHub. O processo de software a ser utilizado é o RUP na primeira etapa e uma metodologia ágil na segunda. 	
+A linguagem de software é JavaScript. A biblioteca que iremos utilizar é o React Native para desenvolver o Front-end e o Back-end será a Nuvem Cívica do TCU. A ferramenta de desenvolvimento escolhida foi o Atom em conjunto com a ferramenta de versionamento, GitHub. O processo de software a ser utilizado é o RUP na primeira etapa e uma metodologia ágil na segunda. 	
 
 # 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line  
 
