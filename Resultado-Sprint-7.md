@@ -21,7 +21,7 @@
 | Allan Nobre | Reunião com a Professora foi bastante produtiva | Pior semana da minha vida, todas as matérias do semestre estavam no clímax, de modo que não foi possível dar a devida atenção a História | Nenhuma | Não sou capaz de opinar |
 | Hugo Alves | Nenhum | Devido a insanidade do final desse semestre, foi muito difícil despender mais tempo para o projeto nessas duas semanas e por isso a história não foi finalizada e ficou como dívida | Nenhum | Não houve trabalho bastante (TS19) para opinar |
 | Lucas Lermen | Dívida concluída | Falta de tempo para trabalhar no projeto | Exclusão do coach João | Não posso opinar sobre |
-| Maria Luiza |  |  | |  |
+| Maria Luiza | Pareamento tranquilo e projeto sendo concluído. | Falta de tempo. | Nenhuma | Coerente. |
 | Igor Gabriel | Nenhum | Falta de tempo para dedicar ao desenvolvimento da hitória. | Nenhuma. | (US18) Coerente. |
 | Gabriela Moraes | Dívida concluida | Falta de tempo devido ao fim do semestre e muitas entregas, história ficou como dívida | Nenhuma | Não sou capaz de opinar|
 | Miguel Alves | história entregue. Dívida paga. Projeto chegando ao fim (sistema praticamente completo). Aprofundamento de conhecimento | conflito com o fim de outras matérias prejudica o tempo para desenvolvimento | Quero parear com o Roger/Penido  | Pontuação coerentes das histórias |
