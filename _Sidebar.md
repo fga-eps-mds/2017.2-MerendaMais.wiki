@@ -1,6 +1,7 @@
 <h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">:curry: Merenda+</a></h1>
 
-[:notebook: Postmortem](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Postmortem) 
+[:notebook: Postmortem](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Postmortem)  
+[:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas) 
 
 ## **:gift: _Release_ 2** 
 
