@@ -1,7 +1,6 @@
 <h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">:curry: Merenda+</a></h1>
 
 * [:notebook: Postmortem](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Postmortem)  
-* [:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas) 
 
 ## **:gift: _Release_ 2** 
 
@@ -10,32 +9,38 @@
 ### **:white_check_mark: __Sprint__ 0** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-0)  
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-0)
+  * [:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas#21-sprint-0) 
 
 ---
 
 ### **:white_check_mark: __Sprint__ 1** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-1)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-1)
+  * [:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas#22-sprint-1)
 ---
 
 ### **:white_check_mark: __Sprint__ 2** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-2)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-2)
+  * [:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas#23-sprint-2)
 ---
 
 ### **:white_check_mark: __Sprint__ 3** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-3)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-3)
+  * [:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas#24-sprint-3)
 ---
 
 ### **:white_check_mark: __Sprint__ 4** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-4)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-4)
+  * [:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas#25-sprint-4)
 ---
 
 ### **:white_check_mark: __Sprint__ 5** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-5)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-5)
+  * [:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas#26-sprint-5)
 ---
 
 ### **:white_check_mark: __Sprint__ 6** 
