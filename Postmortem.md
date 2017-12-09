@@ -10,6 +10,8 @@
 [2. Pontos Fortes](#2-pontos-fortes)  
   
 [3. Pontos Fracos](#3-pontos-fracos)   
+
+[4. Aprendizado](#4-aprendizado)
  
 # 1. Introdução
 <p align = "justify">O presente documento tem por finalidade explanar os pontos positivos e negativos do projeto Merenda Mais.
@@ -29,4 +31,10 @@
 * Dividas de sprints.
 * Falta de conhecimento prévio da linguagem.
 * Falta de conhecimento prévio sobre uso da nuvem cívica.
-* Problemas com relação ao uso da API como back-end do projeto.
+* Problemas com relação ao uso da API como back-end do projeto.  
+
+# 4. Aprendizado
+* Utilizar o Git também como uma ferramenta de comunicação e organização.
+* Issues são fundamentais.
+* [Contribuição com a Nuvem Cívica.](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Contribui%C3%A7%C3%A3o-com-a-Nuvem-C%C3%ADvica)
+* Estudo de uma tecnologia em ascensão.
