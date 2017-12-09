@@ -1,7 +1,7 @@
 <h1 align="center"><a href="https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki">:curry: Merenda+</a></h1>
 
 * [:notebook: Postmortem](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Postmortem)  
-* [:cloud: Contribuições com a Nuvem Cívica](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Contribui%C3%A7%C3%A3o-com-a-Nuvem-C%C3%ADvica)
+* [:cloud: Contribuição com a Nuvem Cívica](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Contribui%C3%A7%C3%A3o-com-a-Nuvem-C%C3%ADvica)
 
 ## **:gift: _Release_ 2** 
 
