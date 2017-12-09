@@ -34,12 +34,12 @@
 <p align = "justify">As disciplinas de Gestão de Projetos e Portfólios (GPP) e Métodos de Desenvolvimento de Software (MDS), são divididas em dois marcos: Release 1 e Release 2. Na primeira fase, é seguida  a metodologia tradicional (Rational Unified Process - RUP), já na segunda fase, a metodologia ágil. A análise dos dados foram feitas somente na Release 2.
 Ao final da  Release 1 os membros da equipe classificaram o nível de conhecimento que possuíam em relação às tecnologias utilizadas no projeto, conforme o quadro abaixo:
 
-[[Imagens/knowledge_rup.png]]
+[[Imagens/knowledge_0.png]]
 
 É possível observar que alguns membros, no início da sprint, estavam com um nível de conhecimento ruim em algumas tecnologias como React, Redux, Nuvem Cívica (que é uma espécie de API do TCU) e Django, além disso é possível observar que na tecnologia Testes em React  nenhum dos membros possuem conhecimento sobre ela.
 Ao final da Sprint 0, por conta do pareamento fica evidente que houve uma transmissão de conhecimento entre os membros, aumentando o conhecimento dos membros em certas tecnologias como, React e Redux, de acordo com o quadro abaixo:
 
-[[Imagens/knowledge_0.png]]
+[[Imagens/knowledge_rup.png]]
 
 ##### 2.1.5 Variabilidade de pontos de história
 
@@ -145,6 +145,7 @@ Para essa Sprint foi identificado:
 
 <p align = "justify">Na sprint 1, a porcentagem de linhas de código cobertas por testes aumentou para 44.6%, distribuída em 21 arquivos. No entanto, 10 tiveram cobertura abaixo de 50%.
 
+[[Imagens/coverage_1.png]]
 
 ##### 2.2.8 Tempo de ciclo para concluir uma Tarefa
 
@@ -189,11 +190,15 @@ Os dados dessa Sprint foram:
 ##### 2.3.2 Complexidade Ciclomática
 <p align = "justify">A Complexidade Ciclomática coletada da Sprint 2, totalizou 220, sendo este 30 arquivos, o qual é possível encontrar a complexidade de 0 a 65 nos arquivos.
 
+[[Imagens/cc_2.png]]
+
 ##### 2.3.3 CLOC
 <p align = "justify">Na Sprint 2 o total de linhas analisadas foi de 2669 sendo que deste total 91 linhas eram de comentário. Com isso podemos obter uma média de 29 linhas a cada linha de comentário presente no código.
 
 ##### 2.3.4 Nível de Conhecimento
 <p align = "justify">Nessa Sprint 2, a equipe começou a ter mais segurança em realizar teste, já que praticamente todos os membros conseguiram aumentar seu conhecimento sobre os testes. A tecnologia de Django não houve aumento, continuando ruim entre os membros de MMDS, conforme a imagem abaixo:
+
+[[Imagens/knowledge_2.png]]
 
 <p align = "justify">Quadro de conhecimento ao final da Sprint 2
 
@@ -212,10 +217,13 @@ Para essa Sprint foi identificado:
 ##### 2.3.6 Burndown
 <p align = "justify">Com o planejamento  de 40 pontos, a equipe entregou 27 pontos, pela primeira vez a equipe de desenvolvimento conseguiu entregar pontos durante a duração da sprint não apenas  no último dia da sprint, porém a entrega de pontos foi inferior a das sprints anteriores, o que indica que a equipe teve problemas com algumas histórias priorizadas para a sprint. 
 
+[[Imagens/burndown_2.png]]
 
 ##### 2.3.7 Cobertura de Testes automatizados
 
 <p align = "justify">Na sprint 2, a cobertura de testes passou para 46%, dividida em 29 arquivos, nos quais cinco tiveram cobertura abaixo de 50%.
+
+[[Imagens/coverage_2.png]]
 
 ##### 2.3.8 Tempo de ciclo para concluir uma Tarefa
 
@@ -263,13 +271,15 @@ Os dados dessa Sprint foram:
 ##### 2.4.2 Complexidade Ciclomática
 <p align = "justify">Na Sprint 3, coletou-se o total de 315 na Complexidade Ciclomática, sendo este subdividido em 41 métodos, os quais variam de 0 a 76 sua complexidade.
 
+[[Imagens/cc_3.png]]
+
 ##### 2.4.3 CLOC
 <p align = "justify">Na Sprint 3 o total de linhas analisadas foi de 3724 sendo que deste total 120 linhas eram de comentário. Com isso podemos obter uma média de 31 linhas a cada linha de comentário presente no código.
 
 ##### 2.4.4 Nível de Conhecimento
 <p align = "justify">Nessa Sprint, ocorreu um bom aumento de conhecimento em relação a Nuvem Cívica, dos membros que estavam ruim anteriormente. Além do aumento satisfatório de alguns membros em relação  React e Redux. Por decisão da equipe a tecnologia de django foi retirada por não estar sendo utlizada.
 
-
+[[Imagens/knowledge_3.png]]
 
 Quadro de conhecimento ao final da Sprint 3
 
@@ -287,9 +297,12 @@ Para essa Sprint foi identificado:
 ##### 2.4.6 Burndown
 <p align = "justify">Com o planejamento de  39 pontos para sprint, a equipe de desenvolvimento realizou a entrega de todos os pontos planejados, mas a deficiência existente quanto a produtividade continua evidente, ao qual a equipe realiza a queima dos pontos apenas no último dia de sprint.
 
+[[Imagens/burndown_3.png]]
 
 ##### 2.4.7 Cobertura de Testes automatizados
 <p align = "justify">Na sprint 3, a cobertura de testes aumentou para 50.1%, dividida em 40 arquivos. Destes arquivos, nove tiveram cobertura abaixo de 50%.
+
+[[Imagens/coverage_3.png]]
 
 ##### 2.4.8 Tempo de ciclo para concluir uma Tarefa
 
@@ -336,10 +349,13 @@ Os dados dessa Sprint foram:
 
 ##### 2.5.3 CLOC
 <p align = "justify">Na Sprint 4 o total de linhas analisadas foi de 6049 sendo que deste total 135 linhas eram de comentário. Com isso podemos obter uma média de 44 linhas a cada linha de comentário presente no código.
+
+[[Imagens/cc_4.png]]
     
 ##### 2.5.4 Nível de Conhecimento
 <p align = "justify">Nessa Sprint, não houve muita mudança no quadro em relação a Sprint passada, apenas dois membros aumentaram o nível de conhecimento em React e Nuvem Cívica.
 
+[[Imagens/knowledge_4.png]]
 
 Quadro de conhecimento ao final da Sprint 4
 
@@ -357,8 +373,12 @@ Para essa Sprint foi identificado:
 ##### 2.5.6 Burndown
 <p align = "justify">Com o planejamento de 41 pontos a equipe de desenvolvimento realiza a entrega de todos os pontos planejados, consegue melhorar o retrospecto de queima de pontos somente no último dia de sprint, demonstrando uma melhor produtividade, porém ainda a maior entrega dos pontos são entregue no último dia de sprint.
 
+[[Imagens/burndown_4.png]]
+
 ##### 2.5.7 Cobertura de Testes automatizados
 <p align = "justify">Na sprint 4, a cobertura de testes aumentou para 54.8%, dividida em 59 arquivos. Destes arquivos, 14 tiveram cobertura abaixo de 50%.
+
+[[Imagens/coverage_4.png]]
 
 ##### 2.5.8 Tempo de ciclo para concluir uma Tarefa
 
@@ -408,12 +428,15 @@ Os dados dessa Sprint foram:
 ##### 2.6.2 Complexidade Ciclomática
 <p align = "justify">Ao coletar a Complexidade Ciclomática na Sprint 5, obteve-se 574, distribuído em 67 arquivos, os quais a complexidade varia de 0 a 75.
 
+[[Imagens/cc_5.png]]
+
 ##### 2.6.3 CLOC
 <p align = "justify">Na Sprint 5 o total de linhas analisadas foi de 6636 sendo que deste total 143 linhas eram de comentário. Com isso podemos obter uma média de 46 linhas a cada linha de comentário presente no código.
 
 ##### 2.6.4 Nível de Conhecimento
 <p align = "justify">Nessa Sprint, alguns membros conseguiram aumentar o nível de conhecimento em testes, Rect, Redux e Nuvem Cívica. Porém dois membros não atingiram um nível de conhecimento mediano em Nuvem Cívica, assim como, um membro em relação a testes.
 
+[[Imagens/knowledge_5.png]]
 
 Quadro de conhecimento ao final da Sprint 5
 
@@ -433,10 +456,13 @@ Para essa Sprint foi identificado:
 ##### 2.6.6 Burndown
 <p align = "justify">Com o planejamento de 33 pontos, a equipe realiza uma entrega de 30 pontos ao final da sprint. A equipe volta a finalizar as histórias somente ao final da sprint.
 
+[[Imagens/burndown_5.png]]
 
 ##### 2.6.7 Cobertura de Testes automatizados
 
-<p align = "justify">A cobertura de código aumentou, indo para 59.2%. Desta cobertura, 13 arquivos estão abaixo de 50%.
+<p align = "justify">A cobertura de código aumentou, indo para 58.4%. Desta cobertura, 13 arquivos estão abaixo de 50%.
+
+[[Imagens/coverage_5.png]]
 
 ##### 2.6.8 Tempo de ciclo para concluir uma Tarefa
 
