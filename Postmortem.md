@@ -3,6 +3,7 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 |---|---|---|---|
 |04/12/2017 | 0.1 | Elaboração | Kamilla Costa |
+|09/12/2017 | 0.2 | Adição do tópico de aprendizado | Hugo Alves |
 
 ## Sumário
 [1. Introdução](#1introdução)  
