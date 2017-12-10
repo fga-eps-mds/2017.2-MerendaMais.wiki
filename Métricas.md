@@ -480,7 +480,7 @@ Os dados dessa Sprint foram:
 <p align = "justify">Observa-se que algumas atividades levam muitos dias, devido ao fato de que nesse cálculo de tempo em execução é levado em conta o tempo em que a atividade fica em espera para ser avaliada e aceita ou recusada no Pull Request aberto ao ser pré-concluída.</p>
 
 ##### 2.6.9 Funcionalidade Testadas e Entregues
-<p align = "justify">Na sprint 5, três funcionalidades foram entregues, e todas foram tentadas. Logo, na sprint, a porcentagem de funcionalidades testadas e entregues é de 100%.
+<p align = "justify">Na sprint 5, três funcionalidades foram entregues, e todas foram testadas. Logo, na sprint, a porcentagem de funcionalidades testadas e entregues é de 100%.
 
 |Histórias Planejadas|Status|Testada|
 |:--:|:--:|:--:|
@@ -496,6 +496,147 @@ Os dados dessa Sprint foram:
 <p align = "justify">A cobertura de testes na sprint 5 aumento assim como nas demais sprints, porém os mesmos problemas destacados em todas as sprints anteriores continuaram. As sugestões foram idênticas a das sprints passadas.
 <p align = "justify">Na sprint 5, todas as funcionalidades entregues foram testadas, de maneira que o domínio da equipe sobre os testes ficou evidente. </p>
 <p align = "justify">O número de comentários aumentou, porém ainda é baixa quantidade permanecendo assim os problemas anteriores de má distribuição, deixando o código com uma quantidade regular de comentários.</p>
+
+##### 2.7 Sprint 6
+
+##### 2.7.1 LOC por método
+<p align = "justify">Nesta Sprint, a quantidade de linhas de código (sem comentários e espaços, somente código escrito) foi de 7526, e a quantidade de funções no código foi de 560. Assim, a LOC por método é de aproximadamente 13 linhas (13.43).
+
+##### 2.7.2 Complexidade Ciclomática
+<p align = "justify">Ao coletar a Complexidade Ciclomática na Sprint 6, obteve-se 767, distribuído em 81 arquivos, com a complexidade variando de 0 a 78, entre os arquivos.
+
+[[Imagens/cc_6.png]]
+
+##### 2.7.3 CLOC
+<p align = "justify">Na Sprint 6, foram analisadas um total de 8709 linhas de código, sendo que deste total 154 linhas eram de comentário. Deste modo, é possível obter uma média de aproximadamente 57 linhas a cada linha de comentário presente no código.
+
+##### 2.7.4 Nível de Conhecimento
+<p align = "justify">Nessa sprint, alguns membros conseguiram aumentar o nível de conhecimento em Rect e Nuvem Cívica, e pela primeira vez um membro conseguiu o melhor nível de conhecimento em relação a uma tecnologia, no caso teste.
+
+[[Imagens/Sprint6/quadro_sprint_6.PNG]]
+
+Quadro de conhecimento ao final da Sprint 6
+
+##### 2.7.5 Variabilidade de pontos de história
+Para essa Sprint foi identificado:
+
+
+| História        | TS19 | TS20* | TS22 | US14 | US19* | US28 |
+| --------------- | :--:| :--: | :---: | :--: | :--: | :--: | 
+| Pontuação       |  8 |   3  |   2   |   8  |   13  |   13  |
+| Total Planejado |                   47            	    |
+| Total Concluído |                   31                    |
+
+*: Histórias não concluídas
+
+
+##### 2.7.6 Burndown
+<p align = "justify">Com o planejamento de 47 pontos, a equipe realiza uma entrega de 31 pontos ao final da sprint. A equipe finaliza as histórias novamente ao final da sprint, porém não finalizando duas histórias.
+
+[[Imagens/Sprint6/burndown_6.PNG]]
+
+##### 2.7.7 Cobertura de Testes automatizados
+
+<p align = "justify">A cobertura de código abaixou em relação a sprint passada, caindo para 55.7%. Desta cobertura, 18 arquivos estão abaixo de 50%.
+
+[[Imagens/coverage_6.png]]
+
+##### 2.7.8 Tempo de ciclo para concluir uma Tarefa
+
+Os dados dessa Sprint foram:
+
+| Tarefa        | Tempo em Execução (Dias) |
+| --------------- | :--: | 
+| US14 | 4 |
+| *US19 | 3 |
+| US28 | 5 |
+| *TS19 | 3 |
+| TS20 | 3 |
+| TS22 | 7 |
+
+<p align = "justify">Observa-se que algumas atividades levam muitos dias, devido ao fato de que nesse cálculo de tempo em execução é levado em conta o tempo em que a atividade fica em espera para ser avaliada e aceita ou recusada no Pull Request aberto ao ser pré-concluída.</p>
+
+##### 2.7.9 Funcionalidade Testadas e Entregues
+<p align = "justify">Na sprint 6, duas funcionalidades foram entregues, e apenas uma foi testada. Logo, na sprint, a porcentagem de funcionalidades testadas e entregues é de 50%.
+
+|Histórias Planejadas|Status|Testada|
+|:--:|:--:|:--:|
+|US14|Entregue|✓|
+|US28|Entregue|X|
+
+##### 2.7.10 Conclusão da Sprint
+<p align = "justify"></p>
+
+##### 2.8 Sprint 7
+
+##### 2.8.1 LOC por método
+<p align = "justify">Nesta Sprint, a quantidade de linhas de código (sem comentários e espaços, somente código escrito) foi de 9432, e a quantidade de funções no código foi de 725. Assim, a LOC por método é de aproximadamente 13 linhas (13.01).
+
+##### 2.8.2 Complexidade Ciclomática
+<p align = "justify">Ao coletar a Complexidade Ciclomática na Sprint 7, obteve-se 965, distribuído em 105 arquivos, com a complexidade variando de 0 a 78, entre os arquivos.
+
+[[Imagens/cc_7.png]]
+
+##### 2.8.3 CLOC
+<p align = "justify">Na Sprint 7, foram analisadas um total de 10885 linhas de código, sendo que deste total 177 linhas eram de comentário. Deste modo, é possível obter uma média de aproximadamente 61 linhas a cada linha de comentário presente no código.
+
+##### 2.8.4 Nível de Conhecimento
+<p align = "justify">Nessa sprint, não houve mudanças no nível de conhecimento dos membros em relação as tecnologias utilizadas.
+
+[[Imagens/Sprint7/quadro_sprint_7.PNG]]
+
+Quadro de conhecimento ao final da Sprint 7
+
+##### 2.8.5 Variabilidade de pontos de história
+Para essa Sprint foi identificado:
+
+
+| História     | US12* | US15 | US18 | US19 | US26* |
+| --------------- | :--:| :--: | :---: | :--: | :--:| 
+| Pontuação       |  13 |   5  |   5   |   13  |   8 |
+| Total Planejado |                   44            	    |
+| Total Concluído |                   23                    |
+
+*: Histórias não concluídas
+
+
+##### 2.8.6 Burndown
+<p align = "justify">Com o planejamento de 44 pontos, a equipe realiza uma entrega de apenas 23 pontos ao final da sprint. As histórias que foram entregues, a equipe só conseguiu finalizá-las somente ao final da sprint.
+
+[[Imagens/Sprint7/burndown_7.PNG]]
+
+##### 2.8.7 Cobertura de Testes automatizados
+
+<p align = "justify">A cobertura de código novamente deu uma diminuida se comparada com a sprint anterior, descendo para 53.8%. Desta cobertura, 27 arquivos estão abaixo de 50%.
+
+[[Imagens/coverage_7.png]]
+
+##### 2.8.8 Tempo de ciclo para concluir uma Tarefa
+
+Os dados dessa Sprint foram:
+
+| Tarefa        | Tempo em Execução (Dias) |
+| --------------- | :--: | 
+| *US12 | 2 |
+| US15 | 4 |
+| US18 | 5 |
+| US19 | 7 |
+| *US26 | 2 |
+
+<p align = "justify">Observa-se que algumas atividades levam muitos dias, devido ao fato de que nesse cálculo de tempo em execução é levado em conta o tempo em que a atividade fica em espera para ser avaliada e aceita ou recusada no Pull Request aberto ao ser pré-concluída. Porém as histórias que ficaram como divídas houve pouco tempo de execução</p>
+
+##### 2.8.9 Funcionalidade Testadas e Entregues
+<p align = "justify">Na sprint 7, três funcionalidades foram entregues, e duas foram testadas. Logo, na sprint, a porcentagem de funcionalidades testadas e entregues é de 66%.
+
+|Histórias Planejadas|Status|Testada|
+|:--:|:--:|:--:|
+|US18|Entregue|✓|
+|US19|Entregue|✓|
+|US15|Entregue|X|
+
+##### 2.7.10 Conclusão da Sprint
+<p align = "justify"></p>
+
 
 ### 3. Ferramentas
 
