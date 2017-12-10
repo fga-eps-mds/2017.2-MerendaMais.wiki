@@ -47,11 +47,13 @@
 ### **:white_check_mark: __Sprint__ 6** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-6)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-6)
+  * [:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas#27-sprint-6)
 ---
 
 ### **:white_check_mark: __Sprint__ 7** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-7)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-7)
+  * [:straight_ruler: Métricas](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/M%C3%A9tricas#28-sprint-7)
 ---
 
 ### **:arrows_clockwise: __Sprint__ 8** 
