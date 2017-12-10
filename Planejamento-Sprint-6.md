@@ -57,7 +57,7 @@
 
 ---
 
-<p align = "justify"><a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/21"><b>US19</b></a> - Eu, como conselheiro, desejo agendar uma reunião para realizar decisões acerca do CAE.</p>
+<p align = "justify"><a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/22"><b>US19</b></a> - Eu, como conselheiro, desejo agendar uma reunião para realizar decisões acerca do CAE.</p>
 
 ---
 
