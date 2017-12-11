@@ -19,6 +19,7 @@
 |27/09/2017 | 1.4 | Atualização da (seção 2) |Kamilla Costa|
 |06/12/2017 | 1.5 | Atualização da seção 3 |Gabriela Moraes|
 |06/12/2017 | 1.6| Atualização da seção 2, seção 5.1 e 5.2 |Kamilla Costa|
+|11/12/2017 | 1.7| Atualização da seção 2, seção 5.1 e 5.2 |Gabriela Moraes|
 
 # 1. Introdução
 
@@ -88,16 +89,9 @@ Este documento faz referência aos seguintes links e/ou documentos:
 -Qualidade.
 
 # 2. Representação da Arquitetura
-<p align = "justify"> A arquitetura do projeto que propomos seguirá o padrão Model, View e Controller.
-Utilizando este padrão, a Model corresponde a nuvem cívica utilizada e a View e a Controller ao React Native respectivamente.
+<p align = "justify"> A arquitetura do projeto que propomos consiste na utilização do React Native, uma biblioteca javascript no qual está sendo construído a interface da aplicação. Para uma melhor organização do projeto foi implementado o uso do Redux que é um framework JavaScript que funciona como um container de estados, gerenciando todos os estados da aplicação dividindo o projeto em: Store, Containers, Components, Actions e Reducers.
 
-* Model: É por onde se tem acesso ao banco de dados e arquivos, ou seja é a parte onde se encontra a lógica de negócios.
-
-* Controller: Responsável pelo fluxo da aplicação, recebendo requisições que foram solicitadas pelo usuário e enviando à Model e assim direcionando as respostas a View.
-
-* View: Responsável pela interface do usuário.
-
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/diagrama_arq.jpg)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/Diagrama_arquitetura_2.jpg)
 
 
 
@@ -146,15 +140,14 @@ Utilizando este padrão, a Model corresponde a nuvem cívica utilizada e a View 
 # 5. Visão Lógica
 
 ## 5.1. Visão Geral
-<p align = "justify">A aplicação é desenvolvida segundo a arquitetura MVC. Tal arquitetura prevê a estruturação do projeto em Model, View e Controller. Para este projeto criaremos um front-end utilizando a biblioteca React Native do JavaScript, e um back-end por meio da utilização da nuvem cívica como banco de dados para a aplicação, onde serão armazenados os dados gerados e de onde grande parte das informações serão recebidas.
-<p align = "justify">Dessa forma, a Model continua com sua estrutura intacta, definindo como os dados devem ser modelados, como os dados dos conselheiros, a estrutura dos agendamentos, relatórios e etc. a View (front-end) será desenvolvida em React Native, para que possa ser visualizada em dispositivos móveis, mais específico, Android e IOS, ficando responsável pela interface do usuário. A Controller ficará responsável pela comunicação e mediação.Ela receberá as requisições do usuário, provindas do front-end em React Native, e redirecionará para uma requisição na nuvem, tendo como retorno uma estrutura de dados compatível com a estrutura do React.
+<p align = "justify">Para este projeto criaremos um front-end utilizando a biblioteca React Native do JavaScript e fazendo uso do framework Redux para uma melhor organização de rotas e pastas do projeto, no qual se comunicará com a nuvem cívica que solicitará requisições ao banco de dados do TCU para a aplicação, onde serão armazenados os dados gerados e recebidas grande parte das informações solicitadas.
 
 
 [[Imagens/MVReact.png]]
 
 
 ## 5.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-[[Imagens/pacotes.png]]
+[[Imagens/Diagrama_arquitetura_1.jpg]]
 
 ## 5.3. Uso do Redux
 <p align = "justify">O Redux é um framework  JavaScript que funciona como um container de estados ou seja ele gerencia todos os estados da aplicação.
