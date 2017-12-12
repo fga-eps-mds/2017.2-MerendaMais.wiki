@@ -1,0 +1,11 @@
+Termos de Uso de Aplicativo e Política de Privacidade
+
+Ao clicar no botão "Concordo", o usuário se submete incondicionalmente às regras e condições deste Termo de Uso. As regras aqui descritas se aplicam ao uso do aplicativo Merenda+, disponibilizado pelo Tribunal de Contas da União em conjunto com a Universidade de Brasília, em dispositivos móveis. 
+
+O aplicativo Merenda+ permite que o usuário, conselheiro do PNAE (Programa Nacional de Alimentação Estudantil), realize suas atividades diárias de fiscalizações nas escolas de seu município. Para tal, o usuário deve dispor ao TCU seus dados pessoais (CPF, nome completo, telefone, estado e municípios onde mora, email e posição dentro do CAE). Para realizar a fiscalização, o usuário pode pesquisar pelas escolas de todo Brasil, selecionar uma que corresponda a seu lugar de atuação e convidar outros usuários para que compareçam no dia e data marcados para este evento. Além disso, o usuário conselheiro também pode convidar agendes da vigilância sanitária para realizar a fiscalização. 
+
+O Merenda+ poderá bloquear o acesso de usuários ao aplicativo sem prévio aviso quando verificar o uso inadequado que (i) viole as leis e regulamentos federais, estaduais e/ou municipais e (ii) contrarie as regras deste Termo de Uso. Todo e qualquer conteúdo publicado a partir do aplicativo é de exclusiva e integral responsabilidade do usuário. Ao compartilhar conteúdo, o usuário garante que ele não viola quaisquer direitos de terceiros ou leis vigentes e concorda em manter o Tribunal de Contas da União isento de quaisquer reclamações judiciais ou extrajudiciais de terceiros. 
+
+O Tribunal de Contas da União se reserva o direito de incluir, excluir ou alterar informações e funcionalidades do aplicativo, bem como suspendê-lo a qualquer momento, independentemente de prévio aviso ao usuário. Da mesma forma, poderá modificar este Termo de Uso. O usuário fica ciente que o aplicativo está disponível apenas 
+
+O TRIBUNAL DE CONTAS DA UNIÃO SE EXIME DE TODA E QUALQUER RESPONSABILIDADE PELOS DANOS E PREJUÍZOS DE QUALQUER NATUREZA QUE POSSAM DECORRER DO ACESSO, INTERCEPTAÇÃO, ELIMINAÇÃO, ALTERAÇÃO, MODIFICAÇÃO OU MANIPULAÇÃO, POR TERCEIROS NÃO AUTORIZADOS, DOS DADOS DO USUÁRIO DURANTE A UTILIZAÇÃO DO APLICATIVO. 
