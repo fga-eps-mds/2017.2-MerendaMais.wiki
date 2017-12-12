@@ -61,7 +61,7 @@
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-8)
 ---
 
-### **:arrows_clockwise: __stabilization Sprint__** 
+### **:arrows_clockwise: __Stabilization Sprint__** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-Stabilization)
   * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-Stabilization)
 ---
