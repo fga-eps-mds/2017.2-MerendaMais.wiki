@@ -10,8 +10,18 @@
 
 ### _Roadmap_
 
-<p align = "justify"> Com todas as histórias definidas, foi realizada a divisão do escopo planejado entre as _Sprints_ condizentes com o tempo do projeto. </p>
+#### Versão Inicial
+
+<p align = "justify"> Com todas as histórias definidas, foi realizada a divisão do escopo planejado entre as <i>Sprints</i> condizentes com o tempo do projeto. </p>
 
 [[Imagens/RoadMap.jpg]]
 
 <a href="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/RoadMap.jpg">Imagem Ampliada</a>
+
+#### Versão 4
+
+<p align = "justify"> Devido a conflitos de tempo e escopo, foi necessário renegociar e remodelar o RoadMap três vezes para se adaptar as mudanças acordadas, outros fatores que influenciaram nessa renegociação foram limitações da tecnologia utilizada, de modo que aumentou a complexidade de algumas funcionalidades da Aplicação. </p>
+
+[[Imagens/RoadMap_v4.jpg]]
+
+<a href="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-MerendaMais/Imagens/RoadMap_v4.jpg">Imagem Ampliada</a>
