@@ -40,8 +40,8 @@ Quadro de conhecimento ao final da Sprint.
 
 ## 2. Análise do _Scrum Master_
 
-<p align = "justify">O final dessa Sprint só não foi 100% satisfatório devido as refatorações que tiveram de acontecer fora do prazo para que algumas funcionalidades fossem entregues, fazendo com que histórias não fossem entregues. </p>
+<p align = "justify">O final dessa Sprint só não foi 100% satisfatório devido as refatorações que tiveram de acontecer fora do prazo para que algumas funcionalidades fossem entregues, fazendo com que histórias não fossem entregues. Vale ressaltar que a </b>US20</b> foi concluída em outra Sprint através de uma história que englobou seu escopo.</p>
 
 <p align = "justify">A história a respeito de receber notificações - <b>US15</b> - se tornou uma dívida da Release, e a história técnica - <b>TS20</b> - novamente não foi concluída, sendo deixada para a Sprint de estabilização. A <b>TS23</b> não foi desenvolvida devido a conflitos com requisitos e foi deixada para que fosse discutida com o cliente posteriormente, como foi uma história simples, não apresentou grande impacto no projeto.</p>
 
-<p align = "justify">Com a Sprint estendida em alguns dias, grande parte do fluxo do principal do App ficou estável - atingindo o objetivo principal da Sprint -, de forma que algumas refatorações planejadas para a Sprint de Estabilização foram aplicadas já em tempo da Sprint 8. Com isso, a próxima Sprint foi considerada iniciada antes desta acabar de fato.</p>
+<p align = "justify">Com a Sprint estendida em alguns dias, grande parte do fluxo do principal do App ficou estável - atingindo o objetivo principal da Sprint e finalizando as duas maiores dívidas herdadas -, de forma que algumas refatorações planejadas para a Sprint de Estabilização foram aplicadas já em tempo da Sprint 8. Com isso, a próxima Sprint foi considerada iniciada antes desta acabar de fato.</p>
