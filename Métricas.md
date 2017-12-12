@@ -89,7 +89,7 @@ Os dados dessa Sprint foram:
 
 <p align = "justify">A complexidade ciclomática na sprint 0 está moderada em três arquivos, o que indica que as histórias de refatoração realizadas pela equipe não foram efetivas neste ponto.
 <p align = "justify">A equipe deve dar atenção maior nas refatorações futuras para estes arquivos, já que eles já iniciam a fase ágil num estado de atenção quanto a esta métrica. 
-<p align = "justify">Com base no quadro de conhecimento existem é constatado que a equipe não sabe como realizar testes automatizados, já que apenas um membro possui um conhecimento dessa tecnologia, e ela ainda é rasa.
+<p align = "justify">Com base no quadro de conhecimento é constatado que a equipe não sabe como realizar testes automatizados, já que apenas um membro possui um conhecimento dessa tecnologia, e ela ainda é rasa.
 <p align = "justify">A equipe de MDS não tem conhecimento sobre a tecnologia Django. Todo o conhecimento da tecnologia está concentrado nos integrantes de GPP. Em contrapartida, todos o conhecimento do Redux, vital para a arquitetura do projeto, está concentrado nos integrantes de MDS, assim como o conhecimento sobre React, o que indica uma integração ruim na equipe e a não-efetividade de pareamentos.
 <p align = "justify">A equipe deve aumentar a efetividade dos pareamentos, para que o conhecimento entre os membros  seja nivelado.
 <p align = "justify">Outra atitude necessária é realizar um estudo mais focado em testes. Como os testes são vitais para a manutenibilidade do código, foi recomendada a realização de uma nova spike de testes, para que a equipe possa, de fato, aprender como essa tecnologia funciona.
@@ -503,7 +503,7 @@ Os dados dessa Sprint foram:
 <p align = "justify">Nesta Sprint, a quantidade de linhas de código (sem comentários e espaços, somente código escrito) foi de 7526, e a quantidade de funções no código foi de 560. Assim, a LOC por método é de aproximadamente 13 linhas (13.43).
 
 ##### 2.7.2 Complexidade Ciclomática
-<p align = "justify">Ao coletar a Complexidade Ciclomática na Sprint 6, obteve-se 767, distribuído em 81 arquivos, com a complexidade variando de 0 a 78, entre os arquivos.
+<p align = "justify">Ao coletar a Complexidade Ciclomática na Sprint 6, obteve-se 767, distribuído em 81 arquivos, com a complexidade variando de 0 a 78 entre os arquivos.
 
 [[Imagens/cc_6.png]]
 
@@ -511,7 +511,7 @@ Os dados dessa Sprint foram:
 <p align = "justify">Na Sprint 6, foram analisadas um total de 8709 linhas de código, sendo que deste total 154 linhas eram de comentário. Deste modo, é possível obter uma média de aproximadamente 57 linhas a cada linha de comentário presente no código.
 
 ##### 2.7.4 Nível de Conhecimento
-<p align = "justify">Nessa sprint, alguns membros conseguiram aumentar o nível de conhecimento em Rect e Nuvem Cívica, e pela primeira vez um membro conseguiu o melhor nível de conhecimento em relação a uma tecnologia, no caso teste.
+<p align = "justify">Nessa sprint, alguns membros conseguiram aumentar o nível de conhecimento em React e Nuvem Cívica, e pela primeira vez um membro conseguiu o melhor nível de conhecimento em relação a uma tecnologia, no caso teste.
 
 [[Imagens/Sprint6/quadro_sprint_6.PNG]]
 
@@ -565,7 +565,13 @@ Os dados dessa Sprint foram:
 |US28|Entregue|X|
 
 ##### 2.7.10 Conclusão da Sprint
-<p align = "justify"></p>
+<p align = "justify">A complexidade geral do projeto aumentou novamente, o que só evidencia os aspectos tratados em relação a equipe de projeto em sprints anteriores. O arquivo de mais criticidade continuou da mesma forma, porém outro arquivo se igualou em criticidade.</p>
+<p align = "justify">Na sprint 6 houve melhorias no quadro de conhecimento quanto a nuvem cívica e ao react, além disso, o nível conhecimento, em relação aos testes, de um dos membros chegou ao nível máximo. Apesar do conhecimento dos membros já estarem em um nível mediano, a sugestão da equipe de medição foi continuar progredindo nas tecnologias, que são os testes, a Nuvem Cívica e o redux.</p>
+<p align = "justify">Nesta sprint o burndown continuou ruim, assim como na sprint passada, o que torna difícil a análise do progresso da equipe em relação às atividades da sprint. Apesar da equipe ter granularizado as histórias na sprint passada, nessa sprint 6 não ocorreu mesmo, talvez pelo fato da entrega do projeto estar próxima, mas mesmo assim não foram entregues antes do fim da sprint. Por conta disso, a análise da equipe de medição se focou na equipe em si, que não realizou o desenvolvimento do código até a metade da sprint, o que fez com que o tempo para a realização das histórias fosse muito curto.</p>
+<p align = "justify">A sugestão da equipe de medição foi, então, para que a equipe de projeto realizasse os inícios das atividades da sprint o quanto antes, de maneira que as histórias possam ser concluídas gradualmente.</p>
+<p align = "justify">A cobertura de testes na sprint 6 diminuiu. Assim como nas sprints anteriores, os mesmos problemas destacados continuaram. As sugestões foram idênticas a das sprints passadas.</p>
+<p align = "justify">Na sprint 6, das duas funcionalidades entregues, só uma foi testada, de maneira que mesmo o domínio da equipe sobre os testes tenha se elevado não se refletiu na entrega das funcionalidades. </p>
+<p align = "justify">O número de comentários aumentou, porém ainda é baixa quantidade permanecendo assim os problemas anteriores de má distribuição, deixando o código com uma quantidade regular de comentários.</p>
 
 ##### 2.8 Sprint 7
 
@@ -607,7 +613,7 @@ Para essa Sprint foi identificado:
 
 ##### 2.8.7 Cobertura de Testes automatizados
 
-<p align = "justify">A cobertura de código novamente deu uma diminuida se comparada com a sprint anterior, descendo para 53.8%. Desta cobertura, 27 arquivos estão abaixo de 50%.
+<p align = "justify">A cobertura de código novamente deu uma diminuída se comparada com a sprint anterior, descendo para 53.8%. Desta cobertura, 27 arquivos estão abaixo de 50%.
 
 [[Imagens/coverage_7.png]]
 
@@ -635,7 +641,12 @@ Os dados dessa Sprint foram:
 |US15|Entregue|X|
 
 ##### 2.7.10 Conclusão da Sprint
-<p align = "justify"></p>
+<p align = "justify">A complexidade geral do projeto aumentou novamente. Os arquivos com mais criticidade continuaram da mesma forma, porém alguns arquivos diminuíram a complexidade, mas ainda continuam com risco alto.</p>
+<p align = "justify">Nessa sprint 7 não houve melhorias no quadro de conhecimento.
+<p align = "justify">Nesta sprint o burndown foi o pior de todos, pois das duas funcionalidades que não foram entregues possuíam quase metade das pontuação planejada para a sprint. Novamente, as funcionalidade que foram entregues só foram concluídas ao fim da sprint. Por conta disso, a análise da equipe de medição, observou que as histórias que não foram concluídas, houveram poucos dias de desenvolvimento dedicados à elas, talvez por estar no fim do semestre letivo, já as histórias que foram concluídas é possível notar que houve tempo mediano no desenvolvimento.
+<p align = "justify">A cobertura de testes na sprint 7, assim como na anterior, diminuiu. Deste modo, os mesmos problemas destacados continuaram. As sugestões foram idênticas a das sprints passadas.
+<p align = "justify">Na sprint 7, das três funcionalidades entregues duas foram testadas, de maneira que a equipe possui domínio sobre teste porém devido ao pouco tempo dedicado ao desenvolvimento prejudicou nesse quesito. </p>
+<p align = "justify">O número de comentários aumentou, porém a quantidade ainda é baixa permanecendo assim os problemas anteriores de má distribuição, deixando o código com uma quantidade regular de comentários.</p>
 
 
 ### 3. Ferramentas
