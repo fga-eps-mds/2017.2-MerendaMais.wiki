@@ -18,13 +18,15 @@
 
 [2. Planejamento das Histórias](#2-planejamento-das-historias)
 
-[3. Histórias da _Sprint_](#3-histórias-da-sprint)  
+[3. Replanejamento Estratégico](#3-replanejamento-estratégico)
 
-- [3.1. Histórias Planejadas](#31-histórias-planejadas)  
+[4. Histórias da _Sprint_](#4-histórias-da-sprint)  
 
-- [3.2. Dívidas Técnicas](#32-dívidas-técnicas)  
+  * [4.1. Planejadas](#41-planejadas)
 
-- [3.3. Histórias Adicionais](#33-histórias-adicionais)  
+  * [4.2. Dívidas Técnicas](#42-dívidas-técnicas)
+
+  * [4.3. Histórias Adicionais](#43-histórias-adicionais)  
 
 -------
 
