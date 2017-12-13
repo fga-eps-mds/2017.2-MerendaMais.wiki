@@ -4,6 +4,8 @@
 |---|---|---|---|
 |04/12/2017 | 0.1 | Elaboração | Kamilla Costa |
 |09/12/2017 | 0.2 | Adição do tópico de aprendizado | Hugo Alves |
+|13/12/2017 | 0.3 | Modificação do tópico de Aprendizado | Roger Lenke |
+
 
 ## Sumário
 [1. Introdução](#1introdução)  
