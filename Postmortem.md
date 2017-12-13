@@ -46,7 +46,8 @@
 * Estudo de uma tecnologia em ascensão.
 
 # 5. Recomendações
-* O Git por si só é o suficiente para fazer a organização e comunicação do projeto. Planilha só pra gerar gráfico, isso se for necessário.
+* O Git por si só é o suficiente para fazer a organização e comunicação do projeto. Milestones, épicos, issues, projects. Explore tudo isso. O git até gera os gráficos standard (velocity e burndown) pra você.
+* O burndown é medida de progresso. Isso significa que não adianta ter uma história de dois mil pontos: se ela for entregue, você só vai entregar no final e ninguém nunca vai poder saber o progresso dela. QUEBRE AS HISTÓRIAS.
 * Issues são fundamentais, e são uma excelente ferramenta caso a equipe esteja engajada em utilizá-las.
 * USE LABELS.
 * Se sua linguagem/projeto dá ferramentas conhecidas e fáceis para realizar a medição do projeto, faça isso. Vale a pena e seu projeto vai ser muito coerente.
