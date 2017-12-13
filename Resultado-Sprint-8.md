@@ -38,7 +38,22 @@ Quadro de conhecimento ao final da Sprint.
 
 [[Imagens/Sprint8/quadro_sprint_8.PNG]]
 
-## 2. Análise do _Scrum Master_
+## 2. Evm
+
+### 2.1 Dados
+[[Imagens/Evm/Custo_8.png]]
+
+### 2.2 Gráficos
+[[Imagens/Evm/Evm_8.png]]
+[[Imagens/Evm/Variacao_8.png]]
+[[Imagens/Evm/Indice_8.png]]
+
+### 2.3 Análise da EVM
+<p align = "justify">Nessa última <i>Sprint</i> a equipe conseguiu agregar mais do que foi planejado, o que acabou resultando em uma leve melhora no valor agregado em relação ao planejado e real, porém ao final da release a equipe não conseguiu entregar tudo o que foi planejado. Deste modo o valor agregado não conseguiu se igualar ao planejado e real.</p>
+
+<p align = "justify">Quanto aos índices, é possível observar que a Variação de custo ultrapassou o valor de zero, assim como o Despenho que superou o valor de 1, devido a entrega das histórias ser maior do que o planejado para a <i>Sprint</i>.</p>
+
+## 3. Análise do _Scrum Master_
 
 <p align = "justify">O final dessa Sprint só não foi 100% satisfatório devido as refatorações que tiveram de acontecer fora do prazo para que algumas funcionalidades fossem entregues, fazendo com que histórias não fossem entregues. Vale ressaltar que a </b>US20</b> foi concluída em outra Sprint através de uma história que englobou seu escopo.</p>
 
