@@ -38,7 +38,20 @@ Quadro de conhecimento ao final da Sprint.
 
 [[Imagens/quadro_sprint_0.PNG]]
 
-## 2. Análise do _Scrum Master_
+## 2. Evm
+
+### 2.1 Dados
+[[Imagens/Evm/Custo_0.png]]
+
+### 2.2 Gráficos
+[[Imagens/Evm/Evm_0.png]]
+[[Imagens/Evm/Variacao_0.png]]
+[[Imagens/Evm/Indice_0.png]]
+
+### 2.3 Análise da EVM
+<p align = "justify">Infelizmente essa <i>Sprint</i> 0 pecou um pouco em relação aos custos. Tal déficit no valor agregado em relação ao acumulado e ao real foi ocasionado pela história técnica não entregue. E isso afetou diretamente os índices de variação e os índices de desempenho, deixando ambos abaixo do que era esperado.</p>
+
+## 3. Análise do _Scrum Master_
 
 <p align = "justify"> A equipe foi capaz de realizar os rituais propostos para o <i>scrum</i>, de maneira que o planejamento, a revisão e a retrospectiva tiveram suas funções cumpridas. É importante evidenciar, no entanto, que a revisão não foi tão importante, já que a maioria das histórias estava relacionada a refatoração do código, o que ocasionou nas mesmas tasks para todas as histórias. </p>
 
