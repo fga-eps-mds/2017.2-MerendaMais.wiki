@@ -2,7 +2,7 @@
 
 <p align = "justify">Para a utilização da EVM(Earned Value Management) na metodologia ágil foi necessário a realização de algumas adaptações, se comparado a EVM utilizado na metologia tradicional. Uma dessas adaptações é a utilização de pontos de história para o calculo de esforço, diferente de horas trabalhadas utilizadas na metodologia da <i>Release I</i>.</p>
 
-<p align = "justify">Ao início da <i>Release II</i>, os planejamentos e a priorização das histórias, que seriam desenvolvidas na <i>Sprint</i>, era, feitos <i>Just-In-Time</i></p>. 
+<p align = "justify">Ao início da <i>Release II</i>, os planejamentos e a priorização das histórias, que seriam desenvolvidas na <i>Sprint</i>, eram feitos <i>Just-In-Time</i>.</p> 
 
 <p align = "justify">Posteriormente, entre as <i>Sprint</i> quatro e cinco foi construído um <i>Roadmap</i> para informar a cliente das histórias planejadas até o final da <i>Release</i>, ou seja, uma visão geral do projeto. A partir da concepção do <i>Roadmap</i>, a equipe ainda continuou a utilizar o planejamento <i>Just-In-Time</i>, mas consultando o <i>Roadmap</i> fazendo alterações caso necessário.</p>
 
