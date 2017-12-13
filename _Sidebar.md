@@ -3,6 +3,7 @@
 * [:notebook: Postmortem](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Postmortem)  
 * [:cloud: Contribuição com a Nuvem Cívica](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Contribui%C3%A7%C3%A3o-com-a-Nuvem-C%C3%ADvica)
 * [:video_camera: Vídeo do aplicativo para a Release 2](https://youtu.be/hTZtxCQACKY)
+* [ :chart_with_upwards_trend: Earned Value Management](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Earned-Value-Management)
 
 ## **:gift: _Release_ 2** 
 
@@ -64,7 +65,7 @@
 
 ### **:white_check_mark: __Stabilization Sprint__** 
   * [:pencil2: Planejamento](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Planejamento-Sprint-Stabilization)
-  * :pushpin: Resultados
+  * [:pushpin: Resultados](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Resultado-Sprint-Stabilization)
 ---
 
 ## **:gift: _Release_ 1**
