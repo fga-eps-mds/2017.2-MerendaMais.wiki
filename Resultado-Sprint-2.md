@@ -39,7 +39,22 @@ Quadro de conhecimento ao final da Sprint.
 
 [[Imagens/quadro_sprint_2.PNG]]
 
-## 2. Análise do _Scrum Master_
+## 2. Evm
+
+### 2.1 Dados
+[[Imagens/Evm/Custo_2.png]]
+
+### 2.2 Gráficos
+[[Imagens/Evm/Evm_2.png]]
+[[Imagens/Evm/Variacao_2.png]]
+[[Imagens/Evm/Indice_2.png]]
+
+### 2.3 Análise da EVM
+<p align = "justify">Ao término dessa <i>Sprint</i> é possível observar, novamente, nos indicadores da EVM, um déficit no valor agregado, pelo fato de uma das histórias planejadas não ter sido concluída.</p>
+
+<p align = "justify">Já na Variação de Prazo e no Índice de Desempenho, ambos ficaram abaixo do ideal. Desta forma é possivel observar que a equipe está atrasada em relação ao prazo do projeto. </p>
+
+## 3. Análise do _Scrum Master_
 
 <p align = "justify"> A sprint foi finalizada com sucesso, com todos os rituais sendo realizados e com a maioria das histórias sendo completadas. Essa foi a  sprint onde a realização de testes foi efetuada para histórias anteriores, o que aumentou o entendimento de testes por parte da equipe e também a qualidade das histórias em geral. No entanto, algumas estruturas são dependentes da disponibilidade da Nuvem Cívica, e, portanto, não foram testadas.</p>
 
