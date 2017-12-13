@@ -38,7 +38,22 @@ Quadro de conhecimento ao final da Sprint.
 
 [[Imagens/Sprint3/quadro_sprint_3.png]]
 
-## 2. Análise do _Scrum Master_
+## 2. Evm
+
+### 2.1 Dados
+[[Imagens/Evm/Custo_3.png]]
+
+### 2.2 Gráficos
+[[Imagens/Evm/Evm_3.png]]
+[[Imagens/Evm/Variacao_3.png]]
+[[Imagens/Evm/Indice_3.png]]
+
+### 2.3 Análise da EVM
+Nessa <i>Sprint</i>, os resultados foram bem animadores se comparados aos da <i>Sprint</i> anterior, pois todas as histórias planejadas foram concluídas, além da divida da <i>Sprint</i> passada. Dessa forma, ao final da <i>Sprint</i>, o valor agregado, o custo real e o valor planejado ficaram iguais. </p>
+
+<p align = "justify">Já em relação aos índices, houve uma melhoria, devido a conclusão de todas as histórias planejadas e da dívida técnica. Dessa forma, os índices de variação de custos ficaram possitivos, já os índices de desempenho ultrapassaram o valor de 1, mostrando que a equipe se esforçou para entregar todas as histórias.</p>
+
+## 3. Análise do _Scrum Master_
 
 <p align = "justify"> A sprint foi finalizada com sucesso, com todos os rituais sendo realizados e com todas as histórias planejadas concluídas, incluindo a dívida herdada da Sprint anterior. O maior objetivo da Sprint foi cumprido, de modo que todos os integrantes da equipe obtiveram contato com a Nuvem Cívica e o cadastro foi completamente transferido para o App Cívico.</p>
 
