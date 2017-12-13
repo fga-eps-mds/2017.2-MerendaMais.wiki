@@ -38,7 +38,20 @@ Quadro de conhecimento ao final da Sprint.
 
 [[Imagens/Sprint4/quadro_sprint_4.PNG]]
 
-## 2. Análise do _Scrum Master_
+## 2. Evm
+
+### 2.1 Dados
+[[Imagens/Evm/Custo_4.png]]
+
+### 2.2 Gráficos
+[[Imagens/Evm/Evm_4.png]]
+[[Imagens/Evm/Variacao_4.png]]
+[[Imagens/Evm/Indice_4.png]]
+
+### 2.3 Análise da EVM
+<p align = "justify">Como não houve pontos adicionados e foram entregues todos os planejados, o valor agregado está igual ao custo real. Não houve variação de custo ou de prazo, pois os indicadores CPI e SPI possuem valor igual à 1. O gráfico que indica as variações se estabilizou em zero, assim como gráfico que indica o CPI e SPI que se estabilizou em 1. Portanto, tudo o que foi planejado foi entregue dentro do prazo proposto.</p>
+
+## 3. Análise do _Scrum Master_
 
 <p align = "justify">Para essa sprint, todas as histórias foram finalizadas no prazo, e por terem sido priorizadas algumas histórias mais simples, algumas delas foram terminadas no meio da sprint e por isso o gráfico do Burndown ficou em pouco melhor. A entrega completa dessas histórias também aconteceu devido ao amadurecimento contínuo da equipe que está acontecendo no decorrer do projeto.</p>
 
