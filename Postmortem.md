@@ -36,7 +36,7 @@
 * Falta de conhecimento prévio da linguagem.
 * Falta de conhecimento prévio sobre uso da nuvem cívica.
 * Problemas com relação ao uso da API como back-end do projeto.  
-* Alguns membros trollaram em algumas sprints específicos.
+* Alguns membros trollaram em algumas sprints específicas.
 * Reuniões longas e cansativas.
 
 # 4. Aprendizado
