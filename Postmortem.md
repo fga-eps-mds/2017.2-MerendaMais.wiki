@@ -4,8 +4,6 @@
 |---|---|---|---|
 |04/12/2017 | 0.1 | Elaboração | Kamilla Costa |
 |09/12/2017 | 0.2 | Adição do tópico de aprendizado | Hugo Alves |
-|13/12/2017 | 0.3 | Modificação do tópico de Aprendizado | Roger Lenke |
-
 
 ## Sumário
 [1. Introdução](#1introdução)  
@@ -35,19 +33,9 @@
 * Falta de conhecimento prévio da linguagem.
 * Falta de conhecimento prévio sobre uso da nuvem cívica.
 * Problemas com relação ao uso da API como back-end do projeto.  
-* Controle de qualidade ridículo.
-* Demora na coleta das métricas.
-* Descaso com os arquivos de métricas ruins.
-* Falta de rigor em relação ao que é "pronto", e a quando devem ser feitas as integrações.
-* Famoso go horse em algumas sprints.
-* Reuniões extremamente longas.
 
-# 4. Aprendizado/Recomendações
-* O Git por si só é o suficiente para fazer a organização e comunicação do projeto. Planilha só pra gerar gráfico, isso se for necessário.
-* Issues são fundamentais, e são uma excelente ferramenta caso a equipe esteja engajada em utilizá-las.
-* USE LABELS.
+# 4. Aprendizado
+* Utilizar o Git também como uma ferramenta de comunicação e organização.
+* Issues são fundamentais.
 * [Contribuição com a Nuvem Cívica.](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Contribui%C3%A7%C3%A3o-com-a-Nuvem-C%C3%ADvica)
-* Se sua linguagem/projeto dá ferramentas conhecidas e fáceis para realizar a medição do projeto, faça isso. Vale a pena e seu projeto vai ser muito coerente.
-* Seja rigoroso quanto as datas de entrega e em como os merges devem ser feitos. Parece ruim quando você não entrega algo na sprint, mas bagunçar o planejamento prejudica muito lá na frente.
-* Se você tiver um cliente, e ele for engajado, abuse disso. Se comunique com ele O TEMPO INTEIRO. O fato do cliente estar ciente do que você está fazendo dá segurança, tanto pra você quanto pra ele.
-* Se você for Scrum Master, seja Scrum Master direito. Controle o tempo dos rituais, pra não desgastar sua equipe. Não existe ninguém que goste de reuniões de cinco horas.
+* Estudo de uma tecnologia em ascensão.
