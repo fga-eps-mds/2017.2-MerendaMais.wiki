@@ -38,7 +38,20 @@ Quadro de conhecimento ao final da Sprint.
 
 [[Imagens/Sprint7/quadro_sprint_7.PNG]]
 
-## 2. Análise do _Scrum Master_
+## 2. Evm
+
+### 2.1 Dados
+[[Imagens/Evm/Custo_7.png]]
+
+### 2.2 Gráficos
+[[Imagens/Evm/Evm_7.png]]
+[[Imagens/Evm/Variacao_7.png]]
+[[Imagens/Evm/Indice_7.png]]
+
+### 2.3 Análise da EVM
+<p align = "justify">Novamente o valor agregado continua abaixo do desejado assim como nas duas <i>Sprint</i> anteriores. Os índices de Variação de Custo e de Desempenho estabilizaram, mas de forma negativa, ou seja abaixo do ideal. Todo esse atraso de prazo se deve ao fato de duas histórias planejadas não terem sido entregues, porém a dívida da <i>Sprint</i> passada foi concluída.</p>
+
+## 3. Análise do _Scrum Master_
 
 <p align = "justify">Esta com certeza foi a prior sprint do time. Diversas histórias não foram concluídas e, no geral, a qualidade do código desenvolvido pela equipe caiu consideravelmente. Existem muitos fatores que contribuem para isso, como a chegada do final do semestre letivo, que é evidenciada por vários integrandes na retrospectiva. </p>
 
