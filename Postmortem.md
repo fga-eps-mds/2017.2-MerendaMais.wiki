@@ -4,10 +4,10 @@
 |---|---|---|---|
 |04/12/2017 | 0.1 | Elaboração | Kamilla Costa |
 |09/12/2017 | 0.2 | Adição do tópico de aprendizado | Hugo Alves |
-|13/12/2017 | 0.3 | Adição do tópico de recomendações | Hugo Alves |
+|13/12/2017 | 0.3 | Adição do tópico de recomendações | Roger Lenke |
 
 ## Sumário
-[1. Introdução](#1introdução)  
+[1. Introdução](#1-introdução)  
  
 [2. Pontos Fortes](#2-pontos-fortes)  
   
@@ -36,6 +36,8 @@
 * Falta de conhecimento prévio da linguagem.
 * Falta de conhecimento prévio sobre uso da nuvem cívica.
 * Problemas com relação ao uso da API como back-end do projeto.  
+* Alguns membros trollaram em algumas sprints específicos.
+* Reuniões longas e cansativas.
 
 # 4. Aprendizado
 * Utilizar o Git também como uma ferramenta de comunicação e organização.
