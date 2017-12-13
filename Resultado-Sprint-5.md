@@ -38,7 +38,20 @@ Quadro de conhecimento ao final da Sprint.
 
 [[Imagens/Sprint5/quadro_sprint_5.PNG]]
 
-## 2. Análise do _Scrum Master_
+## 2. Evm
+
+### 2.1 Dados
+[[Imagens/Evm/Custo_5.png]]
+
+### 2.2 Gráficos
+[[Imagens/Evm/Evm_5.png]]
+[[Imagens/Evm/Variacao_5.png]]
+[[Imagens/Evm/Indice_5.png]]
+
+### 2.3 Análise da EVM
+<p align = "justify">Nessa <i>Sprint</i> houve um pequeno déficit no valor agregados, pois uma das histórias não foi concluída. Esse déficit acabou fazendo com que o valor agregado ficasse um pouco abaixo do esperado, assim como o índice de Variação de Custo e o índice de Desempenho.</p>
+
+## 3. Análise do _Scrum Master_
 
 <p align = "justify"> A Sprint foi finalizada com sucesso, com todos os rituais sendo realizados, contudo uma das histórias planejadas - <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/43"><b>TS20</b></a> - não foi concluída. Apesar disso, o maior objetivo da Sprint foi cumprido, de modo que as funcionalidades que formavam o agendamento de uma fiscalização foram completamente concluídas, fazendo com que o agendamento, agora, possa ser feito completamente. </p>
 
