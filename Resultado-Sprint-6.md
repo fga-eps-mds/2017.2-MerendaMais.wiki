@@ -38,7 +38,22 @@ Quadro de conhecimento ao final da Sprint.
 
 [[Imagens/Sprint6/quadro_sprint_6.PNG]]
 
-## 2. Análise do _Scrum Master_
+## 2. Evm
+
+### 2.1 Dados
+[[Imagens/Evm/Custo_6.png]]
+
+### 2.2 Gráficos
+[[Imagens/Evm/Evm_6.png]]
+[[Imagens/Evm/Variacao_6.png]]
+[[Imagens/Evm/Indice_6.png]]
+
+### 2.3 Análise da EVM
+<p align = "justify">Infelizmente nessa <i>Sprint</i> o valor agregado voltou a cair. Assim como os índices de Variação de Custo e de Desempenho. Isso se deve ao fato de uma história não ter sido entregue além da dívida da <i>Sprint</i> passada que também não foi concluída.</p>
+
+<p align = "justify">Deste modo, fica evidente que a equipe está atrasada em relação ao prazo do projeto.</p>
+
+## 3. Análise do _Scrum Master_
 
 <p align = "justify"> A Sprint foi finalizada com sucesso, com todos os rituais sendo realizados, contudo uma das histórias planejadas - <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/22"><b>US19</b></a> - não foi concluída. Apesar disso, um dos objetivos da Sprint foi cumprido, de modo que a história mais crítica - <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais/issues/116"><b>US28</b></a> -, que envolve o início de uma fiscalização, foi concluída com sucesso, permitindo que a história responsável pelo término da fiscalização fosse priorizada mais cedo. </p>
 
