@@ -40,7 +40,22 @@ Quadro de conhecimento ao final da Sprint 1.
 
 [[Imagens/Sprint1/quadro_sprint_1.png]]
 
-## 2. Análise do _Scrum Master_
+## 2. Evm
+
+### 2.1 Dados
+[[Imagens/Evm/Custo_1.png]]
+
+### 2.2 Gráficos
+[[Imagens/Evm/Evm_1.png]]
+[[Imagens/Evm/Variacao_1.png]]
+[[Imagens/Evm/Indice_1.png]]
+
+### 2.3 Análise da EVM
+<p align = "justify">Nessa <i>Sprint</i>, os resultados foram bem animadores se comparados aos da <i>Sprint</i> anterior, pois todas as histórias planejadas foram concluídas, assim como a divida da <i>Sprint</i> passada. Dessa forma, o valor agregado ultrapassou o valor real, fazendo com que, ao final da <i>Sprint</i>, o valor agregado, o custo real e o valor planejado ficassem iguais. </p>
+
+<p align = "justify">Já em relação aos índices, eles tiveram uma melhoria, tanto na variação de custos quanto nos índices de desempenho, pois ambos ficaram positivos.</p>
+
+## 3. Análise do _Scrum Master_
 
 <p align = "justify"> Os resultados foram bem produtivos, pois todas as histórias planejadas foram concluídas, incluindo a dívida da <i>sprint</i> passada. Além disso, um dos pontos negativos apontados na <i>sprint</i> 0 era em relação a dificuldade de se aplicar os testes, porém como nessa <i>sprint</i> foram alocados mais recursos para a realização da nova <i>spike</i> de teste, houve um avanço significativo em relação aos testes, isso se deve pelo empenho da equipe em buscar especialistas no assunto.</p>
 
