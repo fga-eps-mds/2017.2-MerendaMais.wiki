@@ -2,7 +2,7 @@
 
 * [:notebook: Postmortem](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Postmortem)  
 * [:cloud: Contribuição com a Nuvem Cívica](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Contribui%C3%A7%C3%A3o-com-a-Nuvem-C%C3%ADvica)
-* [:video_camera: Vídeo do aplicativo para a Release](https://youtu.be/hTZtxCQACKY)
+* [:video_camera: Vídeo do aplicativo para a Release 2](https://youtu.be/hTZtxCQACKY)
 
 ## **:gift: _Release_ 2** 
 
