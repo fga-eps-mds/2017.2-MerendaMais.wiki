@@ -102,7 +102,7 @@
 #### **:computer: Desenvolvimento de _Software_**
  * [:page_facing_up: Documento de Visão](https://github.com/fga-gpp-mds/2017.2-MerendaMais/wiki/Documento-de-Vis%C3%A3o)
  * [:page_facing_up: Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Documento-de-Arquitetura)
- * [:page_facing_up: Especificações de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
+ * [:page_facing_up: Especificações de Casos de Uso](https://github.com/fga-eps-mds/2017.2-MerendaMais/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Uso)
  * [:page_facing_up: Especificações de Casos de Teste](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste)
  * [:page_facing_up: Especificação Suplementar](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
  * [:iphone: Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.2-Grupo3/wiki/Prot%C3%B3tipo-de-alta-fidelidade)
